@@ -1,0 +1,32 @@
+*.iml
+.gradle
+# Keystore пароли и сами ключи — не в git
+/app/keystore.properties
+*.jks
+*.keystore
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/.idea/androidTestResultsUserPreferences.xml
+/app/release/
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Flavor-specific release outputs (AAB)
+app/*/release/
+
+# Отчёты контент-конвейера (генерируются скриптами)
+**/*_report.txt
+scripts/dedupe_iter_report.txt

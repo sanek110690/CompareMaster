@@ -1,0 +1,36 @@
+Remaining Cyrillic in text: 148
+Remaining Cyrillic in options: 1907
+Remaining Cyrillic in explanations: 0
+
+q1005: "Which band pioneered the metalкор genre?"
+q1034: "Which metalкор band recorded the album Sempiternal?"
+q1078: "The album As Daylight Dies is by which metalкор artist?"
+q1167: "The album Horizons is by which metalкор artist?"
+q1181: "Which band pioneered the metalкор genre?"
+q1186: "Which band pioneered the metalкор genre?"
+q1225: "Which metalкор band recorded the album Shogun?"
+q1254: "The album All Our Gods Have Abandoned Us is by which metalкор artist?"
+q1301: "Which metalкор artist released The Poison in 2005?"
+q1346: "Which metalкор artist released An Ocean Between Us in 2007?"
+q1369: "Which metalкор artist released Horizons in 2007?"
+q1377: "Which metalкор band recorded the album All Our Gods Have Abandoned Us?"
+q1380: "Which band pioneered the metalкор genre?"
+q1392: "The album An Ocean Between Us is by which metalкор artist?"
+q1393: "Which metalкор artist released Sempiternal in 2013?"
+q1422: "Which band pioneered the metalкор genre?"
+q1428: "Which metalкор band recorded the album Horizons?"
+q1458: "Which metalкор artist released All Our Gods Have Abandoned Us in 2016?"
+q1470: "Which metalкор artist released Jane Doe in 2001?"
+q1558: "Which metalкор band recorded the album As Daylight Dies?"
+q1587: "The album Sempiternal is by which metalкор artist?"
+q1595: "Which band pioneered the metalкор genre?"
+q1609: "Which metalкор band recorded the album An Ocean Between Us?"
+q1618: "Which metalкор artist released Shogun in 2008?"
+q1629: "Which metalкор artist released As Daylight Dies in 2006?"
+q1697: "Which metalкор band recorded the album The Poison?"
+q1715: "Which metalкор band recorded the album Jane Doe?"
+q1728: "Which band pioneered the metalкор genre?"
+q1790: "The album Jane Doe is by which metalкор artist?"
+q1845: "The album City of Evil is by which metalкор artist?"
+
+--- Explanations with Cyrillic (first 20) ---

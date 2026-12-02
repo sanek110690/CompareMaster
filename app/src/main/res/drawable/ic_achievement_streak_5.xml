@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- ===== Цифра "5" сверху (по центру) ===== -->
+    <path
+        android:pathData="M11,1.5 L13.5,1.5 M11,1.5 L11,3.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M11,3.5 L12.7,3.5 L12.7,5.5 A0.9,0.9 0 0,1 11.8,6.4 L10.6,6.4 A0.9,0.9 0 0,1 9.7,5.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- ===== Молния ===== -->
+    <path
+        android:pathData="M13,9 L8,16 L11.5,16 L11,21.5 L16,14 L12.5,14 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

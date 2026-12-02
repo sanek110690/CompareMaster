@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Циферблат (компактнее) -->
+    <path
+        android:pathData="M11,6 A7,7 0 1,1 11,20 A7,7 0 1,1 11,6 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Стрелки -->
+    <path
+        android:pathData="M11,9 L11,13 L14,15"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Кнопка сверху -->
+    <path
+        android:pathData="M9.5,3.5 L12.5,3.5 L12.5,5 L9.5,5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Звезда справа снизу -->
+    <path
+        android:pathData="M19,14 L19.7,16 L21.8,16 L20.1,17.3 L20.7,19.3 L19,18.1 L17.3,19.3 L17.9,17.3 L16.2,16 L18.3,16 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.1"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

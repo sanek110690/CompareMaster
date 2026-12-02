@@ -1,0 +1,32 @@
+
+=== ru: 362 duplicate texts ===
+
+[85x] "Какая группа играет поп?"
+  q2018: ci=1 expl="U2 — поп-группа, выпустившая The Joshua Tree в 1987 году."
+  q2029: ci=0 expl="The Mamas & the Papas — поп-группа, выпустившая If You Can Believe Your Eyes and Ears в 1966 году."
+  q2041: ci=0 expl="NSYNC — поп-группа, выпустившая No Strings Attached в 2000 году."
+  ... and 82 more
+
+
+MOST FREQUENT: [443x] "Какой музыкант известен своим стилем и звучанием?"
+  q0522: ci=1 expl="Radiohead — рок-группа, выпустившая OK Computer в 1997 году."
+  q0530: ci=2 expl="The Fratellis — рок-группа, выпустившая Costello Music в 2006 году."
+  q0549: ci=3 expl="Foo Fighters — рок-группа, выпустившая The Colour and the Shape в 1997 году."
+  q0600: ci=1 expl="NOFX — рок-группа, выпустившая The Decline в 1993 году."
+  q0616: ci=2 expl="U2 — рок-группа, выпустившая The Joshua Tree в 1987 году."
+
+=== en: 368 duplicate texts ===
+
+[85x] "Which band plays pop?"
+  q2018: ci=1 expl="U2 is a pop band, which released The Joshua Tree in 1987."
+  q2029: ci=0 expl="The Mamas & the Papas is a pop band, which released If You Can Believe Your Eyes and Ears in 1966."
+  q2041: ci=0 expl="NSYNC is a pop band, which released No Strings Attached in 2000."
+  ... and 82 more
+
+
+MOST FREQUENT: [443x] "Which musician is known for their style and sound?"
+  q0522: ci=1 expl="Radiohead is a rock band, which released OK Computer in 1997."
+  q0530: ci=1 expl="The Fratellis is a rock band, which released Costello Music in 2006."
+  q0549: ci=3 expl="Foo Fighters is a rock band, which released The Colour and the Shape in 1997."
+  q0600: ci=2 expl="NOFX is a rock band, which released The Decline in 1993."
+  q0616: ci=3 expl="U2 is a rock band, which released The Joshua Tree in 1987."

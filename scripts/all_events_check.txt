@@ -1,0 +1,78 @@
+holiday-ru: 440 qs, 2 mismatches, 0 year broken
+  h040: ci=0 correct="Сириус" but expl mentions "Полярная"
+  h247: ci=2 correct="1 января" but expl mentions "31 декабря"
+holiday-en: 440 qs, 4 mismatches, 0 year broken
+  h040: ci=0 correct="Sirius" but expl mentions "Polaris"
+  h174: ci=1 correct="Thanksgiving" but expl mentions "Christmas"
+  h247: ci=2 correct="January 1" but expl mentions "December 31"
+  h251: ci=2 correct="The night of January 13–14" but expl mentions "January 1"
+halloween-ru: 80 qs, 24 mismatches, 0 year broken
+  hw005: ci=2 correct="Зелёный" but expl mentions "Оранжевый"
+  hw014: ci=2 correct="Луперкалии" but expl mentions "Фералия"
+  hw015: ci=0 correct="Григорий I" but expl mentions "Григорий IV"
+  hw017: ci=1 correct="Синий" but expl mentions "Чёрный"
+  hw018: ci=3 correct="1900" but expl mentions "1921"
+  ... and 19 more
+halloween-en: 80 qs, 31 mismatches, 2 year broken
+  hw001: ci=1 correct="United States" but expl mentions "Ireland"
+  hw005: ci=2 correct="Green" but expl mentions "Orange"
+  hw006: ci=3 correct="Philippines" but expl mentions "Mexico"
+  hw008: ci=2 correct="1900s" but expl mentions "1800s"
+  hw009: ci=1 correct="Candy corn" but expl mentions "Chocolate bars"
+  ... and 26 more
+space_week-ru: 120 qs, 42 mismatches, 0 year broken
+  sp002: ci=3 correct="Уран" but expl mentions "Юпитер"
+  sp004: ci=2 correct="Сатурн" but expl mentions "Уран"
+  sp007: ci=2 correct="Уран" but expl mentions "Сатурн"
+  sp013: ci=0 correct="Европа" but expl mentions "Ганимед"
+  sp019: ci=3 correct="Земля" but expl mentions "Нептун"
+  ... and 37 more
+space_week-en: 120 qs, 48 mismatches, 0 year broken
+  sp002: ci=3 correct="Uranus" but expl mentions "Jupiter"
+  sp004: ci=2 correct="Saturn" but expl mentions "Uranus"
+  sp007: ci=2 correct="Uranus" but expl mentions "Saturn"
+  sp013: ci=0 correct="Europa" but expl mentions "Ganymede"
+  sp015: ci=1 correct="Mercury" but expl mentions "Venus"
+  ... and 43 more
+valentines-ru: 160 qs, 60 mismatches, 0 year broken
+  vl006: ci=0 correct="Шекспир" but expl mentions "Чарльз, герцог Орлеанский"
+  vl008: ci=0 correct="Святой Патрик" but expl mentions "Святой Валентин"
+  vl014: ci=3 correct="Калигула" but expl mentions "Клавдий II"
+  vl019: ci=2 correct="Техас" but expl mentions "Калифорния"
+  vl020: ci=3 correct="200 млн фунтов" but expl mentions "58 млн фунтов"
+  ... and 55 more
+valentines-en: 160 qs, 68 mismatches, 2 year broken
+  vl005: ci=0 correct="10 million" but expl mentions "50 million"
+  vl006: ci=0 correct="Shakespeare" but expl mentions "Charles, Duke of Orleans"
+  vl008: ci=0 correct="Saint Patrick" but expl mentions "Saint Valentine"
+  vl009: ci=3 correct="1777" but expl mentions "496 AD"
+  vl012: ci=2 correct="Greek hero" but expl mentions "Roman god of love"
+  ... and 63 more
+womens_day-ru: 80 qs, 48 mismatches, 0 year broken
+  wd001: ci=3 correct="9 мая" but expl mentions "8 марта"
+  wd003: ci=3 correct="Лилия" but expl mentions "Мимоза"
+  wd005: ci=1 correct="Александра Коллонтай" but expl mentions "Клара Цеткин"
+  wd006: ci=1 correct="1908" but expl mentions "1911"
+  wd007: ci=2 correct="Сельма Лагерлёф" but expl mentions "Берта фон Зутнер"
+  ... and 43 more
+womens_day-en: 80 qs, 47 mismatches, 0 year broken
+  wd001: ci=3 correct="May 9" but expl mentions "March 8"
+  wd003: ci=3 correct="Lily" but expl mentions "Mimosa"
+  wd005: ci=1 correct="Alexandra Kollontai" but expl mentions "Clara Zetkin"
+  wd006: ci=1 correct="1908" but expl mentions "1911"
+  wd007: ci=2 correct="Selma Lagerlöf" but expl mentions "Bertha von Suttner"
+  ... and 42 more
+victory_day-ru: 120 qs, 53 mismatches, 0 year broken
+  vd001: ci=0 correct="1937" but expl mentions "1939"
+  vd002: ci=3 correct="9 мая 1945" but expl mentions "22 июня 1941"
+  vd004: ci=3 correct="Битва за Днепр" but expl mentions "Сталинградская битва"
+  vd005: ci=2 correct="9 мая 1945" but expl mentions "8 мая 1945"
+  vd006: ci=1 correct="Тайфун" but expl mentions "Барбаросса"
+  ... and 48 more
+victory_day-en: 120 qs, 56 mismatches, 7 year broken
+  vd001: ci=0 correct="1937" but expl mentions "1939"
+  vd002: ci=3 correct="May 9, 1945" but expl mentions "June 22, 1941"
+  vd004: ci=3 correct="Battle of Dnipro" but expl mentions "Battle of Stalingrad"
+  vd005: ci=2 correct="May 9, 1945" but expl mentions "May 8, 1945"
+  vd006: ci=1 correct="Typhoon" but expl mentions "Barbarossa"
+  ... and 51 more

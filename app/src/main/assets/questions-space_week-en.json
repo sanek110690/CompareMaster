@@ -1,0 +1,1568 @@
+{
+ "packId": "quiz-space_week-en-v1",
+ "name": "Space Week Quiz",
+ "version": 1,
+ "language": "en",
+ "questions": [
+  {
+   "id": "sp001",
+   "text": "Which planet is closest to the Sun?",
+   "options": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Earth"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mercury is the closest planet to the Sun, at about 58 million km.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp002",
+   "text": "Which is the largest planet in our solar system?",
+   "options": [
+    "Saturn",
+    "Neptune",
+    "Jupiter",
+    "Uranus"
+   ],
+   "correctIndex": 2,
+   "explanation": "Jupiter is the largest planet — 11 times Earth's diameter.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp003",
+   "text": "How many moons does Mars have?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correctIndex": 3,
+   "explanation": "Mars has two moons — Phobos and Deimos, both small and irregularly shaped.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp004",
+   "text": "Which planet rotates on its side?",
+   "options": [
+    "Uranus",
+    "Neptune",
+    "Saturn",
+    "Pluto"
+   ],
+   "correctIndex": 0,
+   "explanation": "Uranus rotates with its axis tilted 98 degrees — essentially rolling on its side.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp005",
+   "text": "How many planets are in the solar system?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "correctIndex": 0,
+   "explanation": "Since 2006 there are 8 official planets; Pluto was reclassified as a dwarf planet.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp006",
+   "text": "What gas makes up most of Venus's atmosphere?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Methane"
+   ],
+   "correctIndex": 0,
+   "explanation": "Venus's atmosphere is 96% carbon dioxide, creating a powerful greenhouse effect.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp007",
+   "text": "Which planet is known for its rings?",
+   "options": [
+    "Saturn",
+    "Jupiter",
+    "Uranus",
+    "Neptune"
+   ],
+   "correctIndex": 0,
+   "explanation": "Saturn's rings are the most prominent, made of ice and rock particles.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp008",
+   "text": "What is Earth's diameter?",
+   "options": [
+    "~3,700 miles",
+    "~6,200 miles",
+    "~5,000 miles",
+    "~7,900 miles"
+   ],
+   "correctIndex": 1,
+   "explanation": "Earth's equatorial diameter is about 12,756 km (7,926 miles).",
+   "difficulty": 2
+  },
+  {
+   "id": "sp009",
+   "text": "Which is the smallest planet in the solar system?",
+   "options": [
+    "Mars",
+    "Venus",
+    "Mercury",
+    "Pluto"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mercury is the smallest planet among the eight, about 4,879 km in diameter.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp010",
+   "text": "What is found in the asteroid belt?",
+   "options": [
+    "Comets",
+    "Asteroids and dwarf planet Ceres",
+    "Gas giants",
+    "Interstellar dust"
+   ],
+   "correctIndex": 0,
+   "explanation": "The asteroid belt between Mars and Jupiter contains Ceres and millions of asteroids.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp011",
+   "text": "Which planet is called the Morning Star?",
+   "options": [
+    "Venus",
+    "Mars",
+    "Saturn",
+    "Jupiter"
+   ],
+   "correctIndex": 0,
+   "explanation": "Venus is visible at dawn and dusk, earning it the name Morning Star.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp012",
+   "text": "How many rings does Jupiter have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Jupiter has four faint rings made mainly of dust particles.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp013",
+   "text": "Which moon of Jupiter is the largest in the solar system?",
+   "options": [
+    "Europa",
+    "Io",
+    "Ganymede",
+    "Callisto"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ganymede is the largest moon of Jupiter and the entire solar system.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp014",
+   "text": "How long does sunlight take to reach Earth?",
+   "options": [
+    "8 seconds",
+    "8 minutes",
+    "8 hours",
+    "8 days"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sunlight takes about 8.3 minutes to travel from the Sun to Earth.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp015",
+   "text": "Which planet has the longest day?",
+   "options": [
+    "Venus",
+    "Mercury",
+    "Mars",
+    "Jupiter"
+   ],
+   "correctIndex": 0,
+   "explanation": "A day on Venus lasts 243 Earth days — longer than its year.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp016",
+   "text": "How many moons does Earth have?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correctIndex": 2,
+   "explanation": "Earth has one natural satellite — the Moon, the fifth largest in the solar system.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp017",
+   "text": "Which planet has the Great Red Spot?",
+   "options": [
+    "Saturn",
+    "Neptune",
+    "Jupiter",
+    "Uranus"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Great Red Spot is a giant storm on Jupiter observed for over 350 years.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp018",
+   "text": "What are Saturn's rings made of?",
+   "options": [
+    "Gas",
+    "Ice and rock",
+    "Planetary dust",
+    "Metal"
+   ],
+   "correctIndex": 3,
+   "explanation": "Saturn's rings consist of billions of ice and rock particles.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp019",
+   "text": "Which is the windiest planet?",
+   "options": [
+    "Neptune",
+    "Venus",
+    "Jupiter",
+    "Earth"
+   ],
+   "correctIndex": 0,
+   "explanation": "Neptune has winds up to 2,100 km/h — the fastest in the solar system.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp020",
+   "text": "How long is Pluto's year in Earth years?",
+   "options": [
+    "50 years",
+    "100 years",
+    "248 years",
+    "365 years"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pluto takes 248 Earth years to complete one orbit around the Sun.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp021",
+   "text": "Which planet is covered in sulfuric acid clouds?",
+   "options": [
+    "Mars",
+    "Mercury",
+    "Venus",
+    "Jupiter"
+   ],
+   "correctIndex": 2,
+   "explanation": "Venus's clouds contain droplets of sulfuric acid, making the planet very hostile.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp022",
+   "text": "What is an exoplanet?",
+   "options": [
+    "A planet outside our solar system",
+    "A former planet",
+    "A star's moon",
+    "An asteroid in a ring"
+   ],
+   "correctIndex": 2,
+   "explanation": "An exoplanet is any planet orbiting a star other than the Sun.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp023",
+   "text": "How many moons does Saturn have?",
+   "options": [
+    "53",
+    "146",
+    "82",
+    "98"
+   ],
+   "correctIndex": 1,
+   "explanation": "Saturn has 146 known moons — the most in the solar system.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp024",
+   "text": "Which planet is called the Red Planet?",
+   "options": [
+    "Venus",
+    "Jupiter",
+    "Mars",
+    "Mercury"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mars is called the Red Planet due to iron oxide on its surface.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp025",
+   "text": "What kind of ocean lies beneath Jupiter's moon Europa?",
+   "options": [
+    "Water",
+    "Sulfur",
+    "Ammonia",
+    "Methane"
+   ],
+   "correctIndex": 2,
+   "explanation": "Beneath Europa's icy crust is a salty ocean that may be suitable for life.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp026",
+   "text": "Which star is brightest in the night sky?",
+   "options": [
+    "Sirius",
+    "Polaris",
+    "Vega",
+    "Aldebaran"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sirius is the brightest star in Earth's night sky, visible from both hemispheres.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp027",
+   "text": "How many phases does the Moon have?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Moon goes through 8 distinct phases from new moon to full moon and back.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp028",
+   "text": "What is the tallest mountain in the solar system?",
+   "options": [
+    "Mount Everest",
+    "Olympus Mons on Mars",
+    "Mountain on Venus",
+    "Mauna Kea"
+   ],
+   "correctIndex": 2,
+   "explanation": "Olympus Mons is a volcano on Mars about 22 km high — the tallest known.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp029",
+   "text": "Where is the largest canyon in the solar system?",
+   "options": [
+    "On Mars",
+    "On Venus",
+    "On Earth",
+    "On Mercury"
+   ],
+   "correctIndex": 0,
+   "explanation": "Valles Marineris on Mars is a canyon system 4,500 km long — the largest known.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp030",
+   "text": "Which moon of Saturn has a thick atmosphere?",
+   "options": [
+    "Enceladus",
+    "Tethys",
+    "Titan",
+    "Rhea"
+   ],
+   "correctIndex": 2,
+   "explanation": "Titan is the only moon with a thick atmosphere, rich in nitrogen and methane.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp031",
+   "text": "What is at the center of the solar system?",
+   "options": [
+    "Earth",
+    "The Sun",
+    "Jupiter",
+    "The Milky Way"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sun is at the center of the solar system — a star orbited by all planets.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp032",
+   "text": "How many Earth diameters fit across the Sun?",
+   "options": [
+    "50",
+    "75",
+    "109",
+    "150"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Sun's diameter is 109 times that of Earth.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp033",
+   "text": "Which layer of the Sun do we see?",
+   "options": [
+    "Photosphere",
+    "Corona",
+    "Chromosphere",
+    "Core"
+   ],
+   "correctIndex": 3,
+   "explanation": "The photosphere is the visible surface layer of the Sun.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp034",
+   "text": "What is the solar wind?",
+   "options": [
+    "Wind on the Sun",
+    "A stream of charged particles",
+    "Sunlight",
+    "Magnetic waves"
+   ],
+   "correctIndex": 1,
+   "explanation": "Solar wind is a stream of charged particles emitted by the Sun.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp035",
+   "text": "What type of star is our Sun?",
+   "options": [
+    "Red giant",
+    "Yellow dwarf",
+    "White dwarf",
+    "Neutron star"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sun is a yellow dwarf star of spectral type G2V — a typical medium star.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp036",
+   "text": "How old is the Sun?",
+   "options": [
+    "1 billion",
+    "4.6 billion",
+    "10 billion",
+    "100 billion"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sun is about 4.6 billion years old — roughly halfway through its life.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp037",
+   "text": "What happens when a star runs out of hydrogen?",
+   "options": [
+    "It expands into a red giant",
+    "It explodes",
+    "It goes dark",
+    "It shrinks into a planet"
+   ],
+   "correctIndex": 3,
+   "explanation": "When hydrogen in the core runs out, the star expands into a red giant.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp038",
+   "text": "What is a white dwarf?",
+   "options": [
+    "A newborn star",
+    "The remnant of a medium-mass star",
+    "A star made of white hydrogen",
+    "A nebula"
+   ],
+   "correctIndex": 3,
+   "explanation": "A white dwarf is the core of a medium-mass star after it sheds its outer layers.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp039",
+   "text": "How far is Earth from the Sun?",
+   "options": [
+    "50 million km",
+    "100 million km",
+    "150 million km",
+    "200 million km"
+   ],
+   "correctIndex": 2,
+   "explanation": "Earth is about 150 million km from the Sun — that's 1 astronomical unit.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp040",
+   "text": "What is a neutron star?",
+   "options": [
+    "An antimatter star",
+    "An old white dwarf",
+    "Collapsed core of a massive star",
+    "A new star"
+   ],
+   "correctIndex": 3,
+   "explanation": "A neutron star forms after a supernova when a massive star's core collapses.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp041",
+   "text": "Who was the first person in space?",
+   "options": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Alexei Leonov",
+    "John Glenn"
+   ],
+   "correctIndex": 1,
+   "explanation": "Yuri Gagarin flew to space on April 12, 1961 aboard Vostok-1.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp042",
+   "text": "Who was the first person on the Moon?",
+   "options": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Michael Collins",
+    "Yuri Gagarin"
+   ],
+   "correctIndex": 0,
+   "explanation": "Neil Armstrong stepped onto the Moon on July 20, 1969 during Apollo 11.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp043",
+   "text": "What was the first artificial satellite called?",
+   "options": [
+    "Vostok",
+    "Sputnik-1",
+    "Soyuz",
+    "Apollo"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sputnik-1 was launched by the USSR on October 4, 1957 — the first artificial satellite.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp044",
+   "text": "Who was the first woman in space?",
+   "options": [
+    "Svetlana Savitskaya",
+    "Sally Ride",
+    "Peggy Whitson",
+    "Valentina Tereshkova"
+   ],
+   "correctIndex": 3,
+   "explanation": "Valentina Tereshkova flew on June 16, 1963 aboard Vostok-6.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp045",
+   "text": "What was the name of the Russian space station?",
+   "options": [
+    "Apollo",
+    "ISS",
+    "Mir",
+    "Skylab"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mir operated from 1986 to 2001 — the first modular space station.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp046",
+   "text": "How many crew members did Apollo 11 have?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correctIndex": 2,
+   "explanation": "Apollo 11 had a crew of three: Armstrong, Aldrin, and Collins.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp047",
+   "text": "Who said 'one small step for man, one giant leap for mankind'?",
+   "options": [
+    "Buzz Aldrin",
+    "Michael Collins",
+    "Neil Armstrong",
+    "John Kennedy"
+   ],
+   "correctIndex": 2,
+   "explanation": "Neil Armstrong said this as he stepped onto the Moon's surface.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp048",
+   "text": "Which country launched the Hubble Space Telescope?",
+   "options": [
+    "USSR",
+    "Japan",
+    "France",
+    "USA"
+   ],
+   "correctIndex": 0,
+   "explanation": "NASA launched the Hubble Space Telescope on April 24, 1990 aboard Space Shuttle Discovery.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp049",
+   "text": "What is SpaceX's most famous rocket?",
+   "options": [
+    "Atlas",
+    "Falcon 9",
+    "Soyuz",
+    "Proton"
+   ],
+   "correctIndex": 1,
+   "explanation": "Falcon 9 is SpaceX's reusable rocket with dozens of successful launches.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp050",
+   "text": "Who founded SpaceX?",
+   "options": [
+    "Jeff Bezos",
+    "Richard Branson",
+    "Elon Musk",
+    "Paul Allen"
+   ],
+   "correctIndex": 2,
+   "explanation": "Elon Musk founded SpaceX in 2002 to reduce the cost of spaceflight.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp051",
+   "text": "What is the Russian-built module on the ISS called?",
+   "options": [
+    "Zvezda",
+    "Harmony",
+    "Cupola",
+    "Destiny"
+   ],
+   "correctIndex": 0,
+   "explanation": "Zvezda is the Russian service module providing life support on the ISS.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp052",
+   "text": "When did the first spacewalk happen?",
+   "options": [
+    "1961",
+    "1963",
+    "1965",
+    "1967"
+   ],
+   "correctIndex": 2,
+   "explanation": "Alexei Leonov performed the first spacewalk on March 18, 1965.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp053",
+   "text": "What was NASA's first space shuttle called?",
+   "options": [
+    "Atlantis",
+    "Discovery",
+    "Columbia",
+    "Endeavour"
+   ],
+   "correctIndex": 2,
+   "explanation": "The first shuttle Columbia flew in 1981.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp054",
+   "text": "How long was the longest spaceflight?",
+   "options": [
+    "6 months",
+    "1 year",
+    "14 months",
+    "437 days"
+   ],
+   "correctIndex": 2,
+   "explanation": "Valeri Polyakov spent 437 consecutive days on Mir — the longest single spaceflight.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp055",
+   "text": "Which country first landed a probe on Mars?",
+   "options": [
+    "USSR",
+    "USA",
+    "China",
+    "India"
+   ],
+   "correctIndex": 0,
+   "explanation": "The USSR's Mars-3 made the first soft landing on Mars in 1971, but contact was lost.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp056",
+   "text": "Which rover has been exploring Mars since 2012?",
+   "options": [
+    "Spirit",
+    "Opportunity",
+    "Curiosity",
+    "Perseverance"
+   ],
+   "correctIndex": 2,
+   "explanation": "Curiosity landed on Mars in August 2012 and still operates.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp057",
+   "text": "Which mission first returned samples from an asteroid?",
+   "options": [
+    "OSIRIS-REx",
+    "Hayabusa",
+    "Rosetta",
+    "New Horizons"
+   ],
+   "correctIndex": 1,
+   "explanation": "Japan's Hayabusa returned samples from asteroid Itokawa to Earth in 2010.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp058",
+   "text": "Which probe first reached the solar system's edge?",
+   "options": [
+    "Voyager 1",
+    "Pioneer 10",
+    "New Horizons",
+    "Voyager 2"
+   ],
+   "correctIndex": 0,
+   "explanation": "Voyager 1 entered interstellar space in 2012 — the first human-made object to do so.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp059",
+   "text": "Which telescope will replace Hubble?",
+   "options": [
+    "James Webb",
+    "Spitzer",
+    "Kepler",
+    "Chandra"
+   ],
+   "correctIndex": 0,
+   "explanation": "The James Webb Space Telescope launched in 2021 — the most powerful space telescope.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp060",
+   "text": "Who made the first untethered spacewalk?",
+   "options": [
+    "Alexei Leonov",
+    "Bruce McCandless",
+    "Ed White",
+    "Anatoly Solovyev"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bruce McCandless made the first untethered spacewalk in 1984 using the MMU.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp061",
+   "text": "What is China's space station called?",
+   "options": [
+    "Mir",
+    "ISS",
+    "Tiangong",
+    "Tianhe"
+   ],
+   "correctIndex": 2,
+   "explanation": "Tiangong (Heavenly Palace) is China's modular space station.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp062",
+   "text": "Which country first sent a human to space?",
+   "options": [
+    "USSR",
+    "USA",
+    "China",
+    "Germany"
+   ],
+   "correctIndex": 0,
+   "explanation": "The USSR sent Yuri Gagarin — the first human in space — in 1961.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp063",
+   "text": "How many countries participate in the ISS program?",
+   "options": [
+    "5",
+    "15",
+    "20",
+    "25"
+   ],
+   "correctIndex": 0,
+   "explanation": "The ISS involves 15 countries including the US, Russia, Japan, and European nations.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp064",
+   "text": "What was the program to land humans on the Moon called?",
+   "options": [
+    "Vostok",
+    "Mercury",
+    "Gemini",
+    "Apollo"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Apollo program (1961–1972) achieved six successful Moon landings.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp065",
+   "text": "Which spacecraft explored Pluto?",
+   "options": [
+    "Voyager 1",
+    "New Horizons",
+    "Cassini",
+    "Juno"
+   ],
+   "correctIndex": 1,
+   "explanation": "New Horizons flew past Pluto in 2015, providing the first close-up images.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp066",
+   "text": "What was the first private crewed spacecraft called?",
+   "options": [
+    "Dragon",
+    "Starliner",
+    "Soyuz",
+    "Shenzhou"
+   ],
+   "correctIndex": 0,
+   "explanation": "SpaceX's Crew Dragon first delivered astronauts to the ISS in 2020.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp067",
+   "text": "Which NASA program aims to return humans to the Moon?",
+   "options": [
+    "Artemis",
+    "Orion",
+    "Constellation",
+    "Gateway"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Artemis program plans to land humans on the Moon in the 2025 timeframe.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp068",
+   "text": "How many humans have walked on the Moon?",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "24"
+   ],
+   "correctIndex": 0,
+   "explanation": "12 astronauts have walked on the Moon — all during the Apollo program.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp069",
+   "text": "Who was the last person on the Moon?",
+   "options": [
+    "Neil Armstrong",
+    "Eugene Cernan",
+    "Pete Conrad",
+    "Alan Shepard"
+   ],
+   "correctIndex": 1,
+   "explanation": "Eugene Cernan of Apollo 17 was the last human to walk on the Moon in 1972.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp070",
+   "text": "What is terraforming?",
+   "options": [
+    "Destroying a planet",
+    "Building a base on an asteroid",
+    "Making a planet habitable",
+    "Launching a probe to the stars"
+   ],
+   "correctIndex": 1,
+   "explanation": "Terraforming is the hypothetical process of making another planet's climate suitable for life.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp071",
+   "text": "How long does it take to fly to Mars?",
+   "options": [
+    "3 months",
+    "6–8 months",
+    "1 year",
+    "2 years"
+   ],
+   "correctIndex": 1,
+   "explanation": "A trip to Mars takes about 6–8 months with current technology.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp072",
+   "text": "What fuel is used in rocket engines?",
+   "options": [
+    "Kerosene and liquid oxygen",
+    "Water and alcohol",
+    "Gasoline",
+    "Oil"
+   ],
+   "correctIndex": 0,
+   "explanation": "Rocket engines commonly use kerosene (RP-1) and liquid oxygen (LOX).",
+   "difficulty": 1
+  },
+  {
+   "id": "sp073",
+   "text": "What is the name of the Baikonur launch site?",
+   "options": [
+    "Vostochny Cosmodrome",
+    "Baikonur Cosmodrome",
+    "Cape Canaveral",
+    "Kourou"
+   ],
+   "correctIndex": 2,
+   "explanation": "Baikonur in Kazakhstan is the world's first and largest spaceport.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp074",
+   "text": "What is a gravity assist?",
+   "options": [
+    "Accelerating via explosion",
+    "Using a planet's gravity to accelerate",
+    "Laser engine",
+    "Wormhole"
+   ],
+   "correctIndex": 3,
+   "explanation": "A gravity assist uses a planet's gravity to change a spacecraft's speed and direction.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp075",
+   "text": "Which country built the first space station?",
+   "options": [
+    "USSR",
+    "USA",
+    "China",
+    "Germany"
+   ],
+   "correctIndex": 0,
+   "explanation": "The first space station Salyut-1 was launched by the USSR in 1971.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp076",
+   "text": "Which metal is most used in spacecraft?",
+   "options": [
+    "Iron",
+    "Copper",
+    "Aluminum",
+    "Titanium"
+   ],
+   "correctIndex": 2,
+   "explanation": "Aluminum is lightweight and strong — the primary material for spacecraft structures.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp077",
+   "text": "What is weightlessness?",
+   "options": [
+    "No gravity",
+    "A state of free fall",
+    "Zero Earth pull",
+    "Levitation"
+   ],
+   "correctIndex": 1,
+   "explanation": "Weightlessness is the state of free fall where gravity is balanced by orbital motion.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp078",
+   "text": "Which country sent the first mission to Mars?",
+   "options": [
+    "USA",
+    "USSR",
+    "China",
+    "India"
+   ],
+   "correctIndex": 1,
+   "explanation": "The USSR sent the first mission to Mars in 1960, but it failed to reach the planet.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp079",
+   "text": "What is the Russian spacewalk suit called?",
+   "options": [
+    "Sokol",
+    "Orlan",
+    "Krechet",
+    "Berkut"
+   ],
+   "correctIndex": 1,
+   "explanation": "Orlan is the Russian extravehicular activity spacesuit used on the ISS.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp080",
+   "text": "What is the Fermi paradox?",
+   "options": [
+    "Why we see no aliens",
+    "How to travel faster than light",
+    "Why stars twinkle",
+    "How galaxies form"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Fermi paradox is the conflict between high estimates of alien life and no evidence.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp081",
+   "text": "What is a black hole?",
+   "options": [
+    "An empty region",
+    "A collapsed star with immense gravity",
+    "A hole in time",
+    "A dark nebula"
+   ],
+   "correctIndex": 3,
+   "explanation": "A black hole forms when a massive star collapses, creating gravity so strong not even light escapes.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp082",
+   "text": "What is our galaxy called?",
+   "options": [
+    "The Milky Way",
+    "Andromeda",
+    "Triangulum",
+    "Large Magellanic Cloud"
+   ],
+   "correctIndex": 0,
+   "explanation": "Our galaxy is called the Milky Way — a spiral galaxy with billions of stars.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp083",
+   "text": "How many stars are in the Milky Way?",
+   "options": [
+    "10 billion",
+    "100 billion",
+    "1 trillion",
+    "10 trillion"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Milky Way has between 100 and 400 billion stars — the exact number is unknown.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp084",
+   "text": "Which galaxy is closest to the Milky Way?",
+   "options": [
+    "Sombrero",
+    "Whirlpool",
+    "Triangulum",
+    "Andromeda"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Andromeda Galaxy is the closest large galaxy, 2.5 million light-years away.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp085",
+   "text": "What is a light-year?",
+   "options": [
+    "Time for light to reach Earth",
+    "Distance light travels in a year",
+    "A year in space",
+    "Speed of light per year"
+   ],
+   "correctIndex": 1,
+   "explanation": "A light-year is the distance light travels in one year — about 9.5 trillion km.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp086",
+   "text": "How long does light take to travel from Moon to Earth?",
+   "options": [
+    "1.3 seconds",
+    "8 minutes",
+    "1 hour",
+    "1 day"
+   ],
+   "correctIndex": 0,
+   "explanation": "Light travels from the Moon to Earth in about 1.3 seconds.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp087",
+   "text": "What is dark matter?",
+   "options": [
+    "Absence of light",
+    "Invisible matter making up most of the universe's mass",
+    "Black hole",
+    "Dust cloud"
+   ],
+   "correctIndex": 0,
+   "explanation": "Dark matter doesn't emit light but exerts gravity; its nature remains unknown.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp088",
+   "text": "What is the black hole at the center of the Milky Way called?",
+   "options": [
+    "Sirius",
+    "Polaris",
+    "Sagittarius A*",
+    "Alpha Centauri"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sagittarius A* is the supermassive black hole at the center of our galaxy.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp089",
+   "text": "How many official constellations are there?",
+   "options": [
+    "48",
+    "88",
+    "128",
+    "360"
+   ],
+   "correctIndex": 3,
+   "explanation": "The International Astronomical Union officially recognizes 88 constellations.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp090",
+   "text": "What is a supernova?",
+   "options": [
+    "Birth of a star",
+    "A new planet",
+    "Explosion of a massive star at the end of its life",
+    "Galaxy collision"
+   ],
+   "correctIndex": 1,
+   "explanation": "A supernova is a powerful stellar explosion briefly outshining an entire galaxy.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp091",
+   "text": "Which star is used for navigation in the Northern Hemisphere?",
+   "options": [
+    "Polaris",
+    "Sirius",
+    "Vega",
+    "Capella"
+   ],
+   "correctIndex": 0,
+   "explanation": "Polaris (the North Star) points north and is used for celestial navigation.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp092",
+   "text": "What is the largest known star?",
+   "options": [
+    "Betelgeuse",
+    "R136a1",
+    "VY Canis Majoris",
+    "UY Scuti"
+   ],
+   "correctIndex": 3,
+   "explanation": "UY Scuti is one of the largest stars known, with a radius about 1,700 times the Sun's.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp093",
+   "text": "What is the closest star to the Sun?",
+   "options": [
+    "Sirius",
+    "Proxima Centauri",
+    "Alpha Centauri",
+    "Barnard's Star"
+   ],
+   "correctIndex": 1,
+   "explanation": "Proxima Centauri is the closest star to the Sun at 4.24 light-years away.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp094",
+   "text": "What is a nebula?",
+   "options": [
+    "A cloud of dust and gas",
+    "A galaxy",
+    "A star cluster",
+    "A planet"
+   ],
+   "correctIndex": 2,
+   "explanation": "A nebula is an interstellar cloud of dust, hydrogen, and other gases.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp095",
+   "text": "What is the Big Bang?",
+   "options": [
+    "The theory of the universe's expansion from a singularity",
+    "A star explosion",
+    "Formation of the solar system",
+    "Galaxy collision"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Big Bang theory describes the universe's expansion starting about 13.8 billion years ago.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp096",
+   "text": "How old is the universe?",
+   "options": [
+    "4.6 billion",
+    "10 billion",
+    "13.8 billion",
+    "20 billion"
+   ],
+   "correctIndex": 2,
+   "explanation": "The universe is estimated to be 13.8 billion years old based on cosmic observations.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp097",
+   "text": "What is the cosmic microwave background?",
+   "options": [
+    "Light from distant stars",
+    "Remnant radiation from the Big Bang",
+    "Galactic heat",
+    "Radio telescope noise"
+   ],
+   "correctIndex": 3,
+   "explanation": "The CMB is leftover radiation from the early universe, discovered in 1965.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp098",
+   "text": "What is the star that Earth orbits?",
+   "options": [
+    "The Moon",
+    "The Sun",
+    "Sirius",
+    "Polaris"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sun is the closest star to Earth and the center of our solar system.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp099",
+   "text": "What is a gravitational wave?",
+   "options": [
+    "Ripples in spacetime",
+    "An ocean wave",
+    "Gravitational pull",
+    "Seismic wave"
+   ],
+   "correctIndex": 1,
+   "explanation": "Gravitational waves are spacetime ripples predicted by Einstein and discovered in 2015.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp100",
+   "text": "Which planet was discovered last?",
+   "options": [
+    "Uranus",
+    "Neptune",
+    "Pluto",
+    "Jupiter"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pluto was discovered in 1930; of the 8 planets, Neptune (1846) was the last found.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp101",
+   "text": "What is the proper term for a shooting star?",
+   "options": [
+    "Asteroid",
+    "Meteor",
+    "Meteorite",
+    "Meteor shower"
+   ],
+   "correctIndex": 1,
+   "explanation": "A meteor is a particle burning up in the atmosphere, commonly called a shooting star.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp102",
+   "text": "What's the difference between a meteor and a meteorite?",
+   "options": [
+    "No difference",
+    "A meteor burns up, a meteorite reaches Earth",
+    "Meteorites are faster",
+    "Meteors are brighter"
+   ],
+   "correctIndex": 0,
+   "explanation": "A meteor burns in the atmosphere while a meteorite survives to reach the ground.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp103",
+   "text": "What is the most famous asteroid?",
+   "options": [
+    "Ceres",
+    "Vesta",
+    "Pallas",
+    "Juno"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ceres is the largest asteroid and a dwarf planet in the asteroid belt.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp104",
+   "text": "What is a planetarium?",
+   "options": [
+    "A planet museum",
+    "A dome building with a star projector",
+    "A meeting of astronomers",
+    "A planet's moon"
+   ],
+   "correctIndex": 0,
+   "explanation": "A planetarium is a domed theater where stars are projected onto the ceiling.",
+   "difficulty": 1
+  },
+  {
+   "id": "sp105",
+   "text": "What is the most famous comet?",
+   "options": [
+    "Halley's",
+    "Hyakutake",
+    "Hale-Bopp",
+    "Lovejoy"
+   ],
+   "correctIndex": 0,
+   "explanation": "Halley's Comet returns every 75–76 years and was last visible in 1986.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp106",
+   "text": "What color is the Sun actually?",
+   "options": [
+    "Yellow",
+    "White",
+    "Orange",
+    "Red"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sun is actually white but appears yellowish through Earth's atmosphere.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp107",
+   "text": "How many people have flown in space?",
+   "options": [
+    "About 200",
+    "About 300",
+    "About 600",
+    "About 1,000"
+   ],
+   "correctIndex": 3,
+   "explanation": "Over 600 people from various countries have traveled to space since the space age began.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp108",
+   "text": "What is a hot Jupiter exoplanet?",
+   "options": [
+    "A gas giant orbiting very close to its star",
+    "A magma planet",
+    "A star-planet hybrid",
+    "A liquid world"
+   ],
+   "correctIndex": 1,
+   "explanation": "A hot Jupiter is a gas giant orbiting extremely close to its host star.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp109",
+   "text": "How long is a day on Mars?",
+   "options": [
+    "23 hours",
+    "24.6 hours",
+    "25 hours",
+    "26 hours"
+   ],
+   "correctIndex": 1,
+   "explanation": "A Martian day (sol) is 24 hours and 39 minutes long.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp110",
+   "text": "What is quantum entanglement in space context?",
+   "options": [
+    "Hyperspace drive",
+    "Connected particles across distance",
+    "Black hole",
+    "Anti-gravity"
+   ],
+   "correctIndex": 1,
+   "explanation": "Quantum entanglement is a phenomenon where particles remain linked regardless of distance.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp111",
+   "text": "Which galaxy will the Milky Way collide with?",
+   "options": [
+    "Andromeda",
+    "Triangulum",
+    "Sombrero",
+    "Centaurus A"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Milky Way will collide with the Andromeda Galaxy in about 4.5 billion years.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp112",
+   "text": "Which telescope discovered the most exoplanets?",
+   "options": [
+    "Hubble",
+    "Kepler",
+    "James Webb",
+    "Spitzer"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Kepler Space Telescope discovered over 2,600 confirmed exoplanets since 2009.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp113",
+   "text": "How many moons does Jupiter have?",
+   "options": [
+    "53",
+    "69",
+    "95",
+    "146"
+   ],
+   "correctIndex": 2,
+   "explanation": "Jupiter has 95 known moons, with four large Galilean moons being the most famous.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp114",
+   "text": "What is an accretion disk?",
+   "options": [
+    "A rainbow halo",
+    "A disk of matter around a black hole",
+    "A planet's ring",
+    "A spiral galaxy"
+   ],
+   "correctIndex": 3,
+   "explanation": "An accretion disk is a structure of falling matter heated to extreme temperatures around a black hole.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp115",
+   "text": "Which planet has the thinnest atmosphere?",
+   "options": [
+    "Venus",
+    "Mars",
+    "Mercury",
+    "Jupiter"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mercury's atmosphere is extremely thin — an exosphere, practically a vacuum.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp116",
+   "text": "Which probe first left the solar system?",
+   "options": [
+    "Voyager 1",
+    "Pioneer 11",
+    "Voyager 2",
+    "New Horizons"
+   ],
+   "correctIndex": 0,
+   "explanation": "Voyager 1 entered interstellar space in 2012 — the first human-made object to do so.",
+   "difficulty": 4
+  },
+  {
+   "id": "sp117",
+   "text": "What is a planetary alignment?",
+   "options": [
+    "Planets in a row",
+    "Planets on the same side of the Sun",
+    "Planets aligned in a line",
+    "Dancing planets"
+   ],
+   "correctIndex": 2,
+   "explanation": "A planetary alignment is when several planets gather on the same side of the Sun.",
+   "difficulty": 3
+  },
+  {
+   "id": "sp118",
+   "text": "What is the coldest region in the universe?",
+   "options": [
+    "Pluto",
+    "Boomerang Nebula",
+    "Oort Cloud",
+    "Antarctica"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Boomerang Nebula is the coldest known place at -272°C, near absolute zero.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp119",
+   "text": "What is the science of space called?",
+   "options": [
+    "Physics",
+    "Biology",
+    "Astronomy",
+    "Geology"
+   ],
+   "correctIndex": 2,
+   "explanation": "Astronomy is the study of celestial objects and the universe — one of the oldest sciences.",
+   "difficulty": 2
+  },
+  {
+   "id": "sp120",
+   "text": "What is the multiverse?",
+   "options": [
+    "A hypothesis of multiple universes",
+    "Another name for a galaxy",
+    "A galaxy cluster",
+    "Dark energy theory"
+   ],
+   "correctIndex": 0,
+   "explanation": "The multiverse hypothesis suggests many universes may exist with different physical laws.",
+   "difficulty": 1
+  }
+ ]
+}

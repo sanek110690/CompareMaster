@@ -1,0 +1,620 @@
+<resources>
+    <string name="app_name">Compare Master</string>
+    <string name="main_title">Compare Master</string>
+    <string name="edition_badge">Classic</string>
+    <!-- Game modes -->
+    <string name="mode_classic">Classic</string>
+    <string name="mode_classic_desc">Relaxed game of 15 questions</string>
+
+    <string name="mode_time_attack">Time Attack</string>
+    <string name="mode_time_attack_desc">Test your reaction speed! 15 seconds per question</string>
+
+
+    <string name="mode_all_in">All In</string>
+    <string name="mode_all_in_desc">Start at zero: first correct gives %1$d, then the bank doubles. One mistake burns it!</string>
+
+    <string name="all_in_bank">Bank: %1$d</string>
+    <string name="all_in_cash_out">Cash out %1$d</string>
+    <string name="all_in_second_chance_title">Second chance</string>
+    <string name="all_in_second_chance_detail">continue with %1$d</string>
+
+    <string name="mode_journey">Journey</string>
+    <string name="mode_journey_desc">Complete levels and collect stars</string>
+    <string name="mode_perfect">Perfect Run</string>
+    <string name="mode_perfect_desc">Can you play perfectly? 1 mistake = game over</string>
+
+    <string name="mode_survival">Survival</string>
+    <string name="mode_survival_desc">You have 3 lives, take care of them!</string>
+    <string name="mode_daily">Daily Challenge</string>
+    <string name="mode_daily_desc">10 questions a day — same for everyone. Keep your streak!</string>
+
+    <string name="mode_holiday">Holiday Event</string>
+    <string name="mode_holiday_desc">10 festive questions a day. Season: Dec 1 — Jan 13!</string>
+    <string name="holiday_card_title">New Year</string>
+    <string name="holiday_card_subtitle">10 questions for each day of the season</string>
+    <string name="holiday_card_completed">Completed today · %1$d of %2$d</string>
+    <string name="holiday_card_streak">Streak: %1$d</string>
+    <string name="holiday_card_day">Day %1$d of 44</string>
+    <string name="event_card_days_left">%d days left</string>
+
+    <string name="mode_halloween">Halloween</string>
+    <string name="mode_halloween_desc">10 spooky questions a day. Oct 25–31!</string>
+    <string name="halloween_card_title">Halloween</string>
+    <string name="halloween_card_subtitle">10 questions for each day of the event</string>
+    <string name="halloween_card_completed">Completed today · %1$d of %2$d</string>
+    <string name="halloween_card_streak">Streak: %1$d</string>
+    <string name="halloween_card_day">Day %1$d of 7</string>
+
+    <string name="mode_space_week">Space Week</string>
+    <string name="mode_space_week_desc">10 space questions a day. Apr 1–12!</string>
+    <string name="space_week_card_title">Space Week</string>
+    <string name="space_week_card_subtitle">10 questions for each day of the event</string>
+    <string name="space_week_card_completed">Completed today · %1$d of %2$d</string>
+    <string name="space_week_card_streak">Streak: %1$d</string>
+    <string name="space_week_card_day">Day %1$d of 12</string>
+
+    <string name="mode_valentines">Valentine\'s Day</string>
+    <string name="mode_valentines_desc">10 love-themed questions a day. Feb 1–14!</string>
+    <string name="valentines_card_title">Valentine\'s Day</string>
+    <string name="valentines_card_subtitle">10 questions for each day of the event</string>
+    <string name="valentines_card_completed">Completed today · %1$d of %2$d</string>
+    <string name="valentines_card_streak">Streak: %1$d</string>
+    <string name="valentines_card_day">Day %1$d of 14</string>
+
+    <string name="mode_womens_day">Women\'s Day</string>
+    <string name="mode_womens_day_desc">10 questions about women and spring. Mar 1–8!</string>
+    <string name="womens_day_card_title">Women\'s Day</string>
+    <string name="womens_day_card_subtitle">10 questions for each day of the event</string>
+    <string name="womens_day_card_completed">Completed today · %1$d of %2$d</string>
+    <string name="womens_day_card_streak">Streak: %1$d</string>
+    <string name="womens_day_card_day">Day %1$d of 8</string>
+
+    <string name="mode_victory_day">Victory Day</string>
+    <string name="mode_victory_day_desc">10 questions about history and heroes. May 1–9!</string>
+    <string name="victory_day_card_title">Victory Day</string>
+    <string name="victory_day_card_subtitle">10 questions for each day of the event</string>
+    <string name="victory_day_card_completed">Completed today · %1$d of %2$d</string>
+    <string name="victory_day_card_streak">Streak: %1$d</string>
+    <string name="victory_day_card_day">Day %1$d of 9</string>
+
+    <string name="mode_duel">Duel</string>
+    <string name="mode_duel_desc">Two on one phone or against a bot — first to %1$d points wins</string>
+
+    <string name="duel_variant_hotseat">Two players</string>
+    <string name="duel_variant_hotseat_desc">Take turns sides of one phone</string>
+    <string name="duel_variant_bot">Against bot</string>
+    <string name="duel_variant_bot_desc">Play solo against the app</string>
+    <string name="duel_player_default_1">Player 1</string>
+    <string name="duel_player_default_2">Player 2</string>
+    <string name="duel_your_name">Your name</string>
+    <string name="duel_bot_title">Choose your opponent</string>
+    <string name="duel_bot_name_turtle">Turtle</string>
+    <string name="duel_bot_name_owl">Owl</string>
+    <string name="duel_bot_name_falcon">Falcon</string>
+    <string name="duel_bot_easy_desc">Slow and peaceful</string>
+    <string name="duel_bot_medium_desc">Doesn\'t think for long</string>
+    <string name="duel_bot_hard_desc">Lightning fast, rarely misses</string>
+    <string name="duel_rules_title">Rules</string>
+    <string name="duel_rule_first">The first correct answer scores a point</string>
+    <string name="duel_rule_wrong">A wrong answer knocks you out until the end of the round</string>
+    <string name="duel_rule_time">20 seconds per question — nobody scores on timeout</string>
+    <string name="duel_rule_target">First to %1$d points wins the match</string>
+    <string name="duel_start">Start duel</string>
+    <string name="duel_round">Round %1$d</string>
+    <string name="duel_vs">VS</string>
+    <string name="duel_bot_thinking">thinking…</string>
+    <string name="duel_bot_wrong">missed</string>
+    <string name="duel_wins">%1$s wins!</string>
+    <string name="duel_rematch">Rematch</string>
+    <string name="duel_menu">Menu</string>
+    <string name="duel_match_score">%1$d : %2$d</string>
+
+    <string name="daily_result_short">Completed today · %1$d of %2$d</string>
+    <string name="daily_sheet_title">Today\'s result</string>
+    <string name="second_attempt_hint">Play again with an ad</string>
+    <string name="second_attempt_button">Second attempt</string>
+    <string name="second_attempt_dialog_title">Used your daily attempt</string>
+    <string name="second_attempt_dialog_message">You\'ve already played today. Watch a short ad to get another shot and try for your best score!</string>
+    <string name="second_attempt_dialog_watch">Watch ad</string>
+    <string name="daily_sheet_streak">Streak</string>
+    <string name="daily_sheet_score">Score</string>
+    <string name="daily_sheet_correct_value">%1$d of %2$d</string>
+    <string name="daily_sheet_correct">Correct</string>
+    <string name="daily_sheet_tomorrow">New questions tomorrow!</string>
+
+    <!-- Wheel of Fortune -->
+    <string name="wheel_available_in_hours">In %1$d h %2$d min</string>
+    <string name="wheel_available_in_minutes">In %1$d min</string>
+    <string name="wheel_title">Wheel of Fortune</string>
+    <string name="wheel_subtitle">One spin a day — the prize is chosen by luck</string>
+    <string name="wheel_available">Your daily prize is ready!</string>
+    <string name="wheel_spin_button">Spin!</string>
+    <string name="wheel_come_back_tomorrow">Come back tomorrow</string>
+    <string name="quest_daily_title">Daily quest</string>
+    <string name="quest_play_games">Play %1$d games today</string>
+    <string name="quest_claim_reward">Claim extra spin</string>
+    <string name="quest_reward_claimed">Reward claimed</string>
+    <string name="quest_extra_spins">Extra spins: %1$d</string>
+    <string name="wheel_active_double">×2 points for %1$d more min</string>
+    <string name="wheel_active_fifty">50/50</string>
+    <string name="wheel_active_freeze">Freeze</string>
+    <string name="wheel_active_friend">Friend</string>
+    <string name="wheel_active_skip">Skip</string>
+    <string name="wheel_active_hint_count">%1$s: %2$d</string>
+    <string name="wheel_prize_fifty">50/50</string>
+    <string name="wheel_prize_freeze">Freeze</string>
+    <string name="wheel_prize_friend">Friend</string>
+    <string name="wheel_prize_skip">Skip</string>
+    <string name="wheel_won_title">Your prize!</string>
+    <string name="wheel_won_points">+%1$d points added to your total score</string>
+    <string name="wheel_won_double">For 30 minutes, points are doubled in every mode except All-in</string>
+    <string name="wheel_won_fifty">A free 50/50 hint — works without an ad in your next game</string>
+    <string name="wheel_won_freeze">A free timer freeze — works without an ad in timed modes</string>
+    <string name="wheel_won_friend">A free phone-a-friend — works without an ad in Classic and All-in</string>
+    <string name="wheel_won_skip">A free question skip — works without an ad in Perfect mode</string>
+    <string name="wheel_claim">Claim</string>
+
+    <string name="perfect_title">Perfect!</string>
+    <string name="great_title">Great!</string>
+    <string name="game_over_title">Game Over</string>
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Compare Master</string>
+    <string name="onboarding_text_1">Your daily brain workout: four answer choices, short explanations and eight game modes.</string>
+    <string name="onboarding_title_2">One of four</string>
+    <string name="onboarding_text_2">Read the question and pick one of the four options. After every answer you get a short explanation, so facts stick.</string>
+    <string name="onboarding_title_3">8 game modes</string>
+    <string name="onboarding_text_3">Classic, Time Attack, All In, Journey, Perfect, Survival, Daily Challenge and Duel. Start with Classic — then try the rest.</string>
+    <string name="onboarding_title_4">Wheel &amp; hints</string>
+    <string name="onboarding_text_4">Spin the wheel once a day: points, a ×2 boost for 30 minutes and hint charges. 50/50, timer freeze, phone-a-friend and skip are there when you need them.</string>
+    <string name="onboarding_title_5">Grow your collection</string>
+    <string name="onboarding_text_5">56 achievements, 7 ranks, stats and Journey stars. Play every day to keep your challenge streak alive.</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Start playing</string>
+    <string name="onboarding_close">Close</string>
+    <string name="correct_out_of">Correct: %d out of %d</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_to_menu">Back to Menu</string>
+    <string name="share_result_button">Share result</string>
+    <string name="share_result_chooser">Share your result</string>
+    <string name="share_result_text">I scored %2$d points in %1$s — %3$d/%4$d correct (%5$d%%) in %6$s mode! Can you beat me?</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_mix">Mix</string>
+    <string name="difficulty_label">Difficulty</string>
+    <string name="difficulty_choose">Choose</string>
+
+    <!-- Селектор жанров (издание «Музыка») -->
+    <string name="genres_label">Genres</string>
+    <string name="genres_apply">Apply</string>
+    <string name="genres_all">All genres</string>
+    <string name="genres_hint">Filter questions by music genre</string>
+    <string name="genre_rock">Rock</string>
+    <string name="genre_metal">Metal</string>
+    <string name="genre_pop">Pop</string>
+    <string name="genre_hiphop">Hip-Hop</string>
+    <string name="genre_electronic">Electronic</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="mode_difficulty_hint">Tap to change it in Settings</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="difficulty_expert">Expert</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Statistics</string>
+    <string name="statistics_by_mode">By mode</string>
+    <string name="recent_games">Recent games</string>
+    <string name="statistics_error">Failed to load statistics</string>
+    <string name="games_played">Games played</string>
+    <string name="correct_answers">Correct answers</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="best_score">Best score</string>
+    <string name="best_mode">Best mode</string>
+    <!-- Achievements -->
+    <string name="achievements_title">Achievements</string>
+    <string name="close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="achievements_unlocked">Unlocked</string>
+    <string name="achievements_unlocked_count">achievements unlocked</string>
+
+    <!-- Collection (event cards showcase) -->
+    <string name="collection_title">Collection</string>
+    <string name="collection_subtitle">%1$d of 6 cards collected</string>
+    <string name="collection_button_desc">Open card collection</string>
+    <string name="collection_locked_title">\?\?\?</string>
+    <string name="collection_locked_hint">Complete the event fully to unlock this card</string>
+    <string name="collection_collected">Collected</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_sound">Sound</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">Auto</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_reset_stats">Reset statistics</string>
+    <string name="settings_personalized_ads">Personalized ads</string>
+    <string name="settings_reset">Reset</string>
+    <string name="settings_about">About</string>
+    <string name="settings_more_games">More games</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_close">Close</string>
+    <string name="settings_section_sound">SOUND</string>
+    <string name="settings_section_appearance">APPEARANCE</string>
+    <string name="settings_section_difficulty">DIFFICULTY</string>
+    <string name="settings_section_data">DATA</string>
+
+    <!-- Reset dialog -->
+    <string name="reset_stats_title">Reset statistics?</string>
+    <string name="reset_stats_message">Results, achievements and Journey progress will be permanently deleted. Are you sure?</string>
+
+    <!-- About dialog -->
+    <string name="about_title">About</string>
+    <string name="about_app_name">Compare Master</string>
+    <string name="about_version">Version</string>
+    <string name="about_modes">Game with 7 modes:</string>
+    <string name="about_mode_classic">• Classic</string>
+    <string name="about_mode_time">• Time Attack</string>
+    <string name="about_mode_survival">• Survival</string>
+    <string name="about_mode_perfect">• Perfect Run</string>
+    <string name="about_mode_all_in">• All In</string>
+    <string name="about_mode_duel">• Duel</string>
+    <string name="about_mode_journey">• Journey</string>
+    <string name="about_copyright">© 2026 ABVSoft</string>
+    <string name="settings_music">Music</string>
+
+    <!-- Theme change dialog -->
+<!-- Language change dialog -->
+    <string name="change_language_title">Change language?</string>
+    <string name="change_language_message">The app will restart to apply the new language.</string>
+
+    <string name="apply">Apply</string>
+    <string name="select_mode_title">Select mode</string>
+    <string name="mode_carousel_hint">Swipe to choose a mode</string>
+    <string name="mode_card_open">Open</string>
+    <string name="mode_card_setup">Set up</string>
+    <string name="home_tab_wheel">Wheel</string>
+    <string name="home_tab_daily">Daily</string>
+    <string name="home_tab_events">Events</string>
+
+    <string name="exit_game_title">Exit game?</string>
+    <string name="exit_game_message">Current progress will not be saved. Are you sure?</string>
+    <string name="exit">Exit</string>
+    <string name="continue_game">Continue game</string>
+    <string name="question_counter">Question %d/%d</string>
+    <string name="skip_button">Skip (left: %d)</string>
+    <string name="hint_fifty_button">50/50</string>
+    <string name="hint_fifty_desc">remove two wrong</string>
+    <string name="hint_freeze_button">Freeze</string>
+    <string name="hint_freeze_desc">no timer this turn</string>
+    <string name="hint_freeze_active">Timer frozen this turn!</string>
+    <string name="correct_answer">CORRECT!</string>
+    <string name="wrong_answer">WRONG</string>
+    <string name="continue_button">Continue</string>
+    <string name="lives_remaining">Lives left: %d</string>
+    <string name="new_achievements_title">NEW ACHIEVEMENTS!</string>
+
+    <string name="journey_stars_collected">Stars collected: %d</string>
+    <string name="journey_level">Level %d</string>
+    <string name="journey_level_info">%d questions, need %d correct</string>
+
+    <!-- Rating dialog -->
+    <string name="rating_dialog_title">Rate the app</string>
+    <string name="rating_dialog_message">Do you like the game? Please rate us on Google Play!</string>
+    <string name="rating_dialog_rate">Rate</string>
+    <string name="rating_dialog_remind">Remind later</string>
+    <string name="rating_dialog_never">Don\'t show</string>
+
+    <!-- Main Menu Buttons -->
+    <string name="play_button">PLAY</string>
+    <string name="statistics_button">STATISTICS</string>
+    <string name="achievements_button">ACHIEVEMENTS</string>
+    <string name="settings_button">SETTINGS</string>
+    <string name="tab_home">HOME</string>
+    <string name="menu_subtitle">Your daily brain workout</string>
+
+    <string name="achievement_received">Achievement unlocked!</string>
+
+    <!-- Journey: заблокированный уровень -->
+    <string name="level_info_play">Play</string>
+    <string name="level_replay_title">Level Completed</string>
+    <string name="level_replay_button">Play Again</string>
+    <string name="level_locked_title">Level locked</string>
+    <string name="level_locked_message">To unlock this level, complete level %d first</string>
+
+    <!-- ResultsScreen -->
+    <string name="score_label">SCORE</string>
+    <string name="correct_label">Correct</string>
+    <string name="wrong_label">Wrong</string>
+    <string name="accuracy_label">Accuracy</string>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+
+    <!-- Games -->
+    <string name="achievement_first_game_title">First Game</string>
+    <string name="achievement_first_game_desc">Play your first game</string>
+    <string name="achievement_games_10_title">10 Games</string>
+    <string name="achievement_games_10_desc">Play 10 games</string>
+    <string name="achievement_games_50_title">50 Games</string>
+    <string name="achievement_games_50_desc">Play 50 games</string>
+    <string name="achievement_games_100_title">100 Games</string>
+    <string name="achievement_games_100_desc">Play 100 games</string>
+    <string name="achievement_games_500_title">500 Games</string>
+    <string name="achievement_games_500_desc">Play 500 games</string>
+
+    <!-- Perfect games -->
+    <string name="achievement_perfect_score_title">Perfect!</string>
+    <string name="achievement_perfect_score_desc">Answer all questions correctly in one game</string>
+    <string name="achievement_perfect_5_title">5 Perfect Games</string>
+    <string name="achievement_perfect_5_desc">Play 5 games without mistakes</string>
+    <string name="achievement_perfect_10_title">10 Perfect Games</string>
+    <string name="achievement_perfect_10_desc">Play 10 games without mistakes</string>
+    <string name="achievement_perfect_25_title">25 Perfect Games</string>
+    <string name="achievement_perfect_25_desc">Play 25 games without mistakes</string>
+    <string name="achievement_perfect_50_title">50 Perfect Games</string>
+    <string name="achievement_perfect_50_desc">Play 50 games without mistakes</string>
+
+    <!-- Streaks -->
+    <string name="achievement_streak_3_title">3 in a Row</string>
+    <string name="achievement_streak_3_desc">Give 3 correct answers in a row</string>
+    <string name="achievement_streak_5_title">5 in a Row</string>
+    <string name="achievement_streak_5_desc">Give 5 correct answers in a row</string>
+    <string name="achievement_streak_10_title">10 in a Row</string>
+    <string name="achievement_streak_10_desc">Give 10 correct answers in a row</string>
+    <string name="achievement_streak_15_title">15 in a Row</string>
+    <string name="achievement_streak_15_desc">Give 15 correct answers in a row</string>
+    <string name="achievement_streak_20_title">20 in a Row</string>
+    <string name="achievement_streak_20_desc">Give 20 correct answers in a row</string>
+    <string name="achievement_streak_30_title">30 in a Row</string>
+    <string name="achievement_streak_30_desc">Give 30 correct answers in a row</string>
+    <string name="achievement_streak_50_title">50 in a Row</string>
+    <string name="achievement_streak_50_desc">Give 50 correct answers in a row</string>
+
+    <!-- Score in one game -->
+    <string name="achievement_score_100_title">100 Points</string>
+    <string name="achievement_score_100_desc">Score 100 points in one game</string>
+    <string name="achievement_score_200_title">200 Points</string>
+    <string name="achievement_score_200_desc">Score 200 points in one game</string>
+    <string name="achievement_score_300_title">300 Points</string>
+    <string name="achievement_score_300_desc">Score 300 points in one game</string>
+    <string name="achievement_score_400_title">400 Points</string>
+    <string name="achievement_score_400_desc">Score 400 points in one game</string>
+
+    <!-- Score overall -->
+    <string name="achievement_score_overall_500_title">500 Total Points</string>
+    <string name="achievement_score_overall_500_desc">Score 500 points in total</string>
+    <string name="achievement_score_overall_1000_title">1000 Total Points</string>
+    <string name="achievement_score_overall_1000_desc">Score 1000 points in total</string>
+    <string name="achievement_score_overall_5000_title">5000 Total Points</string>
+    <string name="achievement_score_overall_5000_desc">Score 5000 points in total</string>
+    <string name="achievement_score_overall_10000_title">10000 Total Points</string>
+    <string name="achievement_score_overall_10000_desc">Score 10000 points in total</string>
+    <string name="achievement_score_overall_25000_title">25000 Total Points</string>
+    <string name="achievement_score_overall_25000_desc">Score 25000 points in total</string>
+    <string name="achievement_score_overall_50000_title">50000 Total Points</string>
+    <string name="achievement_score_overall_50000_desc">Score 50000 points in total</string>
+    <string name="achievement_score_overall_100000_title">100000 Total Points</string>
+    <string name="achievement_score_overall_100000_desc">Score 100000 points in total</string>
+
+    <!-- Correct answers overall -->
+    <string name="achievement_correct_50_title">50 Correct</string>
+    <string name="achievement_correct_50_desc">Give 50 correct answers</string>
+    <string name="achievement_correct_100_title">100 Correct</string>
+    <string name="achievement_correct_100_desc">Give 100 correct answers</string>
+    <string name="achievement_correct_500_title">500 Correct</string>
+    <string name="achievement_correct_500_desc">Give 500 correct answers</string>
+    <string name="achievement_correct_1000_title">1000 Correct</string>
+    <string name="achievement_correct_1000_desc">Give 1000 correct answers</string>
+    <string name="achievement_correct_5000_title">5000 Correct</string>
+    <string name="achievement_correct_5000_desc">Give 5000 correct answers</string>
+    <string name="achievement_correct_10000_title">10000 Correct</string>
+    <string name="achievement_correct_10000_desc">Give 10000 correct answers</string>
+
+    <!-- Mode masters -->
+    <string name="achievement_classic_master_title">Classic Master</string>
+    <string name="achievement_classic_master_desc">Play 10 games in Classic mode</string>
+    <string name="achievement_time_master_title">Time Master</string>
+    <string name="achievement_time_master_desc">Play 10 games in Time Attack mode</string>
+    <string name="achievement_survival_master_title">Survival Master</string>
+    <string name="achievement_survival_master_desc">Play 10 games in Survival mode</string>
+    <string name="achievement_perfect_master_title">Perfect Master</string>
+    <string name="achievement_perfect_master_desc">Play 10 games in Perfect mode</string>
+    <string name="achievement_journey_master_title">Journey Master</string>
+    <string name="achievement_journey_master_desc">Play 5 games in Journey mode</string>
+
+    <!-- Ultra masters -->
+    <string name="achievement_classic_legend_title">Classic Legend</string>
+    <string name="achievement_classic_legend_desc">Play 50 games in Classic mode</string>
+    <string name="achievement_time_legend_title">Time Legend</string>
+    <string name="achievement_time_legend_desc">Play 50 games in Time Attack mode</string>
+    <string name="achievement_survival_legend_title">Survival Legend</string>
+    <string name="achievement_survival_legend_desc">Play 50 games in Survival mode</string>
+
+    <!-- All modes / all masters -->
+    <string name="achievement_all_modes_played_title">All Modes</string>
+    <string name="achievement_all_modes_played_desc">Play 5 games in each mode</string>
+    <string name="achievement_all_masters_title">All Masters</string>
+    <string name="achievement_all_masters_desc">Unlock all Master achievements</string>
+
+    <string name="journey_level_passed">Level Passed!</string>
+    <string name="journey_level_failed">Level Failed</string>
+    <string name="journey_result_stats">Correct: %1$d of %2$d (need %3$d)</string>
+
+    <string name="journey_back_to_map">Back to Map</string>
+
+    <!-- Ranks -->
+    <string name="rank_player">Player</string>
+    <string name="rank_beginner">Beginner</string>
+    <string name="rank_amateur">Amateur</string>
+    <string name="rank_experienced">Experienced</string>
+    <string name="rank_expert">Expert</string>
+    <string name="rank_master">Master</string>
+    <string name="rank_legend">Legend</string>
+
+    <!-- Rank progress -->
+    <string name="rank_progress_to_next">To «%1$s» — %2$s</string>
+    <string name="rank_max_reached">Maximum rank reached</string>
+
+    <string name="rank_up_title">New Rank!</string>
+    <string name="rank_up_description">Great job! Your new rank is — %1$s</string>
+
+    <string name="journey_levels_completed">Levels completed</string>
+    <string name="journey_stars">Stars</string>
+    <string name="journey_best_result">Best result</string>
+
+    <!-- Ads consent -->
+    <string name="ads_consent_title">Privacy &amp; Ads</string>
+
+    <string name="ads_consent_message">
+        We use advertising to support the development of the game. You can allow the processing of personal data
+        for personalized ads, or decline. If you decline, ads will still be shown, but they will not be tailored
+        to your interests. You can change your choice at any time in the app settings.
+    </string>
+
+    <string name="ads_consent_allow">Allow</string>
+
+    <string name="ads_consent_decline">Decline</string>
+
+    <string name="ads_consent_privacy_policy">Privacy Policy</string>
+    <string name="about_app">About the Project</string>
+
+    <string name="privacy_policy_url" translatable="false">https://sanek110690.github.io/quiz-master-privacy-policy/</string>
+    <string name="about_url" translatable="false">https://sanek110690.github.io/quiz-master-about/</string>
+    <string name="more_games_url" translatable="false">https://play.google.com/store/apps/developer?id=ABVSoft</string>
+
+    <string name="watch_ad_for_life">Watch ad and +1 life</string>
+    <string name="double_score_with_ad">Watch ad and ×2 score</string>
+    <string name="ad_not_ready">The ad is still loading, please try again later</string>
+    <string name="ad_not_completed">The ad wasn\'t watched to the end — no reward</string>
+
+    <string name="skips_finished_title">No skips left</string>
+    <string name="skips_finished_description">Watch an ad to get one more skip</string>
+    <string name="watch_ad_for_skip">Watch ad → +1 skip</string>
+    <string name="skip_with_ad_button">Skip with ad</string>
+    <string name="cancel_button">Cancel</string>
+
+    <string name="hint_ad_title">50/50 hint</string>
+    <string name="hint_ad_description">Watch an ad and we\'ll remove two wrong options</string>
+    <string name="watch_ad_for_hint">Watch ad → 50/50</string>
+    <string name="freeze_ad_title">Freeze time</string>
+    <string name="freeze_ad_description">Watch an ad and the timer will stop for this turn</string>
+    <string name="watch_ad_for_freeze">Watch ad → Freeze</string>
+    <string name="phone_friend_button">Friend</string>
+    <string name="phone_friend_desc">suggest an answer</string>
+    <string name="phone_friend_ad_title">Phone a friend</string>
+    <string name="phone_friend_ad_description">Watch an ad and call a friend for advice</string>
+    <string name="watch_ad_for_phone_friend">Watch ad → Call</string>
+    <string name="phone_friend_calling_title">Calling a friend…</string>
+    <string name="phone_friend_advice_text">I think it\'s %s. %s</string>
+    <string name="phone_friend_dismiss">Thanks, friend!</string>
+
+    <!-- Звонок другу: имена друзей и самооценка совета (PhoneFriendResultSheet).
+         Имена и фразы синхронизированы по смыслу в values-ru. -->
+    <string-array name="friend_names">
+        <item>Alex</item>
+        <item>Maria</item>
+        <item>Dmitry</item>
+        <item>Elena</item>
+        <item>Sergey</item>
+        <item>Anna</item>
+        <item>Ivan</item>
+        <item>Olga</item>
+        <item>Pavel</item>
+        <item>Natalie</item>
+    </string-array>
+    <string name="friend_confidence_sure">I\'m almost sure!</string>
+    <string name="friend_confidence_likely">most likely</string>
+    <string name="friend_confidence_maybe">maybe</string>
+    <string name="friend_confidence_unsure">not sure, but…</string>
+
+    <string name="achievement_journey_first_level_title">First Step</string>
+    <string name="achievement_journey_first_level_desc">Complete the first Journey level</string>
+
+    <string name="achievement_journey_world_1_title">Beginner</string>
+    <string name="achievement_journey_world_1_desc">Complete the Beginner world</string>
+
+    <string name="achievement_journey_world_2_title">Amateur</string>
+    <string name="achievement_journey_world_2_desc">Complete the Amateur world</string>
+
+    <string name="achievement_journey_world_3_title">Expert</string>
+    <string name="achievement_journey_world_3_desc">Complete the Expert world</string>
+
+    <string name="achievement_journey_world_4_title">Master</string>
+    <string name="achievement_journey_world_4_desc">Complete the Master world</string>
+
+    <string name="achievement_journey_world_5_title">Legend</string>
+    <string name="achievement_journey_world_5_desc">Complete the Legend world</string>
+
+    <string name="achievement_journey_stars_30_title">Star Collector</string>
+    <string name="achievement_journey_stars_30_desc">Collect 30 stars in Journey</string>
+
+    <string name="achievement_journey_stars_60_title">Star Hunter</string>
+    <string name="achievement_journey_stars_60_desc">Collect 60 stars in Journey</string>
+
+    <string name="achievement_journey_stars_90_title">Star Lord</string>
+    <string name="achievement_journey_stars_90_desc">Collect all 90 stars in Journey</string>
+
+    <string name="achievement_journey_perfect_10_title">Flawless</string>
+    <string name="achievement_journey_perfect_10_desc">Complete 10 levels with 3 stars</string>
+
+    <string name="achievement_journey_completed_title">Traveler</string>
+    <string name="achievement_journey_completed_desc">Complete all 30 Journey levels</string>
+
+    <!-- Seasonal Events -->
+    <string name="achievement_event_holiday_title">Frost Master</string>
+    <string name="achievement_event_holiday_desc">Complete all 44 days of the Holiday Event</string>
+    <string name="achievement_event_halloween_title">Spooky Veteran</string>
+    <string name="achievement_event_halloween_desc">Complete all 7 days of Halloween</string>
+    <string name="achievement_event_space_week_title">Space Explorer</string>
+    <string name="achievement_event_space_week_desc">Complete all 12 days of Space Week</string>
+    <string name="achievement_event_valentines_title">Hopeless Romantic</string>
+    <string name="achievement_event_valentines_desc">Complete all 14 days of Valentine\'s Day</string>
+    <string name="achievement_event_womens_day_title">Spring Champion</string>
+    <string name="achievement_event_womens_day_desc">Complete all 8 days of Women\'s Day</string>
+    <string name="achievement_event_victory_day_title">Victory Hero</string>
+    <string name="achievement_event_victory_day_desc">Complete all 9 days of Victory Day</string>
+
+    <!-- Notifications -->
+    <string name="settings_section_notifications">NOTIFICATIONS</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="notification_journey_title">Continue your journey!</string>
+    <string name="notification_journey_text">You stopped at level %1$d. Can you go further?</string>
+
+    <string name="notification_streak_title">Keep your streak going!</string>
+    <string name="notification_streak_text">You have %1$d correct answers in a row. Can you make it even longer?</string>
+
+    <string name="notification_achievement_title">Almost there!</string>
+    <string name="notification_achievement_text">%1$d left to unlock «%2$s».</string>
+
+    <string name="notification_rank_title">New rank is close!</string>
+    <string name="notification_rank_text">%2$d points left to reach «%1$s».</string>
+    <string name="notification_general_title">We miss you!</string>
+    <string name="notification_general_text">Test your knowledge — a few questions are waiting for you!</string>
+    <string name="notification_fact_title">Did you know?</string>
+    <string name="notification_fact_cta">Open the game — there are many more facts waiting for you!</string>
+
+    <string name="notification_event_tomorrow_title">Event starts tomorrow!</string>
+    <string name="notification_event_tomorrow_text">%1$s begins tomorrow. Get ready for daily questions!</string>
+
+    <string name="notification_channel_reminders">Reminders</string>
+    <string name="notification_channel_reminders_desc">Progress reminders and reasons to come back</string>
+    <string name="notification_channel_achievements">Achievements</string>
+    <string name="notification_channel_achievements_desc">Achievements and ranks that are almost unlocked</string>
+    <string name="settings_test_notification">Test notification</string>
+    <string name="settings_test_fact">Test fact notification</string>
+    <string name="combo_streak">%d in a row</string>
+
+    <string name="statistics_events">Seasonal Events</string>
+    <string name="event_stat_progress">%1$d / %2$d days</string>
+
+    <string name="settings_debug_event_override">Event Override</string>
+    <string name="settings_debug_override_none">None — events show in season only</string>
+    <string name="settings_debug_clear">Clear override</string>
+
+    <!-- Mistakes review -->
+    <string name="review_mistakes_title">Review mistakes</string>
+    <string name="review_mistakes_button">Review mistakes (%1$d)</string>
+    <string name="review_mistake_detail">You chose: %1$s · Correct: %2$s</string>
+
+</resources>

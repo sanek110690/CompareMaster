@@ -1,0 +1,1048 @@
+{
+ "packId": "quiz-halloween-en-v1",
+ "name": "Halloween Quiz",
+ "version": 1,
+ "language": "en",
+ "questions": [
+  {
+   "id": "hw001",
+   "text": "Where did Halloween originate?",
+   "options": [
+    "Germany",
+    "United States",
+    "Ireland",
+    "Mexico"
+   ],
+   "correctIndex": 2,
+   "explanation": "Halloween comes from the Celtic festival Samhain in Ireland.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw002",
+   "text": "Who was the jack-o'-lantern originally about?",
+   "options": [
+    "A Scottish king",
+    "A man who tricked the Devil",
+    "A firefly",
+    "A castle keeper"
+   ],
+   "correctIndex": 1,
+   "explanation": "Stingy Jack tricked the Devil and wandered with a coal in a carved turnip.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw003",
+   "text": "What vegetable was first used for jack-o'-lanterns?",
+   "options": [
+    "Pumpkin",
+    "Turnip",
+    "Potato",
+    "Beetroot"
+   ],
+   "correctIndex": 1,
+   "explanation": "Irish immigrants used turnips; pumpkins were adopted in America.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw004",
+   "text": "How did trick-or-treating originate?",
+   "options": [
+    "A Victorian party game",
+    "Candy company marketing",
+    "A medieval practice of souling",
+    "A Scottish New Year tradition"
+   ],
+   "correctIndex": 3,
+   "explanation": "Poor people visited houses for soul cakes in exchange for prayers.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw005",
+   "text": "What color were the first electric Halloween lights?",
+   "options": [
+    "Orange",
+    "Purple",
+    "Green",
+    "White"
+   ],
+   "correctIndex": 0,
+   "explanation": "Orange was the default color of early electric Halloween lighting.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw006",
+   "text": "Which country celebrates Day of the Dead around Halloween?",
+   "options": [
+    "Spain",
+    "Brazil",
+    "Mexico",
+    "Philippines"
+   ],
+   "correctIndex": 2,
+   "explanation": "Día de los Muertos is celebrated on November 1–2 in Mexico.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw007",
+   "text": "What does a black cat symbolize in Halloween folklore?",
+   "options": [
+    "Good luck",
+    "Wisdom",
+    "A witch's familiar",
+    "Rain"
+   ],
+   "correctIndex": 2,
+   "explanation": "Black cats were believed to be witches' companions or shape-shifted witches.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw008",
+   "text": "When did Halloween become popular in the United States?",
+   "options": [
+    "1700s",
+    "1800s",
+    "1900s",
+    "2000s"
+   ],
+   "correctIndex": 2,
+   "explanation": "Irish immigrants brought traditions in the 1800s; the holiday boomed in the early 1900s.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw009",
+   "text": "What candy is the most popular for Halloween in the US?",
+   "options": [
+    "Chocolate bars",
+    "Candy corn",
+    "Lollipops",
+    "Gummy bears"
+   ],
+   "correctIndex": 0,
+   "explanation": "Chocolate bars like Snickers and Reese's are consistently top sellers.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw010",
+   "text": "Why are bats associated with Halloween?",
+   "options": [
+    "They migrate in October",
+    "They live in caves and castles",
+    "They drink blood like vampires",
+    "They were used in medieval potions"
+   ],
+   "correctIndex": 0,
+   "explanation": "Bats roost in caves and abandoned buildings — perfect for the spooky aesthetic.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw011",
+   "text": "What does Samhain literally mean?",
+   "options": [
+    "First snow",
+    "Summer's end",
+    "Year's end",
+    "Fire festival"
+   ],
+   "correctIndex": 0,
+   "explanation": "Samhain marked the harvest's end and the beginning of the dark half of the year for Celts.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw012",
+   "text": "Who were the Druids in the context of Samhain?",
+   "options": [
+    "War chiefs",
+    "Kings",
+    "Traders",
+    "Celtic priests"
+   ],
+   "correctIndex": 3,
+   "explanation": "Druids performed rituals and lit sacred bonfires during Samhain celebrations.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw013",
+   "text": "Why did Celts light bonfires on Samhain?",
+   "options": [
+    "For warmth",
+    "To ward off evil spirits",
+    "For cooking",
+    "To light the way home"
+   ],
+   "correctIndex": 2,
+   "explanation": "Celts believed bonfires protected against evil spirits when the veil between worlds thinned.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw014",
+   "text": "What Roman festival influenced Halloween traditions?",
+   "options": [
+    "Feralia",
+    "Saturnalia",
+    "Lupercalia",
+    "Palilia"
+   ],
+   "correctIndex": 0,
+   "explanation": "Feralia — a Roman day of remembrance for the dead — blended with Celtic Samhain.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw015",
+   "text": "Which pope moved All Saints' Day to November 1?",
+   "options": [
+    "Gregory I",
+    "Leo III",
+    "Gregory IV",
+    "Urban II"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pope Gregory IV established November 1 as All Saints' Day in 835 CE to replace Samhain.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw016",
+   "text": "Why do people wear costumes on Halloween?",
+   "options": [
+    "To confuse spirits",
+    "To stay warm",
+    "For a fashion show",
+    "To hide from neighbors"
+   ],
+   "correctIndex": 1,
+   "explanation": "Celts wore animal skins so spirits wouldn't recognize them and take them to the otherworld.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw017",
+   "text": "What color besides orange is traditionally associated with Halloween?",
+   "options": [
+    "Red",
+    "Blue",
+    "Green",
+    "Black"
+   ],
+   "correctIndex": 3,
+   "explanation": "Black symbolizes death, darkness, and the underworld — central themes of the holiday.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw018",
+   "text": "When was the first official city-wide Halloween celebration in the US?",
+   "options": [
+    "1789",
+    "1921",
+    "1845",
+    "1900"
+   ],
+   "correctIndex": 1,
+   "explanation": "Anoka, Minnesota hosted the first city-wide Halloween celebration in 1921.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw019",
+   "text": "Which European country first celebrated Halloween at scale?",
+   "options": [
+    "Ireland",
+    "France",
+    "Germany",
+    "Italy"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ireland kept Samhain traditions alive and later exported them to America via emigrants.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw020",
+   "text": "When did American-style Halloween return to the UK?",
+   "options": [
+    "1890s",
+    "1990s",
+    "1950s",
+    "2010s"
+   ],
+   "correctIndex": 1,
+   "explanation": "Modern Halloween returned from the US to Britain in the 1990s through films and marketing.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw021",
+   "text": "Which tree is associated with Halloween?",
+   "options": [
+    "Hazel",
+    "Oak",
+    "Yew",
+    "Willow"
+   ],
+   "correctIndex": 2,
+   "explanation": "Yew is a tree of death and eternity, often found in graveyards and linked to Samhain.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw022",
+   "text": "Which gemstone is considered a Halloween amulet?",
+   "options": [
+    "Emerald",
+    "Ruby",
+    "Sapphire",
+    "Opal"
+   ],
+   "correctIndex": 2,
+   "explanation": "Black opal — a stone of protection and mystery — is popular in Halloween jewelry.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw023",
+   "text": "Who are banshees in Irish folklore?",
+   "options": [
+    "Witches",
+    "Fairies",
+    "Death-foretelling spirits",
+    "Bats"
+   ],
+   "correctIndex": 1,
+   "explanation": "A banshee is a female spirit whose wail foretells someone's death in the family.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw024",
+   "text": "How could you identify a witch according to folklore?",
+   "options": [
+    "Crooked nose",
+    "Cold hand",
+    "Black teeth",
+    "Limping gait"
+   ],
+   "correctIndex": 2,
+   "explanation": "A witch was said to have cold hands — a sign of soullessness and a pact with the devil.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw025",
+   "text": "Which animal is NOT associated with Halloween?",
+   "options": [
+    "Owl",
+    "Spider",
+    "Raven",
+    "Dolphin"
+   ],
+   "correctIndex": 3,
+   "explanation": "Dolphins symbolize friendliness and rescue — unrelated to Halloween's spooky themes.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw026",
+   "text": "How many legs does a spider have?",
+   "options": [
+    "Eight",
+    "Six",
+    "Ten",
+    "Twelve"
+   ],
+   "correctIndex": 2,
+   "explanation": "Spiders are eight-legged arachnids — popular Halloween symbols along with their webs.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw027",
+   "text": "Which mythical creature is especially afraid of crosses?",
+   "options": [
+    "Werewolf",
+    "Zombie",
+    "Vampire",
+    "Ghost"
+   ],
+   "correctIndex": 2,
+   "explanation": "Vampires fear crosses, holy water, and sunlight according to Slavic and Western legends.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw028",
+   "text": "Why are spider webs a common Halloween decoration?",
+   "options": [
+    "Spiders breed in October",
+    "Webs symbolize fate and the thread of life",
+    "Celts hung webs on doors",
+    "Victorian homes used them as decor"
+   ],
+   "correctIndex": 2,
+   "explanation": "Spider webs symbolize life's brevity and the connection between worlds.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw029",
+   "text": "Which ancient Greek myth influenced Halloween imagery?",
+   "options": [
+    "Orpheus and Eurydice",
+    "Perseus and Medusa",
+    "Daedalus and Icarus",
+    "The abduction of Persephone"
+   ],
+   "correctIndex": 3,
+   "explanation": "The myth of Persephone's abduction by Hades is about passing between the world of the living and the dead.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw030",
+   "text": "Which herb did Slavs use to ward off evil on Halloween eve?",
+   "options": [
+    "Wormwood",
+    "Nettle",
+    "Plantain",
+    "Mint"
+   ],
+   "correctIndex": 0,
+   "explanation": "Wormwood was considered a powerful protective herb when the veil between worlds was thin.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw031",
+   "text": "Which vegetable is the main symbol of Halloween?",
+   "options": [
+    "Pumpkin",
+    "Zucchini",
+    "Watermelon",
+    "Melon"
+   ],
+   "correctIndex": 3,
+   "explanation": "The pumpkin became the main symbol in America, replacing the European turnip.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw032",
+   "text": "How much candy does the average American eat on Halloween?",
+   "options": [
+    "3.5 oz",
+    "1.1 lb",
+    "2 lb",
+    "4.4 lb"
+   ],
+   "correctIndex": 3,
+   "explanation": "The average American consumes about 2 pounds (900g) of candy during the Halloween season.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw033",
+   "text": "What is candy corn?",
+   "options": [
+    "Chocolate corn",
+    "Caramel corn",
+    "Chewy corn",
+    "Kernel-shaped candy"
+   ],
+   "correctIndex": 0,
+   "explanation": "Candy corn is chewy kernel-shaped candy popular since the 1880s.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw034",
+   "text": "What is guising in the context of Halloween?",
+   "options": [
+    "Church singing",
+    "Costumed begging for treats",
+    "House decoration with branches",
+    "Harvest gathering"
+   ],
+   "correctIndex": 3,
+   "explanation": "Guising — dressing up and collecting treats — is the direct predecessor of trick-or-treating.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw035",
+   "text": "Which ingredient is essential in a Halloween spider-web pie?",
+   "options": [
+    "Cinnamon",
+    "Ginger",
+    "Pumpkin",
+    "Apple"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pumpkin pie is a classic Halloween dessert, often topped with a spider-web lattice.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw036",
+   "text": "Why are apples popular on Halloween?",
+   "options": [
+    "Harvest symbol and fortune-telling",
+    "Cheaper than candy",
+    "Offered to sacrificial bonfires",
+    "Apples ripen in October"
+   ],
+   "correctIndex": 1,
+   "explanation": "Apples symbolize the harvest; bobbing for apples is a traditional Halloween fortune-telling game.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw037",
+   "text": "What traditional Irish dish is served on Halloween?",
+   "options": [
+    "Stew",
+    "Colcannon",
+    "Potato soup",
+    "Potato pancakes"
+   ],
+   "correctIndex": 1,
+   "explanation": "Colcannon — mashed potatoes with cabbage — has a coin hidden inside for good luck.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw038",
+   "text": "How many pumpkins are sold in the US for Halloween yearly?",
+   "options": [
+    "10 million",
+    "100 million",
+    "500 million",
+    "1 billion"
+   ],
+   "correctIndex": 1,
+   "explanation": "About 100 million pumpkins are sold in the US for Halloween, mostly for carving.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw039",
+   "text": "What drink is most commonly served at Halloween parties?",
+   "options": [
+    "Mulled wine",
+    "Apple cider",
+    "Hot chocolate",
+    "Kvass"
+   ],
+   "correctIndex": 1,
+   "explanation": "Apple cider — a traditional fall drink — is especially popular at Halloween parties in the US.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw040",
+   "text": "What rare spice is sometimes added to Halloween treats?",
+   "options": [
+    "Saffron",
+    "Vanilla",
+    "Cardamom",
+    "Black cumin"
+   ],
+   "correctIndex": 3,
+   "explanation": "Black cumin (kalonji) is occasionally used in Irish Halloween cakes for symbolic bitterness.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw041",
+   "text": "Which film is considered the ultimate Halloween movie?",
+   "options": [
+    "Halloween (1978)",
+    "A Nightmare on Elm Street",
+    "Friday the 13th",
+    "It"
+   ],
+   "correctIndex": 0,
+   "explanation": "John Carpenter's Halloween (1978) set the standard for slasher films.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw042",
+   "text": "Who played Michael Myers in the 1978 Halloween film?",
+   "options": [
+    "John Carpenter",
+    "Jamie Lee Curtis",
+    "Nick Castle",
+    "Donald Pleasence"
+   ],
+   "correctIndex": 2,
+   "explanation": "Nick Castle played Myers in the mask; later roles were played by other actors.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw043",
+   "text": "What is the name of the boy in the movie It?",
+   "options": [
+    "Bill",
+    "Eddie",
+    "Georgie",
+    "Richie"
+   ],
+   "correctIndex": 2,
+   "explanation": "Georgie Denbrough meets Pennywise at the storm drain at the film's beginning.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw044",
+   "text": "Which film has the highest October box office?",
+   "options": [
+    "Joker",
+    "Halloween",
+    "It",
+    "Venom"
+   ],
+   "correctIndex": 0,
+   "explanation": "Joker (2019) earned over $1 billion, becoming October's highest-grossing film.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw045",
+   "text": "Which actor played Dracula the most times?",
+   "options": [
+    "Bela Lugosi",
+    "Christopher Lee",
+    "Gary Oldman",
+    "Luke Evans"
+   ],
+   "correctIndex": 1,
+   "explanation": "Christopher Lee played Dracula in seven Hammer Horror films.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw046",
+   "text": "What is Michael Jackson's famous zombie dance called?",
+   "options": [
+    "Moonwalk",
+    "Coffin dance",
+    "Zombie dance",
+    "Death waltz"
+   ],
+   "correctIndex": 2,
+   "explanation": "The zombie dance in Michael Jackson's Thriller video became an iconic Halloween symbol.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw047",
+   "text": "When was Michael Jackson's Thriller video released?",
+   "options": [
+    "1981",
+    "1983",
+    "1985",
+    "1987"
+   ],
+   "correctIndex": 1,
+   "explanation": "Thriller premiered in 1983 and remains one of the greatest music videos ever.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw048",
+   "text": "Who directed The Exorcist?",
+   "options": [
+    "Roman Polanski",
+    "William Friedkin",
+    "Steven Spielberg",
+    "John Boorman"
+   ],
+   "correctIndex": 1,
+   "explanation": "William Friedkin directed The Exorcist (1973), a classic possession horror film.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw049",
+   "text": "What is the name of Dracula's daughter's friend in Stoker's novel?",
+   "options": [
+    "Mina",
+    "Lucy",
+    "Elizabeth",
+    "Anna"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mina Harker is one of the central characters in Bram Stoker's Dracula.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw050",
+   "text": "Which studio produced the most horror films in history?",
+   "options": [
+    "Universal",
+    "Paramount",
+    "Hammer Film",
+    "A24"
+   ],
+   "correctIndex": 2,
+   "explanation": "Britain's Hammer Film Productions made dozens of horror films in the 1950s–1970s.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw051",
+   "text": "What is the Chinese spring ancestor festival called?",
+   "options": [
+    "Yuanxiao",
+    "Qingming",
+    "Duanwu",
+    "Chongyang"
+   ],
+   "correctIndex": 1,
+   "explanation": "Qingming (Tomb Sweeping Day) is a spring festival honoring ancestors.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw052",
+   "text": "Which Japanese summer festival honors ancestral spirits?",
+   "options": [
+    "Obon",
+    "Hanami",
+    "Matsuri",
+    "Shogatsu"
+   ],
+   "correctIndex": 0,
+   "explanation": "Obon is a Buddhist festival in July–August with dances and spirit remembrance.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw053",
+   "text": "Where is Día de los Sustos (Day of Frights) celebrated?",
+   "options": [
+    "Mexico",
+    "Peru",
+    "Ecuador",
+    "Bolivia"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bolivia celebrates Día de los Sustos on November 8 — a unique fear festival.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw054",
+   "text": "What is Guy Fawkes Night in the UK?",
+   "options": [
+    "Carnival",
+    "November 5 fireworks",
+    "Costume day",
+    "Bonfire night"
+   ],
+   "correctIndex": 3,
+   "explanation": "On November 5, Brits burn Guy Fawkes effigies and set off fireworks.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw055",
+   "text": "Which Slavic festival is closest to Halloween?",
+   "options": [
+    "Maslenitsa",
+    "Rusal Week",
+    "Ivan Kupala",
+    "Koliada"
+   ],
+   "correctIndex": 1,
+   "explanation": "Rusal Week is a time of spirit remembrance when rusalki (water nymphs) leave the water.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw056",
+   "text": "What do Mexicans place on Día de Muertos altars?",
+   "options": [
+    "Flowers and food",
+    "Money",
+    "Toys",
+    "Books"
+   ],
+   "correctIndex": 3,
+   "explanation": "Altars feature marigolds, bread of the dead, sugar skulls, and the deceased's favorite food.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw057",
+   "text": "Which animal symbolizes Día de Muertos?",
+   "options": [
+    "Dog",
+    "Cat",
+    "Owl",
+    "Axolotl"
+   ],
+   "correctIndex": 1,
+   "explanation": "The axolotl — a water salamander — represents the god Xolotl, guide of souls.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw058",
+   "text": "What is Pitru Paksha in Hinduism?",
+   "options": [
+    "Spring festival",
+    "New Year",
+    "Ancestor remembrance",
+    "Festival of colors"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pitru Paksha is a 16-day period of ancestor remembrance in the Hindu calendar.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw059",
+   "text": "Which country celebrates Pchum Ben — a remembrance festival?",
+   "options": [
+    "Thailand",
+    "Cambodia",
+    "Vietnam",
+    "Myanmar"
+   ],
+   "correctIndex": 1,
+   "explanation": "Pchum Ben is a 15-day Khmer festival honoring ancestors in September–October.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw060",
+   "text": "In Australia, what season is Halloween?",
+   "options": [
+    "Spring",
+    "Winter",
+    "Summer",
+    "Autumn"
+   ],
+   "correctIndex": 1,
+   "explanation": "In the Southern Hemisphere, October 31 falls in spring, not autumn.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw061",
+   "text": "Why are cats feared on Halloween?",
+   "options": [
+    "They howl at night",
+    "They scratch",
+    "They were linked to witches",
+    "They hunt mice"
+   ],
+   "correctIndex": 0,
+   "explanation": "In medieval times, black cats were believed to be witches' familiars, especially on Samhain.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw062",
+   "text": "How long does a full moon last?",
+   "options": [
+    "About 3 days",
+    "1 day",
+    "7 days",
+    "12 hours"
+   ],
+   "correctIndex": 1,
+   "explanation": "A full moon technically lasts about 3 days by lunar calendar observation.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw063",
+   "text": "What is a 'blue moon' on Halloween?",
+   "options": [
+    "Second full moon in a month",
+    "First October full moon",
+    "Blue-tinted moon",
+    "Full moon on a rainy day"
+   ],
+   "correctIndex": 0,
+   "explanation": "A blue moon — the second full moon in a month — occurs every 2–3 years, sometimes in October.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw064",
+   "text": "Which bird can rotate its head 270 degrees?",
+   "options": [
+    "Sparrow",
+    "Pigeon",
+    "Crow",
+    "Owl"
+   ],
+   "correctIndex": 3,
+   "explanation": "Owls can turn their heads 270 degrees thanks to 14 neck vertebrae.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw065",
+   "text": "How many spider species exist on Earth?",
+   "options": [
+    "About 5,000",
+    "About 50,000",
+    "About 500,000",
+    "About 5 million"
+   ],
+   "correctIndex": 1,
+   "explanation": "About 50,000 spider species are known, with only about 25 dangerous to humans.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw066",
+   "text": "Which insect lives the longest?",
+   "options": [
+    "Cicada",
+    "Cockroach",
+    "Ant",
+    "Grasshopper"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cicadas live 13–17 years underground — creepy and symbolic for Halloween.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw067",
+   "text": "Why does a broken mirror bring 7 years of bad luck?",
+   "options": [
+    "Waste sin",
+    "Broken glass is dangerous",
+    "The mirror holds a soul",
+    "Glass has 7 layers"
+   ],
+   "correctIndex": 3,
+   "explanation": "Romans believed a mirror held part of your soul; breaking it brought misfortune for 7 years.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw068",
+   "text": "Which object protects against the evil eye?",
+   "options": [
+    "Horseshoe",
+    "Cross",
+    "Moon",
+    "Ring"
+   ],
+   "correctIndex": 2,
+   "explanation": "A horseshoe over the door is considered protection against evil in many cultures.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw069",
+   "text": "Which natural phenomenon was blamed on evil spirits?",
+   "options": [
+    "Northern lights",
+    "Ball lightning",
+    "Earthquake",
+    "Hail"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ball lightning was often considered the devil or a wandering spirit in medieval times.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw070",
+   "text": "Which mushroom is used in Halloween decorations?",
+   "options": [
+    "Amanita",
+    "Chanterelle",
+    "Honey fungus",
+    "Truffle"
+   ],
+   "correctIndex": 2,
+   "explanation": "The bright red-and-white amanita mushroom is common in Halloween-themed decor.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw071",
+   "text": "Who wrote the novel Dracula?",
+   "options": [
+    "Mary Shelley",
+    "Edgar Poe",
+    "Bram Stoker",
+    "Howard Lovecraft"
+   ],
+   "correctIndex": 2,
+   "explanation": "Bram Stoker published Dracula in 1897.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw072",
+   "text": "Which Edgar Allan Poe poem is read on Halloween?",
+   "options": [
+    "The Raven",
+    "Annabel Lee",
+    "The Bells",
+    "Lenore"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Raven is Poe's most famous dark poem, perfect for Halloween readings.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw073",
+   "text": "Who wrote the novel Frankenstein?",
+   "options": [
+    "Percy Shelley",
+    "Lord Byron",
+    "John Polidori",
+    "Mary Shelley"
+   ],
+   "correctIndex": 3,
+   "explanation": "Mary Shelley wrote Frankenstein in 1818 at the age of 20.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw074",
+   "text": "Who made a pumpkin-shaped electric guitar for Halloween?",
+   "options": [
+    "Fender",
+    "Gibson",
+    "B.C. Rich",
+    "Dean"
+   ],
+   "correctIndex": 2,
+   "explanation": "B.C. Rich released the Warlock guitar, whose shape resembles a pumpkin — popular at Halloween concerts.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw075",
+   "text": "What is the best-selling Halloween mask in history?",
+   "options": [
+    "Guy Fawkes",
+    "Michael Myers",
+    "Ghost",
+    "Dracula"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Guy Fawkes mask from V for Vendetta became one of the best-selling Halloween masks.",
+   "difficulty": 1
+  },
+  {
+   "id": "hw076",
+   "text": "Which Guinness record is Halloween-related?",
+   "options": [
+    "Largest pumpkin ever",
+    "Fastest pumpkin carver",
+    "Most jack-o'-lanterns lit in an hour",
+    "Longest pumpkin garland"
+   ],
+   "correctIndex": 3,
+   "explanation": "The most jack-o'-lanterns lit simultaneously record is held by Keene, New Hampshire.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw077",
+   "text": "How heavy was the world's largest pumpkin?",
+   "options": [
+    "1,100 lb",
+    "2,400 lb",
+    "4,400 lb",
+    "6,600 lb"
+   ],
+   "correctIndex": 1,
+   "explanation": "The heaviest pumpkin weighed over 2,400 lb (1,080 kg) in 2018, grown in Belgium.",
+   "difficulty": 2
+  },
+  {
+   "id": "hw078",
+   "text": "What is a ghost train?",
+   "options": [
+    "Train with skeletons",
+    "Engine with no driver",
+    "Real haunted train story",
+    "Theme park haunted ride"
+   ],
+   "correctIndex": 2,
+   "explanation": "A ghost train is a popular horror-themed ride at amusement parks.",
+   "difficulty": 3
+  },
+  {
+   "id": "hw079",
+   "text": "Which castle is most visited on Halloween?",
+   "options": [
+    "Neuschwanstein",
+    "Windsor",
+    "Bran Castle",
+    "Edinburgh Castle"
+   ],
+   "correctIndex": 2,
+   "explanation": "Bran Castle in Romania — associated with Dracula — attracts thousands of tourists on Halloween.",
+   "difficulty": 4
+  },
+  {
+   "id": "hw080",
+   "text": "Which series is most watched on Halloween?",
+   "options": [
+    "Stranger Things",
+    "American Horror Story",
+    "Supernatural",
+    "The Walking Dead"
+   ],
+   "correctIndex": 0,
+   "explanation": "Stranger Things has been the most-watched show on Halloween since 2016.",
+   "difficulty": 1
+  }
+ ]
+}

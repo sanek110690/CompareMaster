@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Мишень (компактнее) -->
+    <path
+        android:pathData="M11,4 A7,7 0 1,1 11,18 A7,7 0 1,1 11,4 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Центр мишени -->
+    <path
+        android:pathData="M11,9 A2,2 0 1,1 11,13 A2,2 0 1,1 11,9 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:fillColor="#00000000" />
+
+    <!-- Звезда сверху справа -->
+    <path
+        android:pathData="M18,1 L18.7,3 L20.8,3 L19.1,4.3 L19.7,6.3 L18,5.1 L16.3,6.3 L16.9,4.3 L15.2,3 L17.3,3 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.1"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

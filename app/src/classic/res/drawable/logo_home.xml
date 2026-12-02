@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Логотип на главном экране classic: «трубчатый» знак вопроса без фона.
+    Отличие от лаунчера: никаких масок и safe zone - свободные пропорции,
+    акцентная сердцевина точки вынесена в logo_home_accent (Compose
+    анимирует её отдельно). Координаты наследуются от
+    ic_launcher_foreground_classic.xml (труба/точка) - менять синхронно.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Тень: трубка -->
+    <path
+        android:pathData="M40,51.5 C40,38.5 47.5,31.5 57,31.5 C67.5,31.5 75,38.5 75,48 C75,55 70.5,58 64.5,62 C60.5,64.7 59.5,66.5 59.5,69.5"
+        android:strokeColor="#171512"
+        android:strokeWidth="15"
+        android:strokeLineCap="round" />
+
+    <!-- Тень: точка -->
+    <path
+        android:pathData="M59.5,84.5 m-6.5,0 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0"
+        android:fillColor="#171512" />
+
+    <!-- Контур: трубка -->
+    <path
+        android:pathData="M36.5,48 C36.5,35 44,28 53.5,28 C64,28 71.5,35 71.5,44.5 C71.5,51.5 67,54.5 61,58.5 C57,61.2 56,63 56,66"
+        android:strokeColor="#171512"
+        android:strokeWidth="15"
+        android:strokeLineCap="round" />
+
+    <!-- Контур: точка -->
+    <path
+        android:pathData="M56,81 m-6.5,0 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0"
+        android:fillColor="#171512" />
+
+    <!-- Заливка трубки (card - белый, чтобы трубка читалась на бумаге;
+         бумажная заливка лаунчера здесь сливается с фоном) -->
+    <path
+        android:pathData="M36.5,48 C36.5,35 44,28 53.5,28 C64,28 71.5,35 71.5,44.5 C71.5,51.5 67,54.5 61,58.5 C57,61.2 56,63 56,66"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="8.5"
+        android:strokeLineCap="round" />
+
+</vector>

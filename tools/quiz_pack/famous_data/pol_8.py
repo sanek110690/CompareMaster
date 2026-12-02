@@ -1,0 +1,28 @@
+# -*- coding: utf-8 -*-
+# Политики, файл 8 (финал: древние правители)
+QUESTIONS = [
+    {'d': 1, 'ru': ("Кто был великим императором Маурьев в древней Индии?", ["Ашока", "Чандрагупта", "Акбар", "Шах Джахан"], 0, "Ашока правил с 268 по 232 г. до н.э."),
+     'en': ("Who was the great Mauryan emperor of ancient India?", ["Ashoka", "Chandragupta", "Akbar", "Shah Jahan"], 0, "Ashoka ruled from 268 to 232 BC.")},
+    {'d': 1, 'ru': ("Кто был фараоном Древнего Египта, построившим пирамиду Хеопса?", ["Хуфу (Хеопс)", "Хафра (Хефрен)", "Менкаура (Микерин)", "Рамсес II"], 0, "Хуфу правил около 2560 г. до н.э."),
+     'en': ("Who was the pharaoh who built the Great Pyramid?", ["Khufu (Cheops)", "Khafre (Chephren)", "Menkaure (Mycerinus)", "Ramesses II"], 0, "Khufu reigned around 2560 BC.")},
+    {'d': 2, 'ru': ("Кто был лидером монголов, захватившим Багдад?", ["Хулагу-хан", "Чингисхан", "Хубилай-хан", "Тохтамыш"], 0, "Хулагу в 1258 году разрушил Багдад."),
+     'en': ("Who was the Mongol leader who sacked Baghdad?", ["Hulagu Khan", "Genghis Khan", "Kublai Khan", "Tokhtamysh"], 0, "Hulagu destroyed Baghdad in 1258.")},
+    {'d': 2, 'ru': ("Кто был персидским царём, завоевавшим Вавилон?", ["Кир Великий", "Дарий I", "Ксеркс I", "Милтиад"], 0, "Кир взял Вавилон в 539 г. до н.э."),
+     'en': ("Who was the Persian king who conquered Babylon?", ["Cyrus the Great", "Darius I", "Xerxes I", "Miltiades"], 0, "Cyrus conquered Babylon in 539 BC.")},
+    {'d': 3, 'ru': ("Кто был первым консулом Рима?", ["Луций Юний Брут", "Юлий Цезарь", "Октавиан Август", "Цинциннат"], 0, "Брут стал первым консулом в 509 г. до н.э."),
+     'en': ("Who was the first consul of Rome?", ["Lucius Junius Brutus", "Julius Caesar", "Augustus", "Cincinnatus"], 0, "Brutus became the first consul in 509 BC.")},
+    {'d': 3, 'ru': ("Кто был византийским императором, создавшим свод законов?", ["Юстиниан I", "Феодосий II", "Лев III", "Константин I"], 0, "Юстиниан создал Кодекс в 529 году."),
+     'en': ("Who was the Byzantine emperor who codified Roman law?", ["Justinian I", "Theodosius II", "Leo III", "Constantine I"], 0, "Justinian created the Codex in 529.")},
+    {'d': 4, 'ru': ("Кто был первым султаном Египта из династии Айюбидов?", ["Салах ад-Дин (Саладин)", "Бейбарс", "Калавун", "Шаджар ад-Дурр"], 0, "Саладин основал династию в 1171 году."),
+     'en': ("Who was the first Ayyubid sultan of Egypt?", ["Saladin (Salah ad-Din)", "Baibars", "Qalawun", "Shajar al-Durr"], 0, "Saladin founded the dynasty in 1171.")},
+    {'d': 4, 'ru': ("Кто был королём Швеции, павшим в битве при Лютцене?", ["Густав II Адольф", "Карл XII", "Густав I Ваза", "Юхан III"], 0, "Густав II Адольф погиб в 1632 году."),
+     'en': ("Who was the Swedish king killed at Lutzen?", ["Gustavus Adolphus", "Charles XII", "Gustav Vasa", "John III"], 0, "Gustavus Adolphus died in 1632.")},
+    {'d': 1, 'ru': ("Кто был первым президентом Мексики?", ["Гуадалупе Виктория", "Антонио Лопес де Санта-Анна", "Бенито Хуарес", "Порфирио Диас"], 0, "Виктория был президентом с 1824 по 1829."),
+     'en': ("Who was the first president of Mexico?", ["Guadalupe Victoria", "Antonio Santa Anna", "Benito Juarez", "Porfirio Diaz"], 0, "Victoria was president from 1824 to 1829.")},
+    {'d': 1, 'ru': ("Кто был президентом США, отменившим рабство?", ["Авраам Линкольн", "Томас Джефферсон", "Джеймс Мэдисон", "Эндрю Джексон"], 0, "Линкольн подписал Прокламацию об освобождении в 1863."),
+     'en': ("Who was the US president who abolished slavery?", ["Abraham Lincoln", "Thomas Jefferson", "James Madison", "Andrew Jackson"], 0, "Lincoln signed the Emancipation Proclamation in 1863.")},
+    {'d': 2, 'ru': ("Кто был королём Англии во время разрыва с Римом?", ["Генрих VIII", "Эдуард VI", "Мария I", "Елизавета I"], 0, "Генрих VIII создал англиканскую церковь в 1534."),
+     'en': ("Who was the English king who broke with Rome?", ["Henry VIII", "Edward VI", "Mary I", "Elizabeth I"], 0, "Henry VIII created the Church of England in 1534.")},
+    {'d': 2, 'ru': ("Кто был президентом Чили в 1970–1973?", ["Сальвадор Альенде", "Аугусто Пиночет", "Эдуардо Фрей", "Патрисио Эйлвин"], 0, "Альенде был свергнут в результате переворота 1973."),
+     'en': ("Who was Chile's president from 1970 to 1973?", ["Salvador Allende", "Augusto Pinochet", "Eduardo Frei", "Patricio Aylwin"], 0, "Allende was overthrown in the 1973 coup.")},
+]

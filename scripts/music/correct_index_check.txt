@@ -1,0 +1,58 @@
+
+=== EN (6000 questions) ===
+correctIndex distribution: {0: 1500, 1: 1500, 2: 1500, 3: 1500}
+Errors: 0
+
+First 20 questions with correct answer:
+  q0001: idx=0 correct='Sgt. Pepper's Lonely Hearts Club Band' text='Which Beatles album cost a record £25,000 in 1967?...'
+  q0002: idx=1 correct='Let It Be' text='Which Beatles album was recorded in 1969 on the roof of Appl...'
+  q0003: idx=2 correct='John Lennon and Paul McCartney' text='Which Beatles members wrote most of the songs?...'
+  q0004: idx=3 correct='The Beatles (White Album)' text='Which 1968 Beatles album carries a unique serial number on e...'
+  q0005: idx=0 correct='Bohemian Rhapsody' text='Which Queen song with an operatic section did Mercury record...'
+  q0006: idx=1 correct='Queen' text='Which band recorded 'A Night at the Opera' with opera in eve...'
+  q0007: idx=2 correct='Freddie Mercury' text='Which Queen vocalist used a guitar mic stand made from a dum...'
+  q0008: idx=3 correct='Radio Ga Ga' text='Which Queen song opened Live Aid 1985, watched by 1.9 billio...'
+  q0009: idx=0 correct='Pink Floyd' text='Which band recorded 'The Dark Side of the Moon', charting 74...'
+  q0010: idx=1 correct='The Wall' text='Which Pink Floyd album features the line 'We don't need no e...'
+  q0011: idx=2 correct='David Gilmour' text='Which Pink Floyd guitarist built his sound through a rotatin...'
+  q0012: idx=3 correct='Mental health issues (schizophrenia)' text='Why did Pink Floyd's founder Syd Barrett leave the band?...'
+  q0013: idx=0 correct='Led Zeppelin' text='Which band refused to release singles and sold 300M albums w...'
+  q0014: idx=1 correct='Three' text='How many notes make up the iconic Whole Lotta Love riff?...'
+  q0015: idx=2 correct='Jimmy Page' text='Who wrote the Stairway to Heaven solo in one take?...'
+  q0016: idx=3 correct='The Oakland show after Page's son's death' text='Which ill-fated 1977 show ended Led Zeppelin's US tour?...'
+  q0017: idx=0 correct='(I Can't Get No) Satisfaction' text='Which Rolling Stones riff did Keith Richards write in his sl...'
+  q0018: idx=1 correct='In a French villa's basement' text='Where did the Stones record 'Exile on Main St.' while hiding...'
+  q0019: idx=2 correct='Keith Richards' text='Which Rolling Stones member is nicknamed The Human Riff?...'
+  q0020: idx=3 correct='Jumpin' Jack Flash' text='Which 1968 Stones song marked a return to blues roots?...'
+
+Checking for answers that seem wrong (correct named in wrong position):
+Suspicious (correct answer duplicated): 0
+
+=== RU (6000 questions) ===
+correctIndex distribution: {0: 1500, 1: 1500, 2: 1500, 3: 1500}
+Errors: 0
+
+First 20 questions with correct answer:
+  q0001: idx=0 correct='Sgt. Pepper's Lonely Hearts Club Band' text='Какой альбом The Beatles стоил рекордные £25 000 для 1967 го...'
+  q0002: idx=1 correct='Let It Be' text='Какой альбом The Beatles был записан в 1969 году на крыше ст...'
+  q0003: idx=2 correct='Джон Леннон и Пол Маккартни' text='Кто из участников The Beatles написал большинство песен?...'
+  q0004: idx=3 correct='The Beatles (White Album)' text='Какой альбом The Beatles 1968 года имеет уникальный серийный...'
+  q0005: idx=0 correct='Bohemian Rhapsody' text='Какую песню Queen с оперной секцией Меркьюри записал за один...'
+  q0006: idx=1 correct='Queen' text='Какая группа записала альбом «A Night at the Opera» с оперой...'
+  q0007: idx=2 correct='Фредди Меркьюри' text='Какой вокалист Queen выступал с гитарным микрофоном, сделанн...'
+  q0008: idx=3 correct='Radio Ga Ga' text='Какая песня Queen звучала на открытии Live Aid 1985 года и с...'
+  q0009: idx=0 correct='Pink Floyd' text='Какая группа записала альбом «The Dark Side of the Moon», пр...'
+  q0010: idx=1 correct='The Wall' text='Какой альбом Pink Floyd содержит фразу «We don't need no edu...'
+  q0011: idx=2 correct='Дэвид Гилмор' text='Кто из гитаристов Pink Floyd создал уникальный звук через вр...'
+  q0012: idx=3 correct='Психическим здоровьем (шизофрения)' text='Основатель Pink Floyd Сид Барретт покинул группу из-за пробл...'
+  q0013: idx=0 correct='Led Zeppelin' text='Какая группа отказалась выпускать синглы и продала 300 млн а...'
+  q0014: idx=1 correct='Трёх' text='Рифф из скольких нот составляет знаменитый рифф Whole Lotta ...'
+  q0015: idx=2 correct='Джимми Пейдж' text='Кто написал гитарное соло Stairway to Heaven за один дубль?...'
+  q0016: idx=3 correct='Концерт в Окленде после смерти сына Пейджа' text='Какой злополучный концерт 1977 года поставил крест на туре L...'
+  q0017: idx=0 correct='(I Can't Get No) Satisfaction' text='Рифф к какой песне Rolling Stones Кит Ричардс написал во сне...'
+  q0018: idx=1 correct='В подвале виллы во Франции' text='Где Rolling Stones записывали «Exile on Main St.», скрываясь...'
+  q0019: idx=2 correct='Кит Ричардс' text='Какой солист Rolling Stones носит прозвище The Human Riff?...'
+  q0020: idx=3 correct='Jumpin' Jack Flash' text='Какая песня Rolling Stones считается возвращением к блюзовым...'
+
+Checking for answers that seem wrong (correct named in wrong position):
+Suspicious (correct answer duplicated): 0

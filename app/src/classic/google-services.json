@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750051527286",
+    "project_id": "quiz-master-393e5",
+    "storage_bucket": "quiz-master-393e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750051527286:android:e31ffeecd06b8e46596d57",
+        "android_client_info": {
+          "package_name": "com.abvsoft.quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1nSULmoVq4hPPvsOMCP59cXrLSyIPfnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

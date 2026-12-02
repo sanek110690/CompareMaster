@@ -1,0 +1,29 @@
+<!--
+    Иконка кнопки главного меню «Играть».
+    classic: точная копия ic_play (общая иконка для остальных экранов не тронута).
+    Издание со своей стилистикой переопределяет этот файл во flavor'е,
+    не задевая ic_play на остальных экранах.
+    При правке арта здесь синхронизировать с ic_play, если classic должен совпадать.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!--
+        Иконка кнопки «Играть» на главной — нео-бруталистский треугольник Play.
+        Заливка + толстая обводка = чанки-силуэт, tint = чернила на жёлтом фоне.
+        classic: заменила родительский джойстик. Общая иконка ic_play (маленькая,
+        на GameScreen) не тронута — своя иконка для остальных кнопок.
+    -->
+
+    <!-- Треугольник Play: заполняет почти весь viewport, жирная обводка -->
+    <path
+        android:pathData="M8,5 L20,12 L8,19 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round" />
+
+</vector>

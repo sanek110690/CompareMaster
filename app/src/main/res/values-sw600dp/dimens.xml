@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Отступы больше на планшетах -->
+    <dimen name="padding_small">12dp</dimen>
+    <dimen name="padding_medium">24dp</dimen>
+    <dimen name="padding_large">36dp</dimen>
+    <dimen name="padding_xlarge">48dp</dimen>
+
+    <!-- Кнопки выше на планшетах -->
+    <dimen name="button_height">72dp</dimen>
+    <dimen name="button_height_large">80dp</dimen>
+
+    <!-- Текст крупнее на планшетах -->
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_medium">16sp</dimen>
+    <dimen name="text_large">18sp</dimen>
+    <dimen name="text_xlarge">24sp</dimen>
+    <dimen name="text_xxlarge">28sp</dimen>
+    <dimen name="text_xxxlarge">36sp</dimen>
+
+    <dimen name="icon_large">56dp</dimen>
+</resources>

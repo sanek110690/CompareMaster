@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Круглая лаунчер-иконка classic (те же слои, что у ic_launcher). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <background android:drawable="@drawable/ic_launcher_background_classic" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground_classic" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome_classic" />
+</adaptive-icon>

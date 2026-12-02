@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Лаунчер-иконка classic, monochrome-слой (Android 13+ themed icons):
+    силуэт знака вопроса одним цветом - система перекрашивает сама.
+    Координаты дублируют ic_launcher_foreground_classic.xml.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M36.5,48 C36.5,35 44,28 53.5,28 C64,28 71.5,35 71.5,44.5 C71.5,51.5 67,54.5 61,58.5 C57,61.2 56,63 56,66"
+        android:strokeColor="#171512"
+        android:strokeWidth="15"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M56,81 m-6.5,0 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0"
+        android:fillColor="#171512" />
+
+</vector>

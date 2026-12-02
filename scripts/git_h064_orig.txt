@@ -1,0 +1,29 @@
+h064: UNCHANGED ci=2="London"
+h417: UNCHANGED ci=0="Rio de Janeiro"
+h421: UNCHANGED ci=1="Norway"
+h433: UNCHANGED ci=0="Sydney"
+h063: ORIG ci=0="Dickens" -> NOW ci=2="Gogol"
+  text: Who wrote the novella 'The Night Before Christmas' about devils and witches?
+  opts: ['Dickens', 'Pushkin', 'Gogol', 'Andersen']
+  expl: Nikolai Gogol included it in 'Evenings on a Farm Near Dikanka'.
+
+h160: UNCHANGED ci=3="A hood"
+h248: ORIG ci=3="Friday" -> NOW ci=2="Wednesday"
+  text: Which day comes after Tuesday?
+  opts: ['Monday', 'Thursday', 'Wednesday', 'Friday']
+  expl: Wednesday follows Tuesday — midweek.
+
+h288: ORIG ci=3="Astronomy" -> NOW ci=2="Meteorology"
+  text: What is the science of weather called?
+  opts: ['Geology', 'Biology', 'Meteorology', 'Astronomy']
+  expl: Meteorology is the study of weather.
+
+h040: UNCHANGED ci=0="Sirius"
+h174: UNCHANGED ci=1="Thanksgiving"
+h247: UNCHANGED ci=2="January 1"
+h251: UNCHANGED ci=2="The night of January 13–14"
+
+=== ORIG: LONDON QUESTIONS ===
+  h064: opt[2]="London" -> CORRECT (ci=2)
+  h417: opt[2]="London" -> DISTRACTOR (ci=0)
+  h433: opt[1]="London" -> DISTRACTOR (ci=0)

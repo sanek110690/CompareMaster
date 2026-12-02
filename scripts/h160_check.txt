@@ -1,0 +1,65 @@
+h063: ci=2 correct="Gogol"
+  text: Who wrote the novella 'The Night Before Christmas' about devils and wi
+  opts: ['Dickens', 'Pushkin', 'Gogol', 'Andersen']
+  expl: Nikolai Gogol included it in 'Evenings on a Farm Near Dikanka'.
+
+h117: ci=0 correct="Bejgli"
+  text: What is the Hungarian poppy roll called?
+  opts: ['Bejgli', 'Kürtőskalács', 'Lángos', 'Goulash']
+  expl: Bejgli — poppy or walnut roll — fills Hungarian tables.
+
+h152: ci=2 correct="50,000"
+  text: About how many lights shine on the Rockefeller tree?
+  opts: ['5,000', '15,000', '50,000', '500,000']
+  expl: About 50,000 bulbs and a Swarovski star on top.
+
+h160: ci=3 correct="A hood"
+  text: What is the glass spike on top of the tree called?
+  opts: ['A funnel', 'A bell', 'A spire', 'A hood']
+  expl: The glass spire slides onto the very top of the tree.
+
+h248: ci=2 correct="Wednesday"
+  text: Which day comes after Tuesday?
+  opts: ['Monday', 'Thursday', 'Wednesday', 'Friday']
+  expl: Wednesday follows Tuesday — midweek.
+
+h288: ci=2 correct="Meteorology"
+  text: What is the science of weather called?
+  opts: ['Geology', 'Biology', 'Meteorology', 'Astronomy']
+  expl: Meteorology is the study of weather.
+
+h307: ci=0 correct="Murmansk"
+  text: Which Russian city is called the capital of the Arctic?
+  opts: ['Murmansk', 'Sochi', 'Kazan', 'Krasnodar']
+  expl: Murmansk is the largest city beyond the polar circle.
+
+h308: ci=1 correct="The Gobi"
+  text: Which desert is covered with snow in winter?
+  opts: ['The Sahara', 'The Gobi', 'The Kalahari', 'The Atacama']
+  expl: The Gobi is a cold desert — snowy and frosty in winter.
+
+h320: ci=1 correct="Yamal"
+  text: Which Russian peninsula lies in the icy Arctic?
+  opts: ['Crimea', 'Yamal', 'Peloponnese', 'Sinai']
+  expl: Yamal is an Arctic peninsula of permafrost.
+
+h324: ci=2 correct="Snegurochka"
+  text: Who helps Ded Moroz hand out the presents?
+  opts: ['A snowman', 'A postman', 'Snegurochka', 'A blizzard']
+  expl: Snegurochka, the Snow Maiden, is his helper.
+
+h359: ci=0 correct="Francis of Assisi"
+  text: Who staged the first live nativity scene in 1223?
+  opts: ['Francis of Assisi', 'Richard the Lionheart', 'Gregory XIII', 'Martin Luther']
+  expl: Francis of Assisi staged the first living nativity.
+
+h366: ci=0 correct="Tubing"
+  text: What is riding an inflatable ring down a slope called?
+  opts: ['Tubing', 'Surfing', 'Snorkeling', 'Trampoline']
+  expl: Tubing is sledding down slopes on inflatable rings.
+
+h378: ci=0 correct="Winter swimming"
+  text: What is winter swimming in an ice hole called?
+  opts: ['Winter swimming', 'Snorkeling', 'Surfing', 'Diving']
+  expl: Winter swimming means icy dips for hardening.
+

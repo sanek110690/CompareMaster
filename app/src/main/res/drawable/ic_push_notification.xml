@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Колокольчик — фон (opacity 0.16) -->
+    <path
+        android:pathData="M18,9a6,6 0,0 0,-12,0c0,7 -3,7 -3,9h18c0,-2 -3,-2 -3,-9z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.16"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Язычок колокольчика -->
+    <path
+        android:pathData="M9.5,21h5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Верхушка колокольчика (opacity 0.65) -->
+    <path
+        android:pathData="M9.5,3.7A2.7,2.7 0,0 1,12,2a2.7,2.7 0,0 1,2.5,1.7"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:strokeAlpha="0.65" />
+
+    <!-- Красный индикатор (badge) -->
+    <path
+        android:pathData="M18.5,5.5 m-2.5,0 a2.5,2.5 0,1 0,5 0 a2.5,2.5 0,1 0,-5 0z"
+        android:fillColor="#EF4444"
+        android:strokeColor="#12103A"
+        android:strokeWidth="1.2" />
+
+</vector>

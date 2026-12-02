@@ -1,0 +1,143 @@
+[versions]
+# AndroidX Core
+agp = "8.13.2"
+kotlin = "2.3.0"
+kotlinx-serialization = "1.6.0"
+kotlinx-coroutines = "1.10.2"
+coreKtx = "1.17.0"
+lifecycleRuntimeKtx = "2.10.0"
+# Compose
+activityCompose = "1.12.4"
+composeBom = "2026.02.01"
+# Navigation
+navigation-compose = "2.9.7"
+# Room Database
+room = "2.8.4"
+# Dependency Injection
+hilt = "2.57.1"
+hilt-navigation-compose = "1.3.0"
+hilt-lifecycle-viewmodel = "1.3.0"
+hilt-worker = "1.3.0"
+# DataStore
+datastore-preferences = "1.2.1"
+# JSON
+moshi = "1.15.2"
+# Реклама
+play-services-ads = "25.4.0"
+yandex-mobile-ads = "8.6.0"
+yandex-mobile-mediation-mytarget = "5.51.2.2"
+# Billing
+billing = "9.1.0"
+# Firebase
+firebase-bom = "34.10.0"
+# Lottie анимации
+lottie-compose = "6.7.1"
+# Testing
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+kotlinx-coroutines-test = "1.11.0"
+mockk = "1.14.11"
+compose-material-icons-extended = "1.7.8"
+androidx-core-splashscreen = "1.2.0"
+workManager = "2.10.0"
+
+[libraries]
+# KSP плагин
+ksp = { module = "com.google.devtools.ksp:symbol-processing", version.ref = "kotlin" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "androidx-core-splashscreen" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinx-coroutines-test" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-compose-material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "compose-material-icons-extended" }
+# Navigation
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigation-compose" }
+# Room Database
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+androidx-room-paging = { module = "androidx.room:room-paging", version.ref = "room" }
+# Hilt
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
+hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", version.ref = "hilt-navigation-compose" }
+hilt-lifecycle-viewmodel = { module = "androidx.hilt:hilt-lifecycle-viewmodel", version.ref = "hilt-lifecycle-viewmodel" }
+androidx-hilt-work = { module = "androidx.hilt:hilt-work", version.ref = "hilt-worker" }
+androidx-hilt-compiler = { module = "androidx.hilt:hilt-compiler", version.ref = "hilt-worker" }
+# DataStore
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore-preferences" }
+# JSON
+moshi = { module = "com.squareup.moshi:moshi", version.ref = "moshi" }
+moshi-kotlin = { module = "com.squareup.moshi:moshi-kotlin", version.ref = "moshi" }
+moshi-kotlin-codegen = { module = "com.squareup.moshi:moshi-kotlin-codegen", version.ref = "moshi" }
+# Coroutines
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
+# Реклама
+play-services-ads = { module = "com.google.android.gms:play-services-ads", version.ref = "play-services-ads" }
+yandex-mobile-ads = { module = "com.yandex.android:mobileads", version.ref = "yandex-mobile-ads" }
+# Billing
+play-billing = { module = "com.android.billingclient:billing", version.ref = "billing" }
+play-billing-ktx = { module = "com.android.billingclient:billing-ktx", version.ref = "billing" }
+# Firebase
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
+firebase-config = { module = "com.google.firebase:firebase-config" }
+firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics" }
+# Lottie
+lottie-compose = { module = "com.airbnb.android:lottie-compose", version.ref = "lottie-compose" }
+yandex-mobile-mediation-mytarget = { module = "com.yandex.ads.mediation:mobileads-mytarget", version.ref = "yandex-mobile-mediation-mytarget" }
+androidx-work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "workManager" }
+
+[bundles]
+# Группы зависимостей для удобства
+compose = [
+    "androidx-compose-ui",
+    "androidx-compose-ui-graphics",
+    "androidx-compose-ui-tooling-preview",
+    "androidx-compose-material3",
+    "androidx-compose-material-icons-extended"
+]
+compose-test = [
+    "androidx-compose-ui-test-junit4",
+    "androidx-compose-ui-test-manifest",
+    "androidx-compose-ui-tooling"
+]
+room = [
+    "androidx-room-runtime",
+    "androidx-room-ktx"
+]
+firebase = [
+    "firebase-analytics",
+    "firebase-config",
+    "firebase-crashlytics"
+]
+ads = [
+    "yandex-mobile-ads",
+    "yandex-mobile-mediation-mytarget"
+]
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+hilt-android = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+google-services = { id = "com.google.gms.google-services", version = "4.5.0" }
+firebase-crashlytics = { id = "com.google.firebase.crashlytics", version = "3.0.8" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+

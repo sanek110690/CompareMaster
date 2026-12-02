@@ -1,0 +1,22 @@
+
+=== ru: 32 duplicates ===
+  [4x] "Какой альбом Alice in Chains выпустили в 1992 году?"
+  [4x] "В каком году Pink Floyd выпустили альбом The Dark Side of the Moon?"
+  [4x] "Какой альбом Trivium выпустили в 2008 году?"
+  [4x] "В каком году The Cure выпустили альбом Disintegration?"
+  [3x] "Какая группа записала альбом «Dirt»?"
+  [3x] "U2 записали альбом The Joshua Tree?"
+  [3x] "В каком году Alice in Chains выпустили альбом Dirt?"
+  [3x] "В каком году Trivium выпустили альбом Shogun?"
+  [3x] "Нора Джонс записали альбом Come Away with Me?"
+  [3x] "Depeche Mode записали альбом Violator?"
+  [3x] "Pet Shop Boys записали альбом Actually?"
+  [2x] "Солист какой группы умер в Париже в 1971 году в возрасте 27 лет?"
+  [2x] "На обложке какого альбома The Clash запечатлена разбитая гитара басиста?"
+  [2x] "Какая группа записала «The Joshua Tree» о пустыне Мохаве в 1987 году?"
+  [2x] "Какой фронтмен The Cure известен размазанной помадой и начёсом?"
+
+=== en: 3 duplicates ===
+  [13x] "Was the album '' recorded by ?"
+  [6x] "Which artist released Madvillainy in 2004?"
+  [5x] "Which artist released A Night at the Opera in 1975?"

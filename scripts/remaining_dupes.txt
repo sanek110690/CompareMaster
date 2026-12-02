@@ -1,0 +1,246 @@
+
+=== ru: 574 remaining duplicate texts ===
+
+[9x] "Какой хип-хоп альбом вышел в 2018 году?"
+  q3010: correct="DiCaprio 2" expl="JID — хип-хоп-группа, выпустившая DiCaprio 2 в 2018 году."
+  q3157: correct="Room 25" expl="Noname — хип-хоп-группа, выпустившая Room 25 в 2018 году."
+  q3190: correct="Not All Heroes Wear Capes" expl="Metro Boomin — хип-хоп-группа, выпустившая Not All Heroes Wear Capes в 2018 году."
+  ... 6 more
+
+[7x] "Какая из этих групп записала альбом «A Night at the Opera»?"
+  q0707: correct="Queen" expl="Queen — рок-группа, выпустившая A Night at the Opera в 1975 году."
+  q2189: correct="Queen" expl="Queen — поп-группа, выпустившая A Night at the Opera в 1975 году."
+  q2251: correct="Сэк Морей" expl="Фредди Меркьюри — поп-группа, выпустившая A Night at the Opera в 1975 году."
+  ... 4 more
+
+[6x] "Какой хип-хоп альбом вышел в 2016 году?"
+  q3096: correct="Malibu" expl="Anderson .Paak — хип-хоп-группа, выпустившая Malibu в 2016 году."
+  q3160: correct="Blank Face LP" expl="Schoolboy Q — хип-хоп-группа, выпустившая Blank Face LP в 2016 году."
+  q3268: correct="Awaken, My Love!" expl="Childish Gambino — хип-хоп-группа, выпустившая Awaken, My Love! в 2016 году."
+  ... 3 more
+
+[5x] "Какая из этих групп записала альбом «Hotel California»?"
+  q0631: correct="Eagles" expl="Eagles — рок-группа, выпустившая Hotel California в 1976 году."
+  q0909: correct="The Specials" expl="Eagles — рок-группа, выпустившая Hotel California в 1976 году."
+  q2032: correct="Дайдо" expl="Eagles — поп-группа, выпустившая Hotel California в 1976 году."
+  ... 2 more
+
+[5x] "Какая из этих групп записала альбом «Exile on Main St.»?"
+  q0803: correct="The Rolling Stones" expl="The Rolling Stones — рок-группа, выпустившая Exile on Main St. в 1972 году."
+  q0959: correct="The Rolling Stones" expl="The Rolling Stones — рок-группа, выпустившая Exile on Main St. в 1972 году."
+  q2058: correct="A$AP Rocky" expl="The Rolling Stones — поп-группа, выпустившая Exile on Main St. в 1972 году."
+  ... 2 more
+
+[4x] "Какая из этих групп записала альбом «The Joshua Tree»?"
+  q0565: correct="U2" expl="U2 — рок-группа, выпустившая The Joshua Tree в 1987 году."
+  q0760: correct="Нина Кравиц" expl="U2 — рок-группа, выпустившая The Joshua Tree в 1987 году."
+  q2186: correct="U2" expl="U2 — поп-группа, выпустившая The Joshua Tree в 1987 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «A Rush of Blood to the Head»?"
+  q0578: correct="Judas Priest" expl="Coldplay — рок-группа, выпустившая A Rush of Blood to the Head в 2002 году."
+  q0604: correct="Шарлотта де Витт" expl="Coldplay — рок-группа, выпустившая A Rush of Blood to the Head в 2002 году."
+  q2881: correct="Тина Тёрнер" expl="Coldplay — поп-группа, выпустившая A Rush of Blood to the Head в 2002 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «The Dark Side of the Moon»?"
+  q0799: correct="Fear Factory" expl="Pink Floyd — рок-группа, выпустившая The Dark Side of the Moon в 1973 году."
+  q2097: correct="September" expl="Pink Floyd — поп-группа, выпустившая The Dark Side of the Moon в 1973 году."
+  q2404: correct="Pink Floyd" expl="Pink Floyd — поп-группа, выпустившая The Dark Side of the Moon в 1973 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «Power, Corruption & Lies»?"
+  q2081: correct="New Order" expl="New Order — поп-группа, выпустившая Power, Corruption & Lies в 1983 году."
+  q2353: correct="Клэйпул" expl="New Order — поп-группа, выпустившая Power, Corruption & Lies в 1983 году."
+  q2896: correct="New Order" expl="New Order — поп-группа, выпустившая Power, Corruption & Lies в 1983 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «Violator»?"
+  q2264: correct="The Chemical Brothers" expl="Depeche Mode — поп-группа, выпустившая Violator в 1990 году."
+  q2673: correct="Depeche Mode" expl="Depeche Mode — поп-группа, выпустившая Violator в 1990 году."
+  q2974: correct="Depeche Mode" expl="Depeche Mode — поп-группа, выпустившая Violator в 1990 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «Actually»?"
+  q2394: correct="Pet Shop Boys" expl="Pet Shop Boys — поп-группа, выпустившая Actually в 1987 году."
+  q2701: correct="Донован" expl="Pet Shop Boys — поп-группа, выпустившая Actually в 1987 году."
+  q2713: correct="MF DOOM" expl="Pet Shop Boys — поп-группа, выпустившая Actually в 1987 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «Play»?"
+  q2511: correct="Моби" expl="Моби — поп-группа, выпустившая Play в 1999 году."
+  q2843: correct="Моби" expl="Моби — поп-группа, выпустившая Play в 1999 году."
+  q2851: correct="Морелло" expl="Моби — поп-группа, выпустившая Play в 1999 году."
+  ... 1 more
+
+[4x] "Какой хип-хоп альбом вышел в 2014 году?"
+  q3016: correct="Girl" expl="Фаррелл Уильямс — хип-хоп-группа, выпустившая Girl в 2014 году."
+  q3027: correct="Under Pressure" expl="Logic — хип-хоп-группа, выпустившая Under Pressure в 2014 году."
+  q3419: correct="Ransom" expl="Mike Will Made-It — хип-хоп-группа, выпустившая Ransom в 2014 году."
+  ... 1 more
+
+[4x] "Какой хип-хоп альбом вышел в 1997 году?"
+  q3022: correct="Life After Death" expl="The Notorious B.I.G. — хип-хоп-группа, выпустившая Life After Death в 1997 году."
+  q3215: correct="The Art of War" expl="Bone Thugs-N-Harmony — хип-хоп-группа, выпустившая The Art of War в 1997 году."
+  q3841: correct="Baduizm" expl="Эрика Баду — хип-хоп-группа, выпустившая Baduizm в 1997 году."
+  ... 1 more
+
+[4x] "Какая из этих групп записала альбом «Madvillainy»?"
+  q3029: correct="MF DOOM" expl="MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году."
+  q3482: correct="MF DOOM" expl="MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году."
+  q3598: correct="Madlib" expl="Madlib — хип-хоп-группа, выпустившая Madvillainy в 2004 году."
+  ... 1 more
+
+[4x] "Какой хип-хоп альбом вышел в 2019 году?"
+  q3034: correct="Igor" expl="Тайлер, Создатель — хип-хоп-группа, выпустившая Igor в 2019 году."
+  q3258: correct="Father of 4" expl="Offset — хип-хоп-группа, выпустившая Father of 4 в 2019 году."
+  q3451: correct="Hollywood's Bleeding" expl="Пост Мэлоун — хип-хоп-группа, выпустившая Hollywood's Bleeding в 2019 году."
+  ... 1 more
+
+[4x] "Какой хип-хоп альбом вышел в 1998 году?"
+  q3069: correct="Moment of Truth" expl="Gang Starr — хип-хоп-группа, выпустившая Moment of Truth в 1998 году."
+  q3168: correct="It's Dark and Hell Is Hot" expl="DMX — хип-хоп-группа, выпустившая It's Dark and Hell Is Hot в 1998 году."
+  q3712: correct="Bobby Digital in Stereo" expl="RZA — хип-хоп-группа, выпустившая Bobby Digital in Stereo в 1998 году."
+  ... 1 more
+
+[4x] "Какой хип-хоп альбом вышел в 1996 году?"
+  q3070: correct="Endtroducing....." expl="DJ Shadow — хип-хоп-группа, выпустившая Endtroducing..... в 1996 году."
+  q3161: correct="All Eyez on Me" expl="2Pac — хип-хоп-группа, выпустившая All Eyez on Me в 1996 году."
+  q3694: correct="Hard Core" expl="Лил' Ким — хип-хоп-группа, выпустившая Hard Core в 1996 году."
+  ... 1 more
+
+[4x] "Какая группа записала альбом Madvillainy?"
+  q3150: correct="продюсер" expl="Madlib — хип-хоп-группа, выпустившая Madvillainy в 2004 году."
+  q3321: correct="MF DOOM" expl="MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году."
+  q3415: correct="MC" expl="MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году."
+  ... 1 more
+
+[4x] "Какой хип-хоп альбом вышел в 2010 году?"
+  q3177: correct="Teflon Don" expl="Rick Ross — хип-хоп-группа, выпустившая Teflon Don в 2010 году."
+  q3376: correct="My Beautiful Dark Twisted Fantasy" expl="Канье Уэст — хип-хоп-группа, выпустившая My Beautiful Dark Twisted Fantasy в 2010 году."
+  q3870: correct="Pink Friday" expl="Ники Минаж — хип-хоп-группа, выпустившая Pink Friday в 2010 году."
+  ... 1 more
+
+
+=== en: 620 remaining duplicate texts ===
+
+[9x] "Which hip-hop album was released in 2018?"
+  q3010: correct="DiCaprio 2" expl="JID is a hip-hop band, which released DiCaprio 2 in 2018."
+  q3157: correct="Room 25" expl="Noname is a hip-hop band, which released Room 25 in 2018."
+  q3190: correct="Not All Heroes Wear Capes" expl="Metro Boomin is a hip-hop band, which released Not All Heroes Wear Capes in 2018."
+  ... 6 more
+
+[7x] "Which of these bands recorded the album 'A Night at the Opera'?"
+  q0707: correct="Queen" expl="Queen is a rock band, which released A Night at the Opera in 1975."
+  q2189: correct="Queen" expl="Queen is a pop band, which released A Night at the Opera in 1975."
+  q2251: correct="Freddie Mercury" expl="Freddie Mercury is a pop band, which released A Night at the Opera in 1975."
+  ... 4 more
+
+[6x] "Which hip-hop album was released in 2016?"
+  q3096: correct="Malibu" expl="Anderson .Paak is a hip-hop band, which released Malibu in 2016."
+  q3160: correct="Blank Face LP" expl="Schoolboy Q is a hip-hop band, which released Blank Face LP in 2016."
+  q3268: correct="Awaken, My Love!" expl="Childish Gambino is a hip-hop band, which released Awaken, My Love! in 2016."
+  ... 3 more
+
+[5x] "Which of these bands recorded the album 'Hotel California'?"
+  q0631: correct="The Eagles" expl="The Eagles is a rock band, which released Hotel California in 1976."
+  q0909: correct="Eagles" expl="The Eagles is a rock band, which released Hotel California in 1976."
+  q2032: correct="Eagles" expl="The Eagles is a pop band, which released Hotel California in 1976."
+  ... 2 more
+
+[5x] "Which of these bands recorded the album 'Exile on Main St'?"
+  q0803: correct="The Rolling Stones" expl="The Rolling Stones is a rock band, which released Exile on Main St. in 1972."
+  q0959: correct="The Rolling Stones" expl="The Rolling Stones is a rock band, which released Exile on Main St. in 1972."
+  q2058: correct="The Rolling Stones" expl="The Rolling Stones is a pop band, which released Exile on Main St. in 1972."
+  ... 2 more
+
+[4x] "Which of these bands recorded the album 'The Joshua Tree'?"
+  q0565: correct="U2" expl="U2 is a rock band, which released The Joshua Tree in 1987."
+  q0760: correct="Nina Kraviz" expl="U2 is a rock band, which released The Joshua Tree in 1987."
+  q2186: correct="U2" expl="U2 is a pop band, which released The Joshua Tree in 1987."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'A Rush of Blood to the Head'?"
+  q0578: correct="Coldplay" expl="Coldplay is a rock band, which released A Rush of Blood to the Head in 2002."
+  q0604: correct="Coldplay" expl="Coldplay is a rock band, which released A Rush of Blood to the Head in 2002."
+  q2881: correct="Coldplay" expl="Coldplay is a pop band, which released A Rush of Blood to the Head in 2002."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'The Dark Side of the Moon'?"
+  q0799: correct="Pink Floyd" expl="Pink Floyd is a rock band, which released The Dark Side of the Moon in 1973."
+  q2097: correct="Pink Floyd" expl="Pink Floyd is a pop band, which released The Dark Side of the Moon in 1973."
+  q2404: correct="Pink Floyd" expl="Pink Floyd is a pop band, which released The Dark Side of the Moon in 1973."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'Power, Corruption & Lies'?"
+  q2081: correct="New Order" expl="New Order is a pop band, which released Power, Corruption & Lies in 1983."
+  q2353: correct="New Order" expl="New Order is a pop band, which released Power, Corruption & Lies in 1983."
+  q2896: correct="New Order" expl="New Order is a pop band, which released Power, Corruption & Lies in 1983."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'Violator'?"
+  q2264: correct="Depeche Mode" expl="Depeche Mode is a pop band, which released Violator in 1990."
+  q2673: correct="Depeche Mode" expl="Depeche Mode is a pop band, which released Violator in 1990."
+  q2974: correct="Depeche Mode" expl="Depeche Mode is a pop band, which released Violator in 1990."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'Actually'?"
+  q2394: correct="Pet Shop Boys" expl="Pet Shop Boys is a pop band, which released Actually in 1987."
+  q2701: correct="Pet Shop Boys" expl="Pet Shop Boys is a pop band, which released Actually in 1987."
+  q2713: correct="Pet Shop Boys" expl="Pet Shop Boys is a pop band, which released Actually in 1987."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'Play'?"
+  q2511: correct="Moby" expl="Moby is a pop band, which released Play in 1999."
+  q2843: correct="Moby" expl="Moby is a pop band, which released Play in 1999."
+  q2851: correct="Morello" expl="Moby is a pop band, which released Play in 1999."
+  ... 1 more
+
+[4x] "Which hip-hop album was released in 2014?"
+  q3016: correct="Girl" expl="Pharrell Williams is a hip-hop band, which released Girl in 2014."
+  q3027: correct="Under Pressure" expl="Logic is a hip-hop band, which released Under Pressure in 2014."
+  q3419: correct="Ransom" expl="Mike Will Made-It is a hip-hop band, which released Ransom in 2014."
+  ... 1 more
+
+[4x] "Which hip-hop album was released in 1997?"
+  q3022: correct="Life After Death" expl="The Notorious B.I.G. is a hip-hop band, which released Life After Death in 1997."
+  q3215: correct="The Art of War" expl="Bone Thugs-N-Harmony is a hip-hop band, which released The Art of War in 1997."
+  q3841: correct="Baduizm" expl="Erykah Badu is a hip-hop band, which released Baduizm in 1997."
+  ... 1 more
+
+[4x] "Which of these bands recorded the album 'Madvillainy'?"
+  q3029: correct="MF DOOM" expl="MF DOOM is a hip-hop band, which released Madvillainy in 2004."
+  q3482: correct="MF DOOM" expl="MF DOOM is a hip-hop band, which released Madvillainy in 2004."
+  q3598: correct="Madlib" expl="Madlib is a hip-hop band, which released Madvillainy in 2004."
+  ... 1 more
+
+[4x] "Which hip-hop album was released in 2019?"
+  q3034: correct="Igor" expl="Tyler, the Creator is a hip-hop band, which released Igor in 2019."
+  q3258: correct="Father of 4" expl="Offset is a hip-hop band, which released Father of 4 in 2019."
+  q3451: correct="Hollywood's Bleeding" expl="Post Malone is a hip-hop band, which released Hollywood's Bleeding in 2019."
+  ... 1 more
+
+[4x] "Which hip-hop album was released in 1998?"
+  q3069: correct="Moment of Truth" expl="Gang Starr is a hip-hop band, which released Moment of Truth in 1998."
+  q3168: correct="It's Dark and Hell Is Hot" expl="DMX is a hip-hop band, which released It's Dark and Hell Is Hot in 1998."
+  q3712: correct="Bobby Digital in Stereo" expl="RZA is a hip-hop band, which released Bobby Digital in Stereo in 1998."
+  ... 1 more
+
+[4x] "Which hip-hop album was released in 1996?"
+  q3070: correct="Endtroducing....." expl="DJ Shadow is a hip-hop band, which released Endtroducing..... in 1996."
+  q3161: correct="All Eyez on Me" expl="2Pac is a hip-hop band, which released All Eyez on Me in 1996."
+  q3694: correct="Hard Core" expl="Lil' Kim is a hip-hop band, which released Hard Core in 1996."
+  ... 1 more
+
+[4x] "Which band recorded the album Madvillainy?"
+  q3150: correct="producer" expl="Madlib is a hip-hop band, which released Madvillainy in 2004."
+  q3321: correct="MF DOOM" expl="MF DOOM is a hip-hop band, which released Madvillainy in 2004."
+  q3415: correct="MC" expl="MF DOOM is a hip-hop band, which released Madvillainy in 2004."
+  ... 1 more
+
+[4x] "Which hip-hop album was released in 2010?"
+  q3177: correct="Teflon Don" expl="Rick Ross is a hip-hop band, which released Teflon Don in 2010."
+  q3376: correct="My Beautiful Dark Twisted Fantasy" expl="Kanye West is a hip-hop band, which released My Beautiful Dark Twisted Fantasy in 2010."
+  q3870: correct="Pink Friday" expl="Nicki Minaj is a hip-hop band, which released Pink Friday in 2010."
+  ... 1 more
+

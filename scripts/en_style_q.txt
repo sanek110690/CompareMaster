@@ -1,0 +1,51 @@
+Found 47 broken RU questions
+
+q0522:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['барабаны', 'вокал', 'гитара', 'бас']
+  EN: text="Which musician is known for their style and sound?" opts=['drums', 'vocals', 'guitar', 'бас'] ci=1
+  EN expl: Radiohead is a rock band, which released OK Computer in 1997.
+q0530:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['бас', 'гитара', 'барабаны', 'вокал']
+  EN: text="Which musician is known for their style and sound?" opts=['бас', 'guitar', 'drums', 'vocals'] ci=1
+  EN expl: The Fratellis is a rock band, which released Costello Music in 2006.
+q0549:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['гитара', 'вокал', 'барабаны', 'бас']
+  EN: text="Which musician is known for their style and sound?" opts=['guitar', 'vocals', 'drums', 'бас'] ci=0
+  EN expl: Foo Fighters is a rock band, which released The Colour and the Shape in 1997.
+q0600:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['барабаны', 'бас', 'гитара', 'вокал']
+  EN: text="Which musician is known for their style and sound?" opts=['drums', 'бас', 'guitar', 'vocals'] ci=3
+  EN expl: NOFX is a rock band, which released The Decline in 1993.
+q0616:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['гитара', 'бас', 'барабаны', 'вокал']
+  EN: text="Which musician is known for their style and sound?" opts=['guitar', 'бас', 'drums', 'vocals'] ci=3
+  EN expl: U2 is a rock band, which released The Joshua Tree in 1987.
+q0626:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['гитара', 'вокал', 'барабаны', 'бас']
+  EN: text="Which musician is known for their style and sound?" opts=['guitar', 'vocals', 'drums', 'бас'] ci=1
+  EN expl: The Smiths is a rock band, which released The Queen Is Dead in 1986.
+q0628:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['бас', 'гитара', 'барабаны', 'вокал']
+  EN: text="Which musician is known for their style and sound?" opts=['бас', 'guitar', 'drums', 'vocals'] ci=3
+  EN expl: Bad Relgion is a rock band, which released Suffer in 1988.
+q0630:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['бас', 'гитара', 'барабаны', 'вокал']
+  EN: text="Which musician is known for their style and sound?" opts=['бас', 'guitar', 'drums', 'vocals'] ci=1
+  EN expl: Creedence Clearwater Revival is a rock band, which released Cosmo's Factory in 1970.
+q0634:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['барабаны', 'вокал', 'бас', 'гитара']
+  EN: text="Which musician is known for their style and sound?" opts=['drums', 'vocals', 'бас', 'guitar'] ci=1
+  EN expl: Pearl Jam is a rock band, which released Ten in 1991.
+q0650:
+  RU: text="Какой музыкант известен своим стилем и звучанием?" opts=['гитара', 'вокал', 'барабаны', 'бас']
+  EN: text="Which musician is known for their style and sound?" opts=['guitar', 'vocals', 'drums', 'бас'] ci=1
+  EN expl: The Strokes is a rock band, which released Is This It in 2001.
+
+EN questions with instrument options: 0
+
+CI distribution in broken RU questions: {0: 9, 1: 15, 2: 8, 3: 15}
+
+Style questions WITH real musician names (not instruments): 637
+  q1003: opts=['Сэм Картер', 'Уинстон Макколл']...
+  q1006: opts=['Симоне Симонс', 'Туомас Холопайнен']...
+  q1008: opts=['Крис Корнелл', 'Роб Зомби']...

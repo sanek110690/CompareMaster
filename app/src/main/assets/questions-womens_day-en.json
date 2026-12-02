@@ -1,0 +1,1048 @@
+{
+ "packId": "quiz-womens_day-en-v1",
+ "name": "Women's Day Quiz",
+ "version": 1,
+ "language": "en",
+ "questions": [
+  {
+   "id": "wd001",
+   "text": "When is International Women's Day celebrated?",
+   "options": [
+    "February 14",
+    "March 8",
+    "April 1",
+    "May 9"
+   ],
+   "correctIndex": 1,
+   "explanation": "International Women's Day is celebrated on March 8 worldwide.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd002",
+   "text": "Which scientist discovered radium and polonium?",
+   "options": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Lise Meitner"
+   ],
+   "correctIndex": 0,
+   "explanation": "Marie Curie won Nobel Prizes in both Physics (1903) and Chemistry (1911).",
+   "difficulty": 1
+  },
+  {
+   "id": "wd003",
+   "text": "What flower is traditionally given on March 8 in Russia?",
+   "options": [
+    "Rose",
+    "Tulip",
+    "Mimosa",
+    "Lily"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mimosa (yellow acacia) is the classic symbol of International Women's Day in Russia.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd004",
+   "text": "Who was the first woman in space?",
+   "options": [
+    "Svetlana Savitskaya",
+    "Valentina Tereshkova",
+    "Sally Ride",
+    "Peggy Whitson"
+   ],
+   "correctIndex": 1,
+   "explanation": "Valentina Tereshkova flew to space on June 16, 1963 aboard Vostok-6.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd005",
+   "text": "Who proposed establishing International Women's Day?",
+   "options": [
+    "Vladimir Lenin",
+    "Alexandra Kollontai",
+    "Clara Zetkin",
+    "Nadezhda Krupskaya"
+   ],
+   "correctIndex": 2,
+   "explanation": "Clara Zetkin proposed International Women's Day at the 1910 Socialist International.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd006",
+   "text": "When was the first International Women's Day celebrated?",
+   "options": [
+    "1911",
+    "1908",
+    "1917",
+    "1921"
+   ],
+   "correctIndex": 0,
+   "explanation": "The first International Women's Day was celebrated on March 19, 1911.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd007",
+   "text": "Which woman was the first Nobel laureate?",
+   "options": [
+    "Marie Curie",
+    "Bertha von Suttner",
+    "Selma Lagerlöf",
+    "Pearl Buck"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bertha von Suttner won the Nobel Peace Prize in 1905.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd008",
+   "text": "Who wrote the first computer algorithm?",
+   "options": [
+    "Grace Hopper",
+    "Ada Lovelace",
+    "Margaret Hamilton",
+    "Katherine Johnson"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ada Lovelace wrote the first algorithm for Babbage's analytical engine in 1843.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd009",
+   "text": "Which country first gave women the right to vote?",
+   "options": [
+    "USA",
+    "UK",
+    "New Zealand",
+    "Australia"
+   ],
+   "correctIndex": 2,
+   "explanation": "New Zealand gave women the right to vote in 1893.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd010",
+   "text": "Who was the first woman to fly solo across the Atlantic?",
+   "options": [
+    "Amelia Earhart",
+    "Valentina Grizodubova",
+    "Marina Raskova",
+    "Jacqueline Cochran"
+   ],
+   "correctIndex": 0,
+   "explanation": "Amelia Earhart flew solo across the Atlantic in 1932.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd011",
+   "text": "Which woman discovered the structure of DNA?",
+   "options": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Barbara McClintock"
+   ],
+   "correctIndex": 1,
+   "explanation": "Rosalind Franklin's X-ray crystallography was key to discovering DNA's double helix.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd012",
+   "text": "Who was the first woman professor in the world?",
+   "options": [
+    "Laura Bassi",
+    "Marie Curie",
+    "Sofia Kovalevskaya",
+    "Helena Blavatsky"
+   ],
+   "correctIndex": 0,
+   "explanation": "Laura Bassi became professor of anatomy at the University of Bologna in 1732.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd013",
+   "text": "Which Russian empress reigned the longest?",
+   "options": [
+    "Catherine II",
+    "Elizabeth",
+    "Anna",
+    "Catherine I"
+   ],
+   "correctIndex": 2,
+   "explanation": "Catherine the Great ruled Russia for 34 years (1762–1796).",
+   "difficulty": 3
+  },
+  {
+   "id": "wd014",
+   "text": "Who was the first woman to perform a spacewalk?",
+   "options": [
+    "Valentina Tereshkova",
+    "Svetlana Savitskaya",
+    "Yelena Kondakova",
+    "Peggy Whitson"
+   ],
+   "correctIndex": 1,
+   "explanation": "Svetlana Savitskaya performed a spacewalk on July 25, 1984.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd015",
+   "text": "How many women were in the first Soviet cosmonaut group?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "5"
+   ],
+   "correctIndex": 0,
+   "explanation": "Valentina Tereshkova was the only woman in the first cosmonaut selection.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd016",
+   "text": "Who invented windshield wipers?",
+   "options": [
+    "Mary Anderson",
+    "Martha Cox",
+    "Hedy Lamarr",
+    "Josephine Cochrane"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mary Anderson invented the windshield wiper in 1903.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd017",
+   "text": "Which invention is credited to Hedy Lamarr?",
+   "options": [
+    "Spread spectrum frequency hopping",
+    "Pesticide",
+    "Washing machine",
+    "Dishwasher"
+   ],
+   "correctIndex": 2,
+   "explanation": "Hedy Lamarr's frequency-hopping technology is the basis for Wi-Fi and Bluetooth.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd018",
+   "text": "Who was the first woman to lead a government?",
+   "options": [
+    "Margaret Thatcher",
+    "Indira Gandhi",
+    "Sirimavo Bandaranaike",
+    "Golda Meir"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sirimavo Bandaranaike became PM of Sri Lanka in 1960.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd019",
+   "text": "Which woman wrote the novel Frankenstein?",
+   "options": [
+    "Jane Austen",
+    "Mary Shelley",
+    "Emily Brontë",
+    "Charlotte Brontë"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mary Shelley wrote Frankenstein in 1818 at the age of 20.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd020",
+   "text": "Which woman artist is famous for her flower paintings?",
+   "options": [
+    "Frida Kahlo",
+    "Georgia O'Keeffe",
+    "Tamara de Lempicka",
+    "Mary Cassatt"
+   ],
+   "correctIndex": 1,
+   "explanation": "Georgia O'Keeffe is known for large-format flower and desert paintings.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd021",
+   "text": "Who was the first woman in Antarctica?",
+   "options": [
+    "Edith Ronne",
+    "Caroline Mikkelsen",
+    "Jacqueline Cochran",
+    "Ann Bancroft"
+   ],
+   "correctIndex": 1,
+   "explanation": "Caroline Mikkelsen became one of the first women to set foot in Antarctica in 1935.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd022",
+   "text": "How many women have won Nobel Prizes?",
+   "options": [
+    "Less than 20",
+    "Less than 60",
+    "Less than 100",
+    "Over 100"
+   ],
+   "correctIndex": 2,
+   "explanation": "By 2026, over 60 women have won Nobel Prizes across all categories.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd023",
+   "text": "Who was the first baby born in space?",
+   "options": [
+    "Unknown",
+    "No one",
+    "Alexei",
+    "Anastasia"
+   ],
+   "correctIndex": 2,
+   "explanation": "No baby has been born in space yet — it remains a future goal for humanity.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd024",
+   "text": "Which woman was the first to walk on the Moon?",
+   "options": [
+    "Elena Serova",
+    "Peggy Whitson",
+    "Kathy Coleman",
+    "No one yet"
+   ],
+   "correctIndex": 3,
+   "explanation": "No woman has walked on the Moon yet. NASA's Artemis program aims to change that.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd025",
+   "text": "Who was the first female diplomat in history?",
+   "options": [
+    "Cleopatra",
+    "Catherine de Medici",
+    "Maria Theresa",
+    "Anne Boleyn"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cleopatra VII was both a queen and a skilled diplomat.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd026",
+   "text": "Which country elected the first female president?",
+   "options": [
+    "Argentina",
+    "India",
+    "Iceland",
+    "Philippines"
+   ],
+   "correctIndex": 2,
+   "explanation": "Iceland elected Vigdís Finnbogadóttir as the first female president in 1980.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd027",
+   "text": "Who was the first female pharaoh?",
+   "options": [
+    "Nefertiti",
+    "Hatshepsut",
+    "Cleopatra",
+    "Ankhesenamun"
+   ],
+   "correctIndex": 1,
+   "explanation": "Hatshepsut was one of the most successful and first female pharaohs of Egypt.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd028",
+   "text": "Which woman invented the dishwasher?",
+   "options": [
+    "Martha Cox",
+    "Josephine Cochrane",
+    "Mary Anderson",
+    "Emily Smith"
+   ],
+   "correctIndex": 1,
+   "explanation": "Josephine Cochrane invented the first practical mechanical dishwasher in 1886.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd029",
+   "text": "What color symbolizes International Women's Day?",
+   "options": [
+    "Purple",
+    "Red",
+    "Pink",
+    "White"
+   ],
+   "correctIndex": 0,
+   "explanation": "Purple represents justice and dignity — the color of feminism.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd030",
+   "text": "Who was the first woman to get a driver's license?",
+   "options": [
+    "Bertha Benz",
+    "Florence Lawrence",
+    "Mary Ward",
+    "Katherine Wright"
+   ],
+   "correctIndex": 0,
+   "explanation": "Bertha Benz obtained permission to drive in 1888.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd031",
+   "text": "What is March 8 called in some countries?",
+   "options": [
+    "Mother's Day",
+    "Spring Day",
+    "Tulip Festival",
+    "Beauty Day"
+   ],
+   "correctIndex": 1,
+   "explanation": "In many countries, March 8 is celebrated as Spring Day rather than Women's Day.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd032",
+   "text": "Which tree symbolizes March 8 in Japan?",
+   "options": [
+    "Cherry blossom",
+    "Plum blossom",
+    "Peach blossom",
+    "Wisteria"
+   ],
+   "correctIndex": 3,
+   "explanation": "Peach Blossom Festival (Momo-no-sekku) on March 3 is Japan's Girl's Day.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd033",
+   "text": "What is Japan's March 3 holiday called?",
+   "options": [
+    "Mother's Day",
+    "Hinamatsuri (Girl's Day)",
+    "Moon viewing",
+    "Children's Day"
+   ],
+   "correctIndex": 3,
+   "explanation": "Hinamatsuri is the Doll Festival or Girl's Day celebrated on March 3.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd034",
+   "text": "Which slogan became a feminist symbol?",
+   "options": [
+    "Liberty, Equality, Fraternity",
+    "Equal pay for equal work",
+    "Peace for all",
+    "The personal is political"
+   ],
+   "correctIndex": 3,
+   "explanation": "'The personal is political' was a slogan of 1960s second-wave feminism.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd035",
+   "text": "Who wrote about the 'glass ceiling'?",
+   "options": [
+    "Marilyn Loden",
+    "Betty Friedan",
+    "Gloria Steinem",
+    "Simone de Beauvoir"
+   ],
+   "correctIndex": 0,
+   "explanation": "Marilyn Loden coined the term 'glass ceiling' in 1978.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd036",
+   "text": "When did the UN officially recognize International Women's Day?",
+   "options": [
+    "1965",
+    "1977",
+    "1985",
+    "1995"
+   ],
+   "correctIndex": 1,
+   "explanation": "The UN officially recognized March 8 as International Women's Day in 1977.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd037",
+   "text": "What 1908 women's rights protest was important?",
+   "options": [
+    "Boston Tea Party",
+    "15,000 women marched in NYC",
+    "Standing at the Ugra",
+    "Tiananmen protest"
+   ],
+   "correctIndex": 1,
+   "explanation": "15,000 women marched in New York demanding shorter hours, better pay, and voting rights.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd038",
+   "text": "What is a female warrior called in Norse myth?",
+   "options": [
+    "Amazon",
+    "Volt",
+    "Warrioress",
+    "Valkyrie"
+   ],
+   "correctIndex": 3,
+   "explanation": "In Norse mythology, Valkyries are warrior maidens who carry fallen heroes to Valhalla.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd039",
+   "text": "Who was the first female police officer in the world?",
+   "options": [
+    "Alice Stebbins Wells",
+    "Emily Miller",
+    "Frances Galbraith",
+    "Mary Allen"
+   ],
+   "correctIndex": 0,
+   "explanation": "Alice Stebbins Wells became the first female police officer in the US in 1910.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd040",
+   "text": "Who was Russia's first female president?",
+   "options": [
+    "Valentina Matvienko",
+    "There has been none",
+    "Elvira Nabiullina",
+    "Tatiana Golikova"
+   ],
+   "correctIndex": 1,
+   "explanation": "Russia has never had a female president.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd041",
+   "text": "Which female athlete has the most Olympic medals?",
+   "options": [
+    "Simone Biles",
+    "Michael Phelps",
+    "Larisa Latynina",
+    "Usain Bolt"
+   ],
+   "correctIndex": 2,
+   "explanation": "Larisa Latynina (gymnastics) won 18 Olympic medals, 9 gold.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd042",
+   "text": "In which year did US women get the right to vote?",
+   "options": [
+    "1920",
+    "1918",
+    "1919",
+    "1921"
+   ],
+   "correctIndex": 0,
+   "explanation": "The 19th Amendment was ratified in 1920.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd043",
+   "text": "Who wrote The Second Sex?",
+   "options": [
+    "Betty Friedan",
+    "Simone de Beauvoir",
+    "Gloria Steinem",
+    "Virginia Woolf"
+   ],
+   "correctIndex": 1,
+   "explanation": "Simone de Beauvoir's The Second Sex (1949) is a foundational feminist text.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd044",
+   "text": "What was Napoleon Bonaparte's wife's name?",
+   "options": [
+    "Marie Antoinette",
+    "Joséphine",
+    "Catherine",
+    "Elisabeth"
+   ],
+   "correctIndex": 1,
+   "explanation": "Joséphine de Beauharnais was Napoleon's first wife and Empress of France.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd045",
+   "text": "Which actress played the most iconic role in film?",
+   "options": [
+    "Marilyn Monroe",
+    "Marlene Dietrich",
+    "Greta Garbo",
+    "Angelina Jolie"
+   ],
+   "correctIndex": 0,
+   "explanation": "Marilyn Monroe is one of the most recognizable actresses of the 20th century.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd046",
+   "text": "Who was Britain's first female Prime Minister?",
+   "options": [
+    "Margaret Thatcher",
+    "Indira Gandhi",
+    "Theresa May",
+    "Golda Meir"
+   ],
+   "correctIndex": 0,
+   "explanation": "Margaret Thatcher was the first British female PM (1979–1990).",
+   "difficulty": 2
+  },
+  {
+   "id": "wd047",
+   "text": "Who wrote A Room of One's Own?",
+   "options": [
+    "Jane Austen",
+    "Virginia Woolf",
+    "Emily Dickinson",
+    "Toni Morrison"
+   ],
+   "correctIndex": 1,
+   "explanation": "Virginia Woolf wrote A Room of One's Own in 1929.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd048",
+   "text": "How many wives did King Henry VIII have?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "correctIndex": 3,
+   "explanation": "Henry VIII had six wives — two beheaded, two divorced, one died, one survived.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd049",
+   "text": "Who was the first female self-made millionaire?",
+   "options": [
+    "Gina Rinehart",
+    "Madam C.J. Walker",
+    "Oprah Winfrey",
+    "Helen Morgan"
+   ],
+   "correctIndex": 1,
+   "explanation": "Madam C.J. Walker became the first female self-made millionaire in the US.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd050",
+   "text": "Which writer is called the mother of science fiction?",
+   "options": [
+    "Mary Shelley",
+    "Ursula Le Guin",
+    "Octavia Butler",
+    "Margaret Atwood"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mary Shelley's Frankenstein is considered the first science fiction novel.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd051",
+   "text": "Which woman ruled the largest country in the world?",
+   "options": [
+    "Catherine the Great",
+    "Queen Victoria",
+    "Empress Maria Theresa",
+    "Isabella of Castile"
+   ],
+   "correctIndex": 0,
+   "explanation": "Catherine the Great was one of the most powerful women in history.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd052",
+   "text": "Who was the first First Lady of the US?",
+   "options": [
+    "Abigail Adams",
+    "Dolley Madison",
+    "Martha Washington",
+    "Eleanor Roosevelt"
+   ],
+   "correctIndex": 2,
+   "explanation": "Martha Washington was the first First Lady of the United States.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd053",
+   "text": "Which woman won two Nobel Prizes?",
+   "options": [
+    "Marie Curie",
+    "Linus Pauling",
+    "Frederick Sanger",
+    "John Bardeen"
+   ],
+   "correctIndex": 0,
+   "explanation": "Marie Curie won Nobel Prizes in Physics (1903) and Chemistry (1911).",
+   "difficulty": 3
+  },
+  {
+   "id": "wd054",
+   "text": "What was the name of Alexander the Great's mother?",
+   "options": [
+    "Olympias",
+    "Cleopatra",
+    "Philip II",
+    "Alexandra"
+   ],
+   "correctIndex": 0,
+   "explanation": "Olympias was the mother of Alexander the Great.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd055",
+   "text": "Who was the first female US Supreme Court justice?",
+   "options": [
+    "Sandra Day O'Connor",
+    "Ruth Bader Ginsburg",
+    "Sonia Sotomayor",
+    "Amy Coney Barrett"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sandra Day O'Connor was the first woman on the US Supreme Court in 1981.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd056",
+   "text": "Which female director won Best Director Oscar?",
+   "options": [
+    "Kathryn Bigelow",
+    "Jane Campion",
+    "Sofia Coppola",
+    "Greta Gerwig"
+   ],
+   "correctIndex": 0,
+   "explanation": "Kathryn Bigelow won for The Hurt Locker in 2010.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd057",
+   "text": "Which woman is depicted on the Statue of Liberty?",
+   "options": [
+    "Columbia",
+    "Libertas",
+    "Madonna",
+    "Victoria"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Statue of Liberty depicts Libertas — the Roman goddess of freedom.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd058",
+   "text": "Who was the first woman to win a Pulitzer Prize?",
+   "options": [
+    "Edith Wharton",
+    "Ellen Glasgow",
+    "Willa Cather",
+    "Pearl Buck"
+   ],
+   "correctIndex": 0,
+   "explanation": "Edith Wharton won the Pulitzer for The Age of Innocence in 1921.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd059",
+   "text": "What title did Queen Victoria hold in India?",
+   "options": [
+    "Maharani",
+    "Kaisar-i-Hind",
+    "Rani",
+    "Shahzadi"
+   ],
+   "correctIndex": 1,
+   "explanation": "Kaisar-i-Hind (Empress of India) was Queen Victoria's Indian title.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd060",
+   "text": "What did Katherine Johnson contribute to spaceflight?",
+   "options": [
+    "Invented fuel",
+    "Calculated flight trajectories",
+    "Designed modules",
+    "Commanded the center"
+   ],
+   "correctIndex": 0,
+   "explanation": "Katherine Johnson calculated trajectories for Apollo and Space Shuttle missions.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd061",
+   "text": "Which spring month is considered Women's Month?",
+   "options": [
+    "March",
+    "April",
+    "May",
+    "February"
+   ],
+   "correctIndex": 0,
+   "explanation": "March is Women's Month, celebrating women's achievements worldwide.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd062",
+   "text": "Which bird symbolizes spring in Russia?",
+   "options": [
+    "Swallow",
+    "Rook",
+    "Skylark",
+    "Stork"
+   ],
+   "correctIndex": 3,
+   "explanation": "The rook (grach) is the first migratory bird returning in spring.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd063",
+   "text": "Which tree blooms first in spring?",
+   "options": [
+    "Birch",
+    "Alder",
+    "Willow",
+    "Poplar"
+   ],
+   "correctIndex": 1,
+   "explanation": "Alder blooms in March–April, one of the earliest trees to flower.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd064",
+   "text": "When is the spring equinox?",
+   "options": [
+    "March 1",
+    "March 14",
+    "March 20–21",
+    "March 25"
+   ],
+   "correctIndex": 3,
+   "explanation": "The spring equinox occurs on March 20 or 21.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd065",
+   "text": "Which country gave the world March 8 as a holiday?",
+   "options": [
+    "Denmark",
+    "Germany",
+    "USA",
+    "Russia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Clara Zetkin (Germany) proposed March 8 at the 1910 Women's Conference.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd066",
+   "text": "Which Indian festival is similar to March 8?",
+   "options": [
+    "Diwali",
+    "Holi",
+    "Navaratri",
+    "Karva Chauth"
+   ],
+   "correctIndex": 3,
+   "explanation": "Karva Chauth is when women fast for their husbands' long lives.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd067",
+   "text": "What does a blooming cherry branch symbolize?",
+   "options": [
+    "Eternal life",
+    "Beauty and impermanence",
+    "Strength of spirit",
+    "Good luck"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cherry blossoms symbolize beauty and the fleeting nature of life.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd068",
+   "text": "Who was the first American woman in space?",
+   "options": [
+    "Sally Ride",
+    "Judith Resnik",
+    "Kathryn Sullivan",
+    "Mae Jemison"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sally Ride became the first American woman in space in 1983.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd069",
+   "text": "Which woman founded Estée Lauder cosmetics?",
+   "options": [
+    "Estée Lauder",
+    "Helena Rubinstein",
+    "Coco Chanel",
+    "Elizabeth Arden"
+   ],
+   "correctIndex": 0,
+   "explanation": "Estée Lauder founded her cosmetics company in 1946.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd070",
+   "text": "What feminist work did Virginia Woolf write?",
+   "options": [
+    "Feminism Today",
+    "A Room of One's Own",
+    "Woman and Socialism",
+    "The Awakening"
+   ],
+   "correctIndex": 1,
+   "explanation": "Virginia Woolf wrote A Room of One's Own in 1929.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd071",
+   "text": "Who was the youngest Nobel laureate?",
+   "options": [
+    "Malala Yousafzai",
+    "Marie Curie",
+    "Bertha von Suttner",
+    "Mother Teresa"
+   ],
+   "correctIndex": 3,
+   "explanation": "Malala won the Nobel Peace Prize at age 17 in 2014.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd072",
+   "text": "Who was the first women's world chess champion?",
+   "options": [
+    "Vera Menchik",
+    "Nona Gaprindashvili",
+    "Maia Chiburdanidze",
+    "Judit Polgar"
+   ],
+   "correctIndex": 0,
+   "explanation": "Vera Menchik became the first women's world chess champion in 1927.",
+   "difficulty": 3
+  },
+  {
+   "id": "wd073",
+   "text": "Which sport is traditionally considered feminine?",
+   "options": [
+    "Rhythmic gymnastics",
+    "Football",
+    "Ice hockey",
+    "Boxing"
+   ],
+   "correctIndex": 0,
+   "explanation": "Rhythmic gymnastics is one of the most feminine sports.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd074",
+   "text": "First transgender woman in government?",
+   "options": [
+    "Caitlyn Jenner",
+    "Kate Marshack",
+    "Gina Rosato",
+    "Petunia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Kate Marshack was one of the first openly transgender women in US government.",
+   "difficulty": 4
+  },
+  {
+   "id": "wd075",
+   "text": "What was the first women's magazine?",
+   "options": [
+    "Vogue",
+    "The Ladies' Mercury",
+    "Cosmopolitan",
+    "Harper's Bazaar"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Ladies' Mercury was the first women's magazine, published in London in 1693.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd076",
+   "text": "Which woman led the Mongol Empire?",
+   "options": [
+    "Sorghaghtani Beki",
+    "Mandukhai the Wise",
+    "Khutulun",
+    "Töregene"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mandukhai Khatun reunited Mongolia and was a commander.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd077",
+   "text": "What spring festival is celebrated in Iran?",
+   "options": [
+    "Nowruz",
+    "Yalda",
+    "Mehregan",
+    "Tirgan"
+   ],
+   "correctIndex": 0,
+   "explanation": "Nowruz is the Persian New Year celebrated on March 20–21.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd078",
+   "text": "Which woman saved famous poet Pushkin?",
+   "options": [
+    "Empress Elizabeth",
+    "Catherine the Great",
+    "Nicholas I",
+    "Anna Kern"
+   ],
+   "correctIndex": 0,
+   "explanation": "Empress Elizabeth petitioned for Pushkin's return from exile in 1826.",
+   "difficulty": 1
+  },
+  {
+   "id": "wd079",
+   "text": "Who wrote Gone with the Wind?",
+   "options": [
+    "Emily Brontë",
+    "Margaret Mitchell",
+    "Charlotte Brontë",
+    "Jane Austen"
+   ],
+   "correctIndex": 1,
+   "explanation": "Margaret Mitchell wrote this single Pulitzer-winning novel.",
+   "difficulty": 2
+  },
+  {
+   "id": "wd080",
+   "text": "What is March 8 called in Italy?",
+   "options": [
+    "Festa della Donna",
+    "Women's Day",
+    "Donna Day",
+    "Mother's Day"
+   ],
+   "correctIndex": 0,
+   "explanation": "Festa della Donna is celebrated with mimosa flowers across Italy.",
+   "difficulty": 3
+  }
+ ]
+}

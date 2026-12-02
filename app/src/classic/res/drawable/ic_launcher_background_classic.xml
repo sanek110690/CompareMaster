@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Лаунчер-иконка classic, слой фона: кислотный жёлтый во всю маску
+    (accent_yellow - главный акцент издания, цвет кнопки «ИГРАТЬ»).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M0,0 h108 v108 h-108 z"
+        android:fillColor="#FFD23F" />
+
+</vector>

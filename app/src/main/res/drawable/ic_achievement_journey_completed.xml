@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Ручки кубка (левая и правая) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M4,5 C2.5,5 1.5,6.5 1.5,8.5 C1.5,10.5 2.5,12 4,12.5 L5,12.5 L5,10.5 L4,10.5 C3.2,10.2 2.7,9.4 2.7,8.5 C2.7,7.6 3.2,6.8 4,6.5 L5,6.5 L5,5 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M20,5 C21.5,5 22.5,6.5 22.5,8.5 C22.5,10.5 21.5,12 20,12.5 L19,12.5 L19,10.5 L20,10.5 C20.8,10.2 21.3,9.4 21.3,8.5 C21.3,7.6 20.8,6.8 20,6.5 L19,6.5 L19,5 Z" />
+
+    <!-- Чаша кубка -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5,3 L19,3 L19,11 C19,14.9 15.9,18 12,18 C8.1,18 5,14.9 5,11 Z" />
+
+    <!-- Вырез внутри чаши (для объёма) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0"
+        android:pathData="M7,5 L17,5 L17,11 C17,13.8 14.8,16 12,16 C9.2,16 7,13.8 7,11 Z" />
+
+    <!-- Полоска-разделитель на чаше -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.35"
+        android:pathData="M5,7 L19,7 L19,7.8 L5,7.8 Z" />
+
+    <!-- Ножка -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11,18 L13,18 L13,20 L11,20 Z" />
+
+    <!-- Основание -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8,20 L16,20 L17.5,22.5 L6.5,22.5 Z" />
+
+    <!-- Звезда на чаше -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,9 L12.9,11.2 L15.3,11.2 L13.4,12.7 L14.1,15 L12,13.6 L9.9,15 L10.6,12.7 L8.7,11.2 L11.1,11.2 Z" />
+
+</vector>

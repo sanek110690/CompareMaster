@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Четыре квадрата 2x2 (символ всех режимов) -->
+
+    <!-- Верхний левый -->
+    <path
+        android:pathData="M3,3 L10.5,3 L10.5,10.5 L3,10.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Верхний правый -->
+    <path
+        android:pathData="M13.5,3 L21,3 L21,10.5 L13.5,10.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Нижний левый -->
+    <path
+        android:pathData="M3,13.5 L10.5,13.5 L10.5,21 L3,21 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Нижний правый -->
+    <path
+        android:pathData="M13.5,13.5 L21,13.5 L21,21 L13.5,21 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Галочка в центре (поверх стыков) -->
+    <path
+        android:pathData="M9,12 L11,14 L15,10"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

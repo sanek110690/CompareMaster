@@ -1,0 +1,960 @@
+classic-ru: q766: ci=1 correct="Темза"
+  text: Какая река протекает через Лондон?
+  opts: ['Дунай', 'Темза', 'Рейн', 'Сена']
+  expl: Темза — 346 км; в Лондоне она судоходна и известна приливами.
+
+classic-ru: q772: ci=3 correct="Линия север—юг на карте (долгота)"
+  text: Что такое меридиан?
+  opts: ['Высота над уровнем моря', 'Граница страны', 'Линия запад—восток', 'Линия север—юг на карте (долгота)']
+  expl: Меридианы идут от полюса к полюсу; нулевой — Гринвичский, через обсерваторию в Лондоне.
+
+classic-ru: q800: ci=3 correct="Средиземное и Красное"
+  text: Какие моря соединяет Суэцкий канал?
+  opts: ['Чёрное и Мраморное', 'Жёлтое и Охотское', 'Балтийское и Северное', 'Средиземное и Красное']
+  expl: Канал (1869) избавил корабли от обхода всей Африки: путь Лондон—Бомбей сократился на 7000 км.
+
+classic-ru: q1198: ci=1 correct="Эпидемию чумы XIV века"
+  text: Какое событие называют «Чёрной смертью»?
+  opts: ['Пожар Лондона', 'Эпидемию чумы XIV века', 'Извержение Везувия', 'Наводнение в Нидерландах']
+  expl: Чума 1347–1351 годов унесла треть населения Европы, изменив экономику и общество.
+
+classic-ru: q1244: ci=3 correct="Берлинскую"
+  text: Какую конференцию 1884–1885 годов называют «разделом Африки»?
+  opts: ['Венскую', 'Лондонскую', 'Парижскую', 'Берлинскую']
+  expl: Державы начертили границы Африки линейкой — последствия ощущаются до сих пор.
+
+classic-ru: q1269: ci=0 correct="Линия французских фортов, обойдённая через Арденны"
+  text: Что такое «Магинот линия» и почему она провалилась?
+  opts: ['Линия французских фортов, обойдённая через Арденны', 'Оборона Лондона', 'Бетонные бункеры Швейцарии', 'Атлантический вал']
+  expl: Вермахт прошёл через «непроходимые» леса Арденн — фортам не с кем было воевать.
+
+classic-ru: q1297: ci=0 correct="Париж"
+  text: Какой европейский город первым достиг миллиона жителей?
+  opts: ['Париж', 'Лондон', 'Рим', 'Константинополь']
+  expl: Париж перешагнул миллион к 1710 году; Лондон — лишь к концу XVIII века.
+
+classic-ru: q1393: ci=0 correct="Воздушное сражение между люфтваффе и RAF"
+  text: Что такое «Битва за Англию» 1940 года?
+  opts: ['Воздушное сражение между люфтваффе и RAF', 'Блокада портов', 'Высадка в Нормандии', 'Осада Лондона']
+  expl: RAF отбила атаки Германии — Гитлер отложил вторжение навсегда.
+
+classic-ru: q1905: ci=0 correct="Афины"
+  text: В каком городе прошли первые современные Олимпийские игры?
+  opts: ['Афины', 'Рим', 'Лондон', 'Париж']
+  expl: Афины 1896: возродить игры предложил Пьер де Кубертен.
+
+classic-ru: q1930: ci=1 correct="Лондон"
+  text: Какой город принимал летнюю Олимпиаду трижды?
+  opts: ['Токио', 'Лондон', 'Афины', 'Париж']
+  expl: Лондон — 1908, 1948 и 2012; Париж сравнялся в 2024-м (третий раз).
+
+classic-ru: q2028: ci=3 correct="Хишам Эль Герруж"
+  text: Кто выиграл 1500 метров на четырёх Олимпиадах подряд?
+  opts: ['Генри Роно', 'Кенениса Бекеле', 'Себастьян Коэ', 'Хишам Эль Герруж']
+  expl: Марокканец Эль Герруж: Афины-2004, Пекин-2008, Лондон-2012 и Рио-2016.
+
+classic-ru: q2086: ci=1 correct="Маракана (Рио-де-Жанейро)"
+  text: Какой стадион называют «Храмом футбола»?
+  opts: ['Сан-Сиро (Милан)', 'Маракана (Рио-де-Жанейро)', 'Камп Ноу (Барселона)', 'Уэмбли (Лондон)']
+  expl: Маракана — символ бразильского футбола; вмещает ~78 800 зрителей после реконструкции.
+
+classic-ru: q2097: ci=0 correct="Россия"
+  text: Какая страна была лишена олимпийских медалей за массовый допинг?
+  opts: ['Россия', 'Китай', 'Кения', 'Германия']
+  expl: Россия (WADA/RUSADA) потеряла десятки медалей Пекина-2008 и Лондона-2012 при перепроверках.
+
+classic-ru: q2133: ci=0 correct="США (Юджин)"
+  text: Какая страна принимала чемпионат мира по лёгкой атлетике 2022 года?
+  opts: ['США (Юджин)', 'Россия (Москва)', 'Великобритания (Лондон)', 'Катар (Доха)']
+  expl: ЧМ-2022 в Юджине (Орегон) — первый чемпионат мира на американской земле.
+
+classic-ru: q3226: ci=0 correct="Джек Лондон"
+  text: Кто написал «Белый клык»?
+  opts: ['Джек Лондон', 'Майн Рид', 'Эрнест Сетон-Томпсон', 'Редьярд Киплинг']
+  expl: Лондон опубликовал роман-приключение в 1906; полуволк одомашнивается человеком.
+
+classic-ru: q3326: ci=1 correct="1999"
+  text: В каком году вышел фильм «Ноттинг Хилл»?
+  opts: ['1922', '1999', '1927', '1928']
+  expl: Синяя дверь дома стала лондонской достопримечательностью.
+
+classic-ru: q3744: ci=2 correct="«Бриджертоны»"
+  text: Какой фильм снял Крис Ван Дусен?
+  opts: ['«Носферату: Симфония ужаса»', '«Метрополис»', '«Бриджертоны»', '«Восход солнца»']
+  expl: Бальный Лондон эпохи Регентства в исполнении Шонды Раймс.
+
+classic-ru: q3792: ci=3 correct="Центральный корт"
+  text: Какой дворец спорта в Лондоне принимает матчи Уимблдона?
+  opts: ['Альберт-холл', 'Стадион Уэмбли', 'Олимпийский стадион', 'Центральный корт']
+  expl: Уимблдон проводится на Всеанглийском лаун-теннис клубе.
+
+classic-ru: q3889: ci=3 correct="транспорт"
+  text: Метрополитен (лондонское метро) — к какой категории отнести?
+  opts: ['навигация', 'письменность', 'связь', 'транспорт']
+  expl: Это относится к категории «транспорт».
+
+classic-en: q766: ci=1 correct="The Thames"
+  text: Which river flows through London?
+  opts: ['The Danube', 'The Thames', 'The Rhine', 'The Seine']
+  expl: The Thames is 346 km long and tidal as it passes through London.
+
+classic-en: q772: ci=3 correct="A north–south line of longitude"
+  text: What is a meridian?
+  opts: ['Height above sea level', "A country's border", 'A west–east line', 'A north–south line of longitude']
+  expl: Meridians run pole to pole; the zero one passes through Greenwich, London.
+
+classic-en: q800: ci=3 correct="The Mediterranean and Red Seas"
+  text: Which seas does the Suez Canal connect?
+  opts: ['The Black and Marmara Seas', 'The Yellow and Okhotsk Seas', 'The Baltic and North Seas', 'The Mediterranean and Red Seas']
+  expl: Opened in 1869, the canal spared ships the trip around Africa, cutting London–Bombay by 7,000 km.
+
+classic-en: q1198: ci=1 correct="The 14th-century plague pandemic"
+  text: What is called the 'Black Death'?
+  opts: ['The Great Fire of London', 'The 14th-century plague pandemic', "Vesuvius's eruption", 'A Dutch flood']
+  expl: The 1347–1351 plague killed a third of Europe, reshaping its economy and society.
+
+classic-en: q1244: ci=3 correct="The Berlin Conference"
+  text: Which 1884–85 conference is called the 'Scramble for Africa'?
+  opts: ['The Congress of Vienna', 'The London Conference', 'The Paris Conference', 'The Berlin Conference']
+  expl: Powers drew Africa's borders with a ruler — consequences still felt today.
+
+classic-en: q1269: ci=0 correct="French forts bypassed through the Ardennes"
+  text: What was the Maginot Line and why did it fail?
+  opts: ['French forts bypassed through the Ardennes', "London's defense", 'Swiss concrete bunkers', 'The Atlantic Wall']
+  expl: The Wehrmacht crossed the 'impassable' Ardennes forests — the forts had no battle.
+
+classic-en: q1297: ci=0 correct="Paris"
+  text: Which European city first reached one million people?
+  opts: ['Paris', 'London', 'Rome', 'Constantinople']
+  expl: Paris passed one million by 1710; London did so only by the late 18th century.
+
+classic-en: q1393: ci=0 correct="The air battle between the Luftwaffe and the RAF"
+  text: What was the 1940 Battle of Britain?
+  opts: ['The air battle between the Luftwaffe and the RAF', 'The port blockade', 'The Normandy landings', 'The siege of London']
+  expl: The RAF repelled Germany's attacks — Hitler postponed the invasion indefinitely.
+
+classic-en: q1905: ci=0 correct="Athens"
+  text: In which city were the first modern Olympics held?
+  opts: ['Athens', 'Rome', 'London', 'Paris']
+  expl: Athens 1896: Pierre de Coubertin proposed reviving the Games.
+
+classic-en: q1930: ci=1 correct="London"
+  text: Which city has hosted the Summer Olympics three times?
+  opts: ['Tokyo', 'London', 'Athens', 'Paris']
+  expl: London did 1908, 1948 and 2012; Paris matched it with its third Games in 2024.
+
+classic-en: q2028: ci=3 correct="Hicham El Guerrouj"
+  text: Who won the 1500 meters at four straight Olympics?
+  opts: ['Henry Rono', 'Kenenisa Bekele', 'Sebastian Coe', 'Hicham El Guerrouj']
+  expl: Morocco's El Guerrouj: Athens 2004, Beijing 2008, London 2012 and Rio 2016.
+
+classic-en: q2086: ci=1 correct="Maracanã (Rio de Janeiro)"
+  text: Which stadium is called the 'Temple of Football'?
+  opts: ['San Siro (Milan)', 'Maracanã (Rio de Janeiro)', 'Camp Nou (Barcelona)', 'Wembley (London)']
+  expl: Maracanã is Brazil's football cathedral; seating ~78,800 after renovation.
+
+classic-en: q2097: ci=0 correct="Russia"
+  text: Which country had Olympic medals stripped for systematic doping?
+  opts: ['Russia', 'China', 'Kenya', 'Germany']
+  expl: Russia lost dozens of medals from Beijing 2008 and London 2012 in re-tests.
+
+classic-en: q2133: ci=0 correct="The USA (Eugene)"
+  text: Which country hosted the 2022 World Athletics Championships?
+  opts: ['The USA (Eugene)', 'Russia (Moscow)', 'Great Britain (London)', 'Qatar (Doha)']
+  expl: The 2022 Championships in Eugene, Oregon — the first world championships on US soil.
+
+classic-en: q3226: ci=0 correct="Jack London"
+  text: Who wrote 'White Fang'?
+  opts: ['Jack London', 'Thomas Mayne Reid', 'Ernest Thompson Seton', 'Rudyard Kipling']
+  expl: London published the adventure novel in 1906; a half-wolf is domesticated.
+
+classic-en: q3744: ci=2 correct="Bridgerton"
+  text: Which film did Chris Van Dusen direct?
+  opts: ['Nosferatu', 'Metropolis', 'Bridgerton', 'Sunrise']
+  expl: Regency-era London enters the marriage market.
+
+classic-en: q3792: ci=3 correct="Centre Court"
+  text: Which London venue hosts Wimbledon matches?
+  opts: ['Royal Albert Hall', 'Wembley Stadium', 'Olympic Stadium', 'Centre Court']
+  expl: Wimbledon is held at the All England Lawn Tennis Club.
+
+classic-en: q3889: ci=3 correct="transportation"
+  text: What category does the metro (London Underground) belong to?
+  opts: ['navigation', 'writing', 'communication', 'transportation']
+  expl: This is in the transportation category.
+
+inventions-ru: q801: ci=0 correct="Чарльз Пирсон"
+  text: Метрополитен (лондонское метро) — кто изобрёл?
+  opts: ['Чарльз Пирсон', 'безымянные шумерские гончары', 'Джон Кемп Старли', 'Джесси Рино']
+  expl: Метрополитен Лондона — первая подземная дорога.
+
+inventions-ru: q802: ci=1 correct="1863 год"
+  text: Метрополитен (лондонское метро) — в каком году изобрели?
+  opts: ['3500 г. до н. э.', '1863 год', '1885 год', '1891 год']
+  expl: Метрополитен Лондона — первая подземная дорога.
+
+inventions-ru: q803: ci=2 correct="метрополитен (лондонское метро)"
+  text: Чарльз Пирсон — что создано?
+  opts: ['колесо', 'современный велосипед', 'метрополитен (лондонское метро)', 'эскалатор']
+  expl: Метрополитен Лондона — первая подземная дорога.
+
+inventions-ru: q804: ci=3 correct="транспорт"
+  text: Метрополитен (лондонское метро) — к какой категории отнести?
+  opts: ['навигация', 'письменность', 'связь', 'транспорт']
+  expl: Это относится к категории «транспорт».
+
+inventions-en: q801: ci=0 correct="Charles Pearson"
+  text: Who invented the metro (London Underground)?
+  opts: ['Charles Pearson', 'unknown Sumerian potters', 'John Kemp Starley', 'Jesse Reno']
+  expl: London's Metropolitan Railway was the first underground.
+
+inventions-en: q802: ci=1 correct="1863"
+  text: In what year was the metro (London Underground) invented?
+  opts: ['3500 BC', '1863', '1885', '1891']
+  expl: London's Metropolitan Railway was the first underground.
+
+inventions-en: q803: ci=2 correct="the metro (London Underground)"
+  text: What invention was created by Charles Pearson?
+  opts: ['the wheel', 'the modern bicycle', 'the metro (London Underground)', 'the escalator']
+  expl: London's Metropolitan Railway was the first underground.
+
+inventions-en: q804: ci=3 correct="transportation"
+  text: What category does the metro (London Underground) belong to?
+  opts: ['navigation', 'writing', 'communication', 'transportation']
+  expl: This is in the transportation category.
+
+movies-ru: q733: ci=0 correct="Роджер Мичелл"
+  text: Кто снял фильм «Ноттинг Хилл»?
+  opts: ['Роджер Мичелл', 'Фридрих Вильгельм Мурнау', 'Фриц Ланг', 'Карл Теодор Дрейер']
+  expl: Синяя дверь дома стала лондонской достопримечательностью.
+
+movies-ru: q734: ci=1 correct="1999"
+  text: В каком году вышел фильм «Ноттинг Хилл»?
+  opts: ['1922', '1999', '1927', '1928']
+  expl: Синяя дверь дома стала лондонской достопримечательностью.
+
+movies-ru: q735: ci=2 correct="«Ноттинг Хилл»"
+  text: Какой фильм снял Роджер Мичелл?
+  opts: ['«Носферату: Симфония ужаса»', '«Метрополис»', '«Ноттинг Хилл»', '«Восход солнца»']
+  expl: Синяя дверь дома стала лондонской достопримечательностью.
+
+movies-ru: q736: ci=3 correct="романтика"
+  text: Жанр фильма «Ноттинг Хилл» — ...?
+  opts: ['ужасы', 'фантастика', 'драма', 'романтика']
+  expl: Синяя дверь дома стала лондонской достопримечательностью.
+
+movies-ru: q1365: ci=0 correct="Стивен Моффат и Марк Гэтисс"
+  text: Кто снял фильм «Шерлок»?
+  opts: ['Стивен Моффат и Марк Гэтисс', 'Фридрих Вильгельм Мурнау', 'Фриц Ланг', 'Карл Теодор Дрейер']
+  expl: Холмс и Ватсон в Лондоне XXI века: блог вместо дневника.
+
+movies-ru: q1366: ci=1 correct="2010"
+  text: В каком году вышел фильм «Шерлок»?
+  opts: ['1922', '2010', '1927', '1928']
+  expl: Холмс и Ватсон в Лондоне XXI века: блог вместо дневника.
+
+movies-ru: q1367: ci=2 correct="«Шерлок»"
+  text: Какой фильм снял Стивен Моффат и Марк Гэтисс?
+  opts: ['«Носферату: Симфония ужаса»', '«Метрополис»', '«Шерлок»', '«Восход солнца»']
+  expl: Холмс и Ватсон в Лондоне XXI века: блог вместо дневника.
+
+movies-ru: q1368: ci=3 correct="криминал"
+  text: Жанр фильма «Шерлок» — ...?
+  opts: ['ужасы', 'фантастика', 'драма', 'криминал']
+  expl: Холмс и Ватсон в Лондоне XXI века: блог вместо дневника.
+
+movies-ru: q1481: ci=0 correct="Крис Ван Дусен"
+  text: Кто снял фильм «Бриджертоны»?
+  opts: ['Крис Ван Дусен', 'Фридрих Вильгельм Мурнау', 'Фриц Ланг', 'Карл Теодор Дрейер']
+  expl: Бальный Лондон эпохи Регентства в исполнении Шонды Раймс.
+
+movies-ru: q1482: ci=1 correct="2020"
+  text: В каком году вышел фильм «Бриджертоны»?
+  opts: ['1922', '2020', '1927', '1928']
+  expl: Бальный Лондон эпохи Регентства в исполнении Шонды Раймс.
+
+movies-ru: q1483: ci=2 correct="«Бриджертоны»"
+  text: Какой фильм снял Крис Ван Дусен?
+  opts: ['«Носферату: Симфония ужаса»', '«Метрополис»', '«Бриджертоны»', '«Восход солнца»']
+  expl: Бальный Лондон эпохи Регентства в исполнении Шонды Раймс.
+
+movies-ru: q1484: ci=3 correct="романтика"
+  text: Жанр фильма «Бриджертоны» — ...?
+  opts: ['ужасы', 'фантастика', 'драма', 'романтика']
+  expl: Бальный Лондон эпохи Регентства в исполнении Шонды Раймс.
+
+movies-ru: q1633: ci=0 correct="Роман Полански"
+  text: Кто снял фильм «Отвращение»?
+  opts: ['Роман Полански', 'Фридрих Вильгельм Мурнау', 'Фриц Ланг', 'Карл Теодор Дрейер']
+  expl: Первый англоязычный фильм Полански, снятый в Лондоне.
+
+movies-ru: q1634: ci=1 correct="1965"
+  text: В каком году вышел фильм «Отвращение»?
+  opts: ['1922', '1965', '1927', '1928']
+  expl: Первый англоязычный фильм Полански, снятый в Лондоне.
+
+movies-ru: q1635: ci=2 correct="Великобритания"
+  text: Из какой страны фильм «Отвращение»?
+  opts: ['Германия', 'США', 'Великобритания', 'Франция']
+  expl: Первый англоязычный фильм Полански, снятый в Лондоне.
+
+movies-ru: q1636: ci=3 correct="ужасы"
+  text: Жанр фильма «Отвращение» — ...?
+  opts: ['фантастика', 'драма', 'комедия', 'ужасы']
+  expl: Первый англоязычный фильм Полански, снятый в Лондоне.
+
+movies-en: q1481: ci=0 correct="Chris Van Dusen"
+  text: Who directed Bridgerton?
+  opts: ['Chris Van Dusen', 'F. W. Murnau', 'Fritz Lang', 'Carl Theodor Dreyer']
+  expl: Regency-era London enters the marriage market.
+
+movies-en: q1482: ci=1 correct="2020"
+  text: In what year did Bridgerton come out?
+  opts: ['1922', '2020', '1927', '1928']
+  expl: Regency-era London enters the marriage market.
+
+movies-en: q1483: ci=2 correct="Bridgerton"
+  text: Which film did Chris Van Dusen direct?
+  opts: ['Nosferatu', 'Metropolis', 'Bridgerton', 'Sunrise']
+  expl: Regency-era London enters the marriage market.
+
+movies-en: q1484: ci=3 correct="romance"
+  text: What genre is Bridgerton?
+  opts: ['horror', 'science fiction', 'drama', 'romance']
+  expl: Regency-era London enters the marriage market.
+
+movies-en: q1633: ci=0 correct="Roman Polanski"
+  text: Who directed Repulsion?
+  opts: ['Roman Polanski', 'F. W. Murnau', 'Fritz Lang', 'Carl Theodor Dreyer']
+  expl: Polanski's first English film, shot in London.
+
+movies-en: q1634: ci=1 correct="1965"
+  text: In what year did Repulsion come out?
+  opts: ['1922', '1965', '1927', '1928']
+  expl: Polanski's first English film, shot in London.
+
+movies-en: q1635: ci=2 correct="UK"
+  text: Which country does Repulsion come from?
+  opts: ['Germany', 'USA', 'UK', 'France']
+  expl: Polanski's first English film, shot in London.
+
+movies-en: q1636: ci=3 correct="horror"
+  text: What genre is Repulsion?
+  opts: ['science fiction', 'drama', 'comedy', 'horror']
+  expl: Polanski's first English film, shot in London.
+
+music-ru: q0047: ci=2 correct="London Calling"
+  text: На обложке какого альбома The Clash запечатлена разбитая гитара басиста?
+  opts: ['The Clash', "Give 'Em Enough Rope", 'London Calling', 'Sandinista!']
+  expl: Фото басиста Пола Симонона, разбивающего гитару в нью-йоркском клубе, стало иконой панка 1979 года.
+
+music-ru: q0099: ci=2 correct="Wings"
+  text: Какой проект Маккартни после The Beatles принёс ему новый Грэмми в 1970-х?
+  opts: ['The Fireman', 'London Town', 'Wings', 'Ram']
+  expl: Wings — группа Маккартни с женой Линдой. Band on the Run (1973) получил Грэмми и разошёлся тиражом 6 млн.
+
+music-ru: q0122: ci=1 correct="London Calling"
+  text: На обложке какого альбома The Clash запечатлена разбитая гитара басиста?
+  opts: ['The Clash', 'London Calling', "Give 'Em Enough Rope", 'Sandinista!']
+  expl: Фото басиста Симонона, разбивающего гитару в нью-йоркском клубе, стало иконой панка 1979 года.
+
+music-ru: q0354: ci=1 correct="Нью-Йорк, у входа в Dakota Building"
+  text: Где был убит Джон Леннон 8 декабря 1980 года?
+  opts: ['Лос-Анджелес, Capitol Records', 'Нью-Йорк, у входа в Dakota Building', 'Лондон, Abbey Road', 'Гавайи']
+  expl: Марк Чепмен выстрелил 5 раз в спину. Мир потерял одного из величайших музыкантов.
+
+music-ru: q0385: ci=0 correct="Bastille"
+  text: Какая британская группа с Дэном Смитом записала «Pompeii»?
+  opts: ['Bastille', 'The 1975', 'Two Door Cinema Club', 'London Grammar']
+  expl: Pompeii — о извержении Везувия. Bad Blood (2013) — 4 млн копий.
+
+music-ru: q0445: ci=0 correct="Daughter"
+  text: Какая британская инди-фолк группа записала «Youth» и «Smother»?
+  opts: ['Daughter', 'London Grammar', 'The xx', 'Birdy']
+  expl: Елена Тонра — вокалистка. If You Leave (2013) — дебютный альбом.
+
+music-ru: q0446: ci=1 correct="The xx"
+  text: Какая британская группа минималистов записала «Intro» и «VCR»?
+  opts: ['Daughter', 'The xx', 'London Grammar', 'Rhye']
+  expl: Роми Мэдли Крофт и Оливер Сим. xx (2009) — Mercury Prize.
+
+music-ru: q0447: ci=2 correct="London Grammar"
+  text: Какая британская группа с Ханной Рейд записала «Strong»?
+  opts: ['The xx', 'Daughter', 'London Grammar', 'Jessie Ware']
+  expl: Рейд — вокалистка с 3-октавным диапазоном. If You Wait (2013) — дебют.
+
+music-ru: q0510: ci=1 correct="Sugar We're Goin Down"
+  text: Какую песню Fall Out Boy чаще всего исполняют на концертах?
+  opts: ['Seven Nation Army', "Sugar We're Goin Down", 'London Calling', 'The Less I Know the Better']
+  expl: Fall Out Boy — рок-группа, выпустившая From Under the Cork Tree в 2005 году.
+
+music-ru: q0525: ci=0 correct="One Step Beyond..."
+  text: Какой альбом группы Madness вышел в 1979 году?
+  opts: ['One Step Beyond...', 'London Calling', "Sgt. Pepper's", 'Down in Albion']
+  expl: Madness — рок-группа, выпустившая One Step Beyond... в 1979 году.
+
+music-ru: q0733: ci=0 correct="The Clash"
+  text: Какая группа стала пионером жанра рок?
+  opts: ['The Clash', 'Built to Spill', 'Lynyrd Skynyrd', 'Madness']
+  expl: The Clash — рок-группа, выпустившая London Calling в 1979 году.
+
+music-ru: q0747: ci=2 correct="The Clash"
+  text: Какая из этих групп записала альбом «London Calling»?
+  opts: ['Дэйв Дэвис проколол динамик бритвой', 'Трио', 'The Clash', 'twigs']
+  expl: The Clash — рок-группа, выпустившая London Calling в 1979 году.
+
+music-ru: q0828: ci=3 correct="London Calling"
+  text: Какую песню The Clash чаще всего исполняют на концертах?
+  opts: ['Misery Business', 'Steady as She Goes', 'New Fang', 'London Calling']
+  expl: The Clash — рок-группа, выпустившая London Calling в 1979 году.
+
+music-ru: q0889: ci=0 correct="The Clash"
+  text: Какая рок группа записала альбом London Calling?
+  opts: ['The Clash', 'The Black Keys', 'Razorlight', 'The Strokes']
+  expl: The Clash — рок-группа, выпустившая London Calling в 1979 году.
+
+music-ru: q0893: ci=0 correct="The Clash"
+  text: Альбом какого рок исполнителя называется London Calling?
+  opts: ['The Clash', 'U2', 'Pixies', 'The Libertines']
+  expl: The Clash — рок-группа, выпустившая London Calling в 1979 году.
+
+music-ru: q0902: ci=1 correct="Manipulator"
+  text: Какой альбом группы Ty Segall вышел в 2014 году?
+  opts: ['Californication', 'Manipulator', 'Enema of the State', 'London Calling']
+  expl: Ty Segall — рок-группа, выпустившая Manipulator в 2014 году.
+
+music-en: q0047: ci=2 correct="London Calling"
+  text: Which Clash album cover shows a smashed bass guitar?
+  opts: ['The Clash', "Give 'Em Enough Rope", 'London Calling', 'Sandinista!']
+  expl: Photo of bassist Simonon smashing his guitar in a NYC club became a punk icon.
+
+music-en: q0099: ci=2 correct="Wings"
+  text: Which post-Beatles project brought McCartney a new Grammy in the 70s?
+  opts: ['The Fireman', 'London Town', 'Wings', 'Ram']
+  expl: Wings was McCartney's band with wife Linda. Band on the Run won a Grammy and sold 6 million.
+
+music-en: q0122: ci=1 correct="London Calling"
+  text: Which Clash album cover shows a smashed bass guitar?
+  opts: ['The Clash', 'London Calling', "Give 'Em Enough Rope", 'Sandinista!']
+  expl: Photo of bassist Simonon smashing his guitar in a NYC club became a punk icon.
+
+music-en: q0354: ci=1 correct="NYC, outside the Dakota Building"
+  text: Where was John Lennon killed on December 8, 1980?
+  opts: ['Los Angeles, Capitol Records', 'NYC, outside the Dakota Building', 'London, Abbey Road', 'Hawaii']
+  expl: Mark Chapman shot Lennon 5 times in the back. The world lost one of its greatest musicians.
+
+music-en: q0385: ci=0 correct="Bastille"
+  text: Which British band with Dan Smith recorded 'Pompeii'?
+  opts: ['Bastille', 'The 1975', 'Two Door Cinema Club', 'London Grammar']
+  expl: Pompeii is about Vesuvius eruption. Bad Blood sold 4 million.
+
+music-en: q0445: ci=0 correct="Daughter"
+  text: Which British indie-folk band recorded 'Youth' and 'Smother'?
+  opts: ['Daughter', 'London Grammar', 'The xx', 'Birdy']
+  expl: Tonra is vocalist. If You Leave is their debut.
+
+music-en: q0446: ci=1 correct="The xx"
+  text: Which British minimalist band recorded 'Intro' and 'VCR'?
+  opts: ['Daughter', 'The xx', 'London Grammar', 'Rhye']
+  expl: Madley Croft and Sim. xx won the Mercury Prize.
+
+music-en: q0447: ci=2 correct="London Grammar"
+  text: Which British band with Hannah Reid recorded 'Strong'?
+  opts: ['The xx', 'Daughter', 'London Grammar', 'Jessie Ware']
+  expl: Reid has a 3-octave range. If You Wait is the debut.
+
+music-en: q0510: ci=1 correct="Sugar We're Goin Down"
+  text: Which song does Fall Out Boy most often perform live?
+  opts: ['Seven Nation Army', "Sugar We're Goin Down", 'London Calling', 'The Less I Know the Better']
+  expl: Fall Out Boy is a rock band, which released From Under the Cork Tree in 2005.
+
+music-en: q0525: ci=0 correct="One Step Beyond..."
+  text: Which album by Madness was released in 1979?
+  opts: ['One Step Beyond...', 'London Calling', "Sgt. Pepper's", 'Down in Albion']
+  expl: Madness is a rock band, which released One Step Beyond... in 1979.
+
+music-en: q0733: ci=0 correct="The Clash"
+  text: Which band pioneered the rock genre?
+  opts: ['The Clash', 'Built to Spill', 'Lynyrd Skynyrd', 'Madness']
+  expl: The Clash is a rock band, which released London Calling in 1979.
+
+music-en: q0747: ci=2 correct="The Clash"
+  text: Which of these bands recorded the album 'London Calling'?
+  opts: ['Dave Davies пrockолол динамик бритвой', 'Trio', 'The Clash', 'twigs']
+  expl: The Clash is a rock band, which released London Calling in 1979.
+
+music-en: q0828: ci=3 correct="London Calling"
+  text: Which song does The Clash most often perform live?
+  opts: ['Misery Business', 'Steady as She Goes', 'New Fang', 'London Calling']
+  expl: The Clash is a rock band, which released London Calling in 1979.
+
+music-en: q0889: ci=0 correct="The Clash"
+  text: Which rock band recorded the album London Calling?
+  opts: ['The Clash', 'The Black Keys', 'Razorlight', 'The Strokes']
+  expl: The Clash is a rock band, which released London Calling in 1979.
+
+music-en: q0893: ci=0 correct="The Clash"
+  text: The album London Calling is by which rock artist?
+  opts: ['The Clash', 'U2', 'Pixies', 'The Libertines']
+  expl: The Clash is a rock band, which released London Calling in 1979.
+
+music-en: q0902: ci=1 correct="Manipulator"
+  text: Which album by Ty Segall was released in 2014?
+  opts: ['Californication', 'Manipulator', 'Enema of the State', 'London Calling']
+  expl: Ty Segall is a rock band, which released Manipulator in 2014.
+
+famous-ru: q465: ci=0 correct="Джонас Хенвей"
+  text: Кто изобрёл зонт?
+  opts: ['Джонас Хенвей', 'Египтяне', 'Греки', 'Китайцы']
+  expl: Хенвей популяризовал зонт в Лондоне в 1750-х годах.
+
+famous-ru: q497: ci=0 correct="Марк Твен"
+  text: Кто написал «Приключения Тома Сойера»?
+  opts: ['Марк Твен', 'Эдгар По', 'Фенимор Купер', 'Джек Лондон']
+  expl: Твен (Сэмюэл Клеменс) опубликовал роман в 1876 году; отражает детство на Миссисипи.
+
+famous-ru: q540: ci=3 correct="Теодор Драйзер"
+  text: Кто написал «Американская трагедия»?
+  opts: ['Синклер Льюис', 'Эптон Синклер', 'Джек Лондон', 'Теодор Драйзер']
+  expl: Драйзер опубликовал роман в 1925; молодой человек стремится к успеху любой ценой.
+
+famous-ru: q545: ci=0 correct="Джек Лондон"
+  text: Кто написал «Белый клык»?
+  opts: ['Джек Лондон', 'Майн Рид', 'Эрнест Сетон-Томпсон', 'Редьярд Киплинг']
+  expl: Лондон опубликовал роман-приключение в 1906; полуволк одомашнивается человеком.
+
+famous-ru: q631: ci=2 correct="Джек Лондон"
+  text: Кто написал «Зов предков»?
+  opts: ['Марк Твен', 'Генри Джеймс', 'Джек Лондон', 'Эрнест Хемингуэй']
+  expl: Лондон написал повесть в 1903 году.
+
+famous-ru: q641: ci=0 correct="Марк Твен"
+  text: Кто написал «Приключения Тома Сойера»?
+  opts: ['Марк Твен', 'Герман Мелвилл', 'Джек Лондон', 'Эрнест Хемингуэй']
+  expl: Твен издал роман в 1876 году.
+
+famous-ru: q656: ci=3 correct="Джек Лондон"
+  text: Кто написал «Белый клык»?
+  opts: ['Марк Твен', 'Эрнест Сетон-Томпсон', 'Владимир Арсеньев', 'Джек Лондон']
+  expl: Лондон написал роман в 1906 году.
+
+famous-ru: q940: ci=3 correct="Неизвестный ирландский автор"
+  text: Кто написал «Лондондерри Эйр (мелодию)»?
+  opts: ['Фредерик Уэтерли', 'Перси Грейнджер', 'Томас Мур', 'Неизвестный ирландский автор']
+  expl: Народная ирландская мелодия; впервые записана в XIX веке. Множество обработок.
+
+famous-ru: q2004: ci=3 correct="Центральный корт"
+  text: Какой дворец спорта в Лондоне принимает матчи Уимблдона?
+  opts: ['Альберт-холл', 'Стадион Уэмбли', 'Олимпийский стадион', 'Центральный корт']
+  expl: Уимблдон проводится на Всеанглийском лаун-теннис клубе.
+
+famous-en: q373: ci=0 correct="John Shepherd-Barron"
+  text: Who invented the ATM?
+  opts: ['John Shepherd-Barron', 'Luther George Simjian', 'James Goodfellow', 'Don Wetzel']
+  expl: Shepherd-Barron installed the first ATM in London in 1967.
+
+famous-en: q465: ci=0 correct="Jonas Hanway"
+  text: Who invented the umbrella?
+  opts: ['Jonas Hanway', 'Egyptians', 'Greeks', 'Chinese']
+  expl: Hanway popularized the umbrella in London in the 1750s.
+
+famous-en: q497: ci=0 correct="Mark Twain"
+  text: Who wrote 'The Adventures of Tom Sawyer'?
+  opts: ['Mark Twain', 'Edgar Allan Poe', 'James Fenimore Cooper', 'Jack London']
+  expl: Twain (Samuel Clemens) published the novel in 1876; reflects Mississippi childhood.
+
+famous-en: q540: ci=3 correct="Theodore Dreiser"
+  text: Who wrote 'An American Tragedy'?
+  opts: ['Sinclair Lewis', 'Upton Sinclair', 'Jack London', 'Theodore Dreiser']
+  expl: Dreiser published the novel in 1925; a young man pursues success at any cost.
+
+famous-en: q545: ci=0 correct="Jack London"
+  text: Who wrote 'White Fang'?
+  opts: ['Jack London', 'Thomas Mayne Reid', 'Ernest Thompson Seton', 'Rudyard Kipling']
+  expl: London published the adventure novel in 1906; a half-wolf is domesticated.
+
+famous-en: q631: ci=2 correct="Jack London"
+  text: Who wrote The Call of the Wild?
+  opts: ['Mark Twain', 'Henry James', 'Jack London', 'Ernest Hemingway']
+  expl: London wrote the novel in 1903.
+
+famous-en: q641: ci=0 correct="Mark Twain"
+  text: Who wrote The Adventures of Tom Sawyer?
+  opts: ['Mark Twain', 'Herman Melville', 'Jack London', 'Ernest Hemingway']
+  expl: Twain published the novel in 1876.
+
+famous-en: q656: ci=3 correct="Jack London"
+  text: Who wrote White Fang?
+  opts: ['Mark Twain', 'Ernest Thompson Seton', 'Vladimir Arsenyev', 'Jack London']
+  expl: London wrote the novel in 1906.
+
+famous-en: q940: ci=3 correct="Unknown Irish folk composer"
+  text: Who wrote the 'Londonderry Air'?
+  opts: ['Frederick Weatherly', 'Percy Grainger', 'Thomas Moore', 'Unknown Irish folk composer']
+  expl: An Irish folk melody first transcribed in the 19th century; many arrangements exist.
+
+famous-en: q2004: ci=3 correct="Centre Court"
+  text: Which London venue hosts Wimbledon matches?
+  opts: ['Royal Albert Hall', 'Wembley Stadium', 'Olympic Stadium', 'Centre Court']
+  expl: Wimbledon is held at the All England Lawn Tennis Club.
+
+holiday-ru: h064: ci=2 correct="Лондон"
+  text: Где напечатали первую коммерческую рождественскую открытку?
+  opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+holiday-ru: h417: ci=0 correct="В Рио-де-Жанейро"
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+holiday-ru: h421: ci=1 correct="Норвегия"
+  text: Какая страна дарит Лондону рождественскую ель?
+  opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+holiday-ru: h433: ci=0 correct="Сиднейский"
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+
+holiday-en: h064: ci=2 correct="London"
+  text: Where was the first commercial Christmas card printed?
+  opts: ['Paris', 'Vienna', 'London', 'Boston']
+  expl: The first Christmas card was printed in London in 1843.
+
+holiday-en: h417: ci=0 correct="Rio de Janeiro"
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+holiday-en: h421: ci=1 correct="Norway"
+  text: Which country gives London its Christmas tree?
+  opts: ['France', 'Norway', 'The USA', 'Sweden']
+  expl: Norway gifts London a tree in thanks for the war.
+
+holiday-en: h433: ci=0 correct="Sydney"
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+valentines-ru: vl134: ci=2 correct="Париж"
+  text: В каком городе запретили замки влюблённых?
+  opts: ['Лондон', 'Нью-Йорк', 'Париж', 'Токио']
+  expl: Париж снял тысячи замков с моста Пон-дез-Ар в 2015 году из-за веса и риска обрушения.
+
+valentines-en: vl134: ci=2 correct="Paris"
+  text: Which city banned love locks on bridges?
+  opts: ['London', 'New York', 'Paris', 'Tokyo']
+  expl: Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.
+
+womens_day-ru: wd075: ci=1 correct="The Ladies' Mercury"
+  text: Как назывался первый женский журнал?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: Первый женский журнал называется «Дамский Меркурий» — London, 1693.
+
+womens_day-en: wd075: ci=1 correct="The Ladies' Mercury"
+  text: What was the first women's magazine?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: The Ladies' Mercury was the first women's magazine, published in London in 1693.
+
+holiday-ru: h064: ci=2 correct="Лондон"
+  text: Где напечатали первую коммерческую рождественскую открытку?
+  opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+holiday-ru: h417: ci=0 correct="В Рио-де-Жанейро"
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+holiday-ru: h421: ci=1 correct="Норвегия"
+  text: Какая страна дарит Лондону рождественскую ель?
+  opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+holiday-ru: h433: ci=0 correct="Сиднейский"
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+
+holiday-en: h064: ci=2 correct="London"
+  text: Where was the first commercial Christmas card printed?
+  opts: ['Paris', 'Vienna', 'London', 'Boston']
+  expl: The first Christmas card was printed in London in 1843.
+
+holiday-en: h417: ci=0 correct="Rio de Janeiro"
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+holiday-en: h421: ci=1 correct="Norway"
+  text: Which country gives London its Christmas tree?
+  opts: ['France', 'Norway', 'The USA', 'Sweden']
+  expl: Norway gifts London a tree in thanks for the war.
+
+holiday-en: h433: ci=0 correct="Sydney"
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+valentines-ru: vl134: ci=2 correct="Париж"
+  text: В каком городе запретили замки влюблённых?
+  opts: ['Лондон', 'Нью-Йорк', 'Париж', 'Токио']
+  expl: Париж снял тысячи замков с моста Пон-дез-Ар в 2015 году из-за веса и риска обрушения.
+
+valentines-en: vl134: ci=2 correct="Paris"
+  text: Which city banned love locks on bridges?
+  opts: ['London', 'New York', 'Paris', 'Tokyo']
+  expl: Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.
+
+womens_day-ru: wd075: ci=1 correct="The Ladies' Mercury"
+  text: Как назывался первый женский журнал?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: Первый женский журнал называется «Дамский Меркурий» — London, 1693.
+
+womens_day-en: wd075: ci=1 correct="The Ladies' Mercury"
+  text: What was the first women's magazine?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: The Ladies' Mercury was the first women's magazine, published in London in 1693.
+
+holiday-ru: h064: ci=2 correct="Лондон"
+  text: Где напечатали первую коммерческую рождественскую открытку?
+  opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+holiday-ru: h417: ci=0 correct="В Рио-де-Жанейро"
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+holiday-ru: h421: ci=1 correct="Норвегия"
+  text: Какая страна дарит Лондону рождественскую ель?
+  opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+holiday-ru: h433: ci=0 correct="Сиднейский"
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+
+holiday-en: h064: ci=2 correct="London"
+  text: Where was the first commercial Christmas card printed?
+  opts: ['Paris', 'Vienna', 'London', 'Boston']
+  expl: The first Christmas card was printed in London in 1843.
+
+holiday-en: h417: ci=0 correct="Rio de Janeiro"
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+holiday-en: h421: ci=1 correct="Norway"
+  text: Which country gives London its Christmas tree?
+  opts: ['France', 'Norway', 'The USA', 'Sweden']
+  expl: Norway gifts London a tree in thanks for the war.
+
+holiday-en: h433: ci=0 correct="Sydney"
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+valentines-ru: vl134: ci=2 correct="Париж"
+  text: В каком городе запретили замки влюблённых?
+  opts: ['Лондон', 'Нью-Йорк', 'Париж', 'Токио']
+  expl: Париж снял тысячи замков с моста Пон-дез-Ар в 2015 году из-за веса и риска обрушения.
+
+valentines-en: vl134: ci=2 correct="Paris"
+  text: Which city banned love locks on bridges?
+  opts: ['London', 'New York', 'Paris', 'Tokyo']
+  expl: Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.
+
+womens_day-ru: wd075: ci=1 correct="The Ladies' Mercury"
+  text: Как назывался первый женский журнал?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: Первый женский журнал называется «Дамский Меркурий» — London, 1693.
+
+womens_day-en: wd075: ci=1 correct="The Ladies' Mercury"
+  text: What was the first women's magazine?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: The Ladies' Mercury was the first women's magazine, published in London in 1693.
+
+holiday-ru: h064: ci=2 correct="Лондон"
+  text: Где напечатали первую коммерческую рождественскую открытку?
+  opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+holiday-ru: h417: ci=0 correct="В Рио-де-Жанейро"
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+holiday-ru: h421: ci=1 correct="Норвегия"
+  text: Какая страна дарит Лондону рождественскую ель?
+  opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+holiday-ru: h433: ci=0 correct="Сиднейский"
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+
+holiday-en: h064: ci=2 correct="London"
+  text: Where was the first commercial Christmas card printed?
+  opts: ['Paris', 'Vienna', 'London', 'Boston']
+  expl: The first Christmas card was printed in London in 1843.
+
+holiday-en: h417: ci=0 correct="Rio de Janeiro"
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+holiday-en: h421: ci=1 correct="Norway"
+  text: Which country gives London its Christmas tree?
+  opts: ['France', 'Norway', 'The USA', 'Sweden']
+  expl: Norway gifts London a tree in thanks for the war.
+
+holiday-en: h433: ci=0 correct="Sydney"
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+valentines-ru: vl134: ci=2 correct="Париж"
+  text: В каком городе запретили замки влюблённых?
+  opts: ['Лондон', 'Нью-Йорк', 'Париж', 'Токио']
+  expl: Париж снял тысячи замков с моста Пон-дез-Ар в 2015 году из-за веса и риска обрушения.
+
+valentines-en: vl134: ci=2 correct="Paris"
+  text: Which city banned love locks on bridges?
+  opts: ['London', 'New York', 'Paris', 'Tokyo']
+  expl: Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.
+
+womens_day-ru: wd075: ci=1 correct="The Ladies' Mercury"
+  text: Как назывался первый женский журнал?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: Первый женский журнал называется «Дамский Меркурий» — London, 1693.
+
+womens_day-en: wd075: ci=1 correct="The Ladies' Mercury"
+  text: What was the first women's magazine?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: The Ladies' Mercury was the first women's magazine, published in London in 1693.
+
+holiday-ru: h064: ci=2 correct="Лондон"
+  text: Где напечатали первую коммерческую рождественскую открытку?
+  opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+holiday-ru: h417: ci=0 correct="В Рио-де-Жанейро"
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+holiday-ru: h421: ci=1 correct="Норвегия"
+  text: Какая страна дарит Лондону рождественскую ель?
+  opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+holiday-ru: h433: ci=0 correct="Сиднейский"
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+
+holiday-en: h064: ci=2 correct="London"
+  text: Where was the first commercial Christmas card printed?
+  opts: ['Paris', 'Vienna', 'London', 'Boston']
+  expl: The first Christmas card was printed in London in 1843.
+
+holiday-en: h417: ci=0 correct="Rio de Janeiro"
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+holiday-en: h421: ci=1 correct="Norway"
+  text: Which country gives London its Christmas tree?
+  opts: ['France', 'Norway', 'The USA', 'Sweden']
+  expl: Norway gifts London a tree in thanks for the war.
+
+holiday-en: h433: ci=0 correct="Sydney"
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+valentines-ru: vl134: ci=2 correct="Париж"
+  text: В каком городе запретили замки влюблённых?
+  opts: ['Лондон', 'Нью-Йорк', 'Париж', 'Токио']
+  expl: Париж снял тысячи замков с моста Пон-дез-Ар в 2015 году из-за веса и риска обрушения.
+
+valentines-en: vl134: ci=2 correct="Paris"
+  text: Which city banned love locks on bridges?
+  opts: ['London', 'New York', 'Paris', 'Tokyo']
+  expl: Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.
+
+womens_day-ru: wd075: ci=1 correct="The Ladies' Mercury"
+  text: Как назывался первый женский журнал?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: Первый женский журнал называется «Дамский Меркурий» — London, 1693.
+
+womens_day-en: wd075: ci=1 correct="The Ladies' Mercury"
+  text: What was the first women's magazine?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: The Ladies' Mercury was the first women's magazine, published in London in 1693.
+
+holiday-ru: h064: ci=2 correct="Лондон"
+  text: Где напечатали первую коммерческую рождественскую открытку?
+  opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+holiday-ru: h417: ci=0 correct="В Рио-де-Жанейро"
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+holiday-ru: h421: ci=1 correct="Норвегия"
+  text: Какая страна дарит Лондону рождественскую ель?
+  opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+holiday-ru: h433: ci=0 correct="Сиднейский"
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+
+holiday-en: h064: ci=2 correct="London"
+  text: Where was the first commercial Christmas card printed?
+  opts: ['Paris', 'Vienna', 'London', 'Boston']
+  expl: The first Christmas card was printed in London in 1843.
+
+holiday-en: h417: ci=0 correct="Rio de Janeiro"
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+holiday-en: h421: ci=1 correct="Norway"
+  text: Which country gives London its Christmas tree?
+  opts: ['France', 'Norway', 'The USA', 'Sweden']
+  expl: Norway gifts London a tree in thanks for the war.
+
+holiday-en: h433: ci=0 correct="Sydney"
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+valentines-ru: vl134: ci=2 correct="Париж"
+  text: В каком городе запретили замки влюблённых?
+  opts: ['Лондон', 'Нью-Йорк', 'Париж', 'Токио']
+  expl: Париж снял тысячи замков с моста Пон-дез-Ар в 2015 году из-за веса и риска обрушения.
+
+valentines-en: vl134: ci=2 correct="Paris"
+  text: Which city banned love locks on bridges?
+  opts: ['London', 'New York', 'Paris', 'Tokyo']
+  expl: Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.
+
+womens_day-ru: wd075: ci=1 correct="The Ladies' Mercury"
+  text: Как назывался первый женский журнал?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: Первый женский журнал называется «Дамский Меркурий» — London, 1693.
+
+womens_day-en: wd075: ci=1 correct="The Ladies' Mercury"
+  text: What was the first women's magazine?
+  opts: ['Vogue', "The Ladies' Mercury", 'Cosmopolitan', "Harper's Bazaar"]
+  expl: The Ladies' Mercury was the first women's magazine, published in London in 1693.
+

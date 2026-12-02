@@ -1,0 +1,12 @@
+
+=== rock_gen.tsv ===
+Fields: ['501', 'rock', '1', 'Какой альбом группы Dinosaur Jr. вышел в 1987 году?', "You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade', 'Which album by Dinosaur Jr. was released in 1987?', "You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade', "Dinosaur Jr. — рок-группа, выпустившая You're Living All Over Me в 1987 году.", "Dinosaur Jr. is a rock band, which released You're Living All Over Me in 1987."]
+Total rows: 499
+
+=== all_music.tsv ===
+Fields: ['1', 'rock', '2', 'Какой альбом The Beatles стоил рекордные £25 000 для 1967 года?', "Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)', 'Which Beatles album cost a record £25,000 in 1967?', "Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)', 'Первый альбом с полным�� текстами песен на обложке и первый, получивший Грэмми как альбом года.', 'First album with full lyrics on cover, first to win Album of the Year Grammy.']
+Total rows: 5999
+
+=== rock_001-500.tsv ===
+Fields: ['1', 'rock', '2', 'Какой альбом The Beatles стоил рекордные £25 000 для 1967 года?', "Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)', 'Which Beatles album cost a record £25,000 in 1967?', "Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)', 'Первый альбом с полным�� текстами песен на обложке и первый, получивший Грэмми как альбом года.', 'First album with full lyrics on cover, first to win Album of the Year Grammy.']
+Total rows: 499

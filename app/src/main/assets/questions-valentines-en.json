@@ -1,0 +1,2088 @@
+{
+ "packId": "quiz-valentines-en-v1",
+ "name": "Valentine's Day Quiz",
+ "version": 1,
+ "language": "en",
+ "questions": [
+  {
+   "id": "vl001",
+   "text": "Who was Saint Valentine?",
+   "options": [
+    "A Roman emperor",
+    "A Christian priest",
+    "A Greek philosopher",
+    "A French king"
+   ],
+   "correctIndex": 1,
+   "explanation": "Saint Valentine was a Roman priest who secretly married couples against the emperor's decree.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl002",
+   "text": "Where did the first mass-produced Valentine cards come from?",
+   "options": [
+    "France",
+    "Italy",
+    "England",
+    "USA"
+   ],
+   "correctIndex": 2,
+   "explanation": "Factory-made Valentine cards first appeared in England in the 1840s.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl003",
+   "text": "What flower is traditionally given on Valentine's Day?",
+   "options": [
+    "Rose",
+    "Tulip",
+    "Lily",
+    "Orchid"
+   ],
+   "correctIndex": 2,
+   "explanation": "The red rose has symbolized passionate love since ancient Greek times.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl004",
+   "text": "Which Roman festival is considered a precursor to Valentine's Day?",
+   "options": [
+    "Saturnalia",
+    "Lupercalia",
+    "Floralia",
+    "Palilia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lupercalia was a Roman fertility festival celebrated on February 15.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl005",
+   "text": "How many Valentine's cards are sent worldwide each year?",
+   "options": [
+    "10 million",
+    "50 million",
+    "100 million",
+    "150 million"
+   ],
+   "correctIndex": 3,
+   "explanation": "About 150 million Valentine's cards are sent annually worldwide.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl006",
+   "text": "Who wrote the first known Valentine letter?",
+   "options": [
+    "Shakespeare",
+    "Charles, Duke of Orleans",
+    "Byron",
+    "Petrarch"
+   ],
+   "correctIndex": 1,
+   "explanation": "Charles, Duke of Orleans wrote a poem to his wife from prison in 1415.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl007",
+   "text": "What color are traditional Valentine's cards?",
+   "options": [
+    "Red",
+    "Pink",
+    "White",
+    "Purple"
+   ],
+   "correctIndex": 0,
+   "explanation": "Red symbolizes passion and love — the main color of Valentine's Day.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl008",
+   "text": "Who is considered the patron saint of lovers?",
+   "options": [
+    "Saint Patrick",
+    "Saint Valentine",
+    "Saint Nicholas",
+    "Saint George"
+   ],
+   "correctIndex": 1,
+   "explanation": "Saint Valentine is the patron saint of lovers, engaged couples, and happy marriages.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl009",
+   "text": "When did Saint Valentine's Day become an official holiday?",
+   "options": [
+    "496 AD",
+    "1066",
+    "1533",
+    "1777"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pope Gelasius I declared February 14 as Saint Valentine's Day in 496 AD.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl010",
+   "text": "What does Valentine mean in Latin?",
+   "options": [
+    "Love",
+    "Strong, healthy",
+    "Red",
+    "Heart"
+   ],
+   "correctIndex": 0,
+   "explanation": "Valentine comes from Latin 'valens' meaning strong, worthy, powerful.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl011",
+   "text": "What symbol is most commonly used on Valentine cards?",
+   "options": [
+    "Heart",
+    "Flowers",
+    "Doves",
+    "Cupid"
+   ],
+   "correctIndex": 0,
+   "explanation": "The heart is the universal symbol of love, used on countless Valentine cards.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl012",
+   "text": "Who is Cupid?",
+   "options": [
+    "Greek war god",
+    "Roman god of love",
+    "Greek hero",
+    "French knight"
+   ],
+   "correctIndex": 1,
+   "explanation": "Cupid (Eros) is the Roman god of love, son of Venus, who shoots arrows into hearts.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl013",
+   "text": "How many arrows does Cupid have?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "correctIndex": 2,
+   "explanation": "Cupid has two types of arrows: golden (causes love) and leaden (causes aversion).",
+   "difficulty": 3
+  },
+  {
+   "id": "vl014",
+   "text": "Which emperor banned soldiers from marrying?",
+   "options": [
+    "Julius Caesar",
+    "Claudius II",
+    "Nero",
+    "Caligula"
+   ],
+   "correctIndex": 1,
+   "explanation": "Emperor Claudius II banned young men from marrying, believing single men made better soldiers.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl015",
+   "text": "When did mass-produced Valentine cards begin?",
+   "options": [
+    "1840s",
+    "1890s",
+    "1920s",
+    "1950s"
+   ],
+   "correctIndex": 0,
+   "explanation": "Esther Howland started mass-producing Valentine cards in the US in the 1840s.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl016",
+   "text": "What percentage of Valentine cards are bought by women?",
+   "options": [
+    "50%",
+    "60%",
+    "75%",
+    "85%"
+   ],
+   "correctIndex": 3,
+   "explanation": "Approximately 85% of Valentine's Day cards are purchased by women.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl017",
+   "text": "What is the most popular gift on Valentine's Day?",
+   "options": [
+    "Flowers",
+    "Candy",
+    "Jewelry",
+    "Cards"
+   ],
+   "correctIndex": 1,
+   "explanation": "Valentine's cards are the most popular gift, with over 150 million sent annually.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl018",
+   "text": "How many roses are sold on Valentine's Day?",
+   "options": [
+    "10 million",
+    "50 million",
+    "100 million",
+    "250 million"
+   ],
+   "correctIndex": 3,
+   "explanation": "Around 250 million roses are sold worldwide on Valentine's Day.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl019",
+   "text": "Which US state grows the most roses for Valentine's Day?",
+   "options": [
+    "California",
+    "Florida",
+    "Texas",
+    "Oregon"
+   ],
+   "correctIndex": 0,
+   "explanation": "California produces over 60% of all roses sold in the US on February 14.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl020",
+   "text": "How much candy is sold on Valentine's Day in the US?",
+   "options": [
+    "10 million lbs",
+    "58 million lbs",
+    "100 million lbs",
+    "200 million lbs"
+   ],
+   "correctIndex": 3,
+   "explanation": "About 58 million pounds of candy are sold, mostly chocolate.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl021",
+   "text": "What type of chocolate is most popular on Valentine's Day?",
+   "options": [
+    "Milk",
+    "White",
+    "Dark",
+    "With nuts"
+   ],
+   "correctIndex": 0,
+   "explanation": "Milk chocolate is the most popular choice for Valentine's Day.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl022",
+   "text": "What was a Victorian Valentine card like?",
+   "options": [
+    "Ornate card with lace and ribbons",
+    "Box of chocolates",
+    "Flower arrangement",
+    "Jewelry"
+   ],
+   "correctIndex": 0,
+   "explanation": "Victorian Valentines were decorated with lace, ribbons, dried flowers, and embossing.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl023",
+   "text": "What were Valentine vignettes?",
+   "options": [
+    "Open cards",
+    "Cards with hidden messages",
+    "Emblematic love notes",
+    "Love poems"
+   ],
+   "correctIndex": 0,
+   "explanation": "Vignettes were cards with suggestive hints and symbols, popular in the 19th century.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl024",
+   "text": "Who was Esther Howland?",
+   "options": [
+    "Queen of England",
+    "Writer",
+    "Mother of the American Valentine",
+    "Artist"
+   ],
+   "correctIndex": 1,
+   "explanation": "Esther Howland started mass-producing Valentine cards in the US in the 1840s.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl025",
+   "text": "Which company makes the most Valentine's cards?",
+   "options": [
+    "Hallmark",
+    "American Greetings",
+    "Papyrus",
+    "Crane & Co"
+   ],
+   "correctIndex": 0,
+   "explanation": "Hallmark is the world's largest greeting card company, including Valentine's cards.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl026",
+   "text": "In which country is Valentine's Day banned?",
+   "options": [
+    "Saudi Arabia",
+    "Italy",
+    "France",
+    "Spain"
+   ],
+   "correctIndex": 0,
+   "explanation": "Saudi Arabia officially bans Valentine's Day as un-Islamic.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl027",
+   "text": "What movie is most watched on Valentine's Day?",
+   "options": [
+    "Titanic",
+    "The Notebook",
+    "Pretty Woman",
+    "Love Actually"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Notebook is one of the most popular Valentine's Day movies.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl028",
+   "text": "What is the most popular Valentine's Day song?",
+   "options": [
+    "My Heart Will Go On",
+    "All You Need Is Love",
+    "I Will Always Love You",
+    "Can't Help Falling in Love"
+   ],
+   "correctIndex": 2,
+   "explanation": "Whitney Houston's I Will Always Love You is a Valentine's Day classic.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl029",
+   "text": "When did Valentine cards first appear in the US?",
+   "options": [
+    "1840s",
+    "1860s",
+    "1900s",
+    "1920s"
+   ],
+   "correctIndex": 0,
+   "explanation": "The first mass-produced Valentine cards reached the US in the late 1840s.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl030",
+   "text": "What was essential on Victorian Valentine cards?",
+   "options": [
+    "Photograph",
+    "Scent",
+    "Lace or perforation",
+    "Gold"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lace and die-cut perforations were hallmark features of Victorian Valentines.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl031",
+   "text": "Which planet is named after the goddess of love?",
+   "options": [
+    "Mars",
+    "Venus",
+    "Jupiter",
+    "Mercury"
+   ],
+   "correctIndex": 1,
+   "explanation": "Venus is the Roman goddess of love and beauty — the planet is named after her.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl032",
+   "text": "Who was the Greek goddess of love?",
+   "options": [
+    "Hera",
+    "Athena",
+    "Aphrodite",
+    "Artemis"
+   ],
+   "correctIndex": 2,
+   "explanation": "Aphrodite is the Greek goddess of love, beauty, and desire.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl033",
+   "text": "Who is the son of Aphrodite?",
+   "options": [
+    "Eros",
+    "Apollo",
+    "Hermes",
+    "Dionysus"
+   ],
+   "correctIndex": 0,
+   "explanation": "Eros (Cupid) — son of Aphrodite — is the god of love and desire.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl034",
+   "text": "Which Greek myth explains the changing seasons?",
+   "options": [
+    "Orpheus and Eurydice",
+    "Perseus and Andromeda",
+    "Abduction of Persephone",
+    "Jason and Medea"
+   ],
+   "correctIndex": 1,
+   "explanation": "Persephone's abduction by Hades — while she's in the underworld, winter falls on Earth.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl035",
+   "text": "Which Roman goddess corresponds to Greek Aphrodite?",
+   "options": [
+    "Juno",
+    "Venus",
+    "Minerva",
+    "Diana"
+   ],
+   "correctIndex": 1,
+   "explanation": "Venus is the Roman goddess of love, equivalent to Greek Aphrodite.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl036",
+   "text": "Which day of the week is associated with love?",
+   "options": [
+    "Monday",
+    "Wednesday",
+    "Friday",
+    "Sunday"
+   ],
+   "correctIndex": 2,
+   "explanation": "Friday is named after Frigga (Friday) — a Germanic goddess of love and fertility.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl037",
+   "text": "What do red roses mean in the language of flowers?",
+   "options": [
+    "Passionate love",
+    "Friendship",
+    "Respect",
+    "Secrecy"
+   ],
+   "correctIndex": 2,
+   "explanation": "In the Victorian language of flowers, red roses mean passionate romantic love.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl038",
+   "text": "How many petals does a rose typically have?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20–40"
+   ],
+   "correctIndex": 3,
+   "explanation": "Modern cultivated roses have 20 to 40 petals, while wild roses have only 5.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl039",
+   "text": "Which country is the largest rose exporter?",
+   "options": [
+    "Netherlands",
+    "Colombia",
+    "Ecuador",
+    "Kenya"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Netherlands is the world leader in cut flower exports, including roses.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl040",
+   "text": "Which scent is considered an aphrodisiac?",
+   "options": [
+    "Lavender",
+    "Vetiver",
+    "Vanilla",
+    "Mint"
+   ],
+   "correctIndex": 2,
+   "explanation": "Vanilla is considered a natural aphrodisiac due to its warm, sweet, comforting aroma.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl041",
+   "text": "Who wrote Romeo and Juliet?",
+   "options": [
+    "Charles Dickens",
+    "Jane Austen",
+    "William Shakespeare",
+    "Mark Twain"
+   ],
+   "correctIndex": 0,
+   "explanation": "Shakespeare wrote Romeo and Juliet around 1595.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl042",
+   "text": "Which city is the setting of Romeo and Juliet?",
+   "options": [
+    "Verona",
+    "Venice",
+    "Florence",
+    "Milan"
+   ],
+   "correctIndex": 0,
+   "explanation": "Shakespeare's play is set in the Italian city of Verona.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl043",
+   "text": "Who wrote the Poem of the Cid?",
+   "options": [
+    "Cervantes",
+    "Anonymous author",
+    "Lope de Vega",
+    "Calderón"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Poem of the Cid is a medieval Spanish epic by an unknown author.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl044",
+   "text": "What was Dante's beloved's name?",
+   "options": [
+    "Laura",
+    "Beatrice",
+    "Heloise",
+    "Francesca"
+   ],
+   "correctIndex": 1,
+   "explanation": "Beatrice Portinari was Dante's muse in The Divine Comedy.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl045",
+   "text": "Which novel is considered the most romantic ever written?",
+   "options": [
+    "Pride and Prejudice",
+    "Gone with the Wind",
+    "Jane Eyre",
+    "Anna Karenina"
+   ],
+   "correctIndex": 0,
+   "explanation": "Jane Austen's Pride and Prejudice is often called the most romantic novel.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl046",
+   "text": "Who wrote Anna Karenina?",
+   "options": [
+    "Leo Tolstoy",
+    "Fyodor Dostoevsky",
+    "Ivan Turgenev",
+    "Anton Chekhov"
+   ],
+   "correctIndex": 0,
+   "explanation": "Leo Tolstoy published Anna Karenina in 1877.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl047",
+   "text": "Which opera is based on Romeo and Juliet?",
+   "options": [
+    "Carmen",
+    "I Capuleti e i Montecchi",
+    "La Traviata",
+    "La Bohème"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bellini's I Capuleti e i Montecchi (1830) is based on the same story.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl048",
+   "text": "Who sang My Heart Will Go On?",
+   "options": [
+    "Madonna",
+    "Mariah Carey",
+    "Celine Dion",
+    "Whitney Houston"
+   ],
+   "correctIndex": 2,
+   "explanation": "Celine Dion sang the theme song for the film Titanic.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl049",
+   "text": "Who was Tristan in the legend of Tristan and Isolde?",
+   "options": [
+    "A king",
+    "A knight",
+    "A poet",
+    "A druid"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tristan was a knight of King Mark who fell in love with Isolde.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl050",
+   "text": "Which ballet is considered the most romantic?",
+   "options": [
+    "Swan Lake",
+    "The Sleeping Beauty",
+    "Giselle",
+    "The Nutcracker"
+   ],
+   "correctIndex": 0,
+   "explanation": "Tchaikovsky's Swan Lake is one of the most romantic ballets ever composed.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl051",
+   "text": "Who wrote Sonnet 116 'Let me not to the marriage of true minds'?",
+   "options": [
+    "Pushkin",
+    "Shakespeare",
+    "Petrarch",
+    "Blok"
+   ],
+   "correctIndex": 1,
+   "explanation": "Shakespeare's Sonnet 116 is one of the most famous love poems in English.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl052",
+   "text": "What is the most romantic painting in history?",
+   "options": [
+    "Mona Lisa",
+    "The Kiss by Klimt",
+    "Birth of Venus",
+    "Saturn Devouring His Son"
+   ],
+   "correctIndex": 0,
+   "explanation": "Gustav Klimt's The Kiss is an icon of romantic painting.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl053",
+   "text": "Who painted The Birth of Venus?",
+   "options": [
+    "Michelangelo",
+    "Raphael",
+    "Sandro Botticelli",
+    "Leonardo da Vinci"
+   ],
+   "correctIndex": 0,
+   "explanation": "Botticelli painted The Birth of Venus in the 1480s.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl054",
+   "text": "Which ancient Greek poet wrote about love?",
+   "options": [
+    "Sappho",
+    "Homer",
+    "Sophocles",
+    "Aristophanes"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sappho of Lesbos wrote passionate love poetry in the 7th century BC.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl055",
+   "text": "Who was Heloise in the famous love story?",
+   "options": [
+    "A queen",
+    "Student and lover of Abelard",
+    "Poet",
+    "Saint"
+   ],
+   "correctIndex": 1,
+   "explanation": "Heloise was the student of philosopher Peter Abelard — their love became legendary.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl056",
+   "text": "Which romance film won Best Picture Oscar?",
+   "options": [
+    "Titanic",
+    "La La Land",
+    "Lord of the Rings",
+    "Forrest Gump"
+   ],
+   "correctIndex": 0,
+   "explanation": "Titanic won 11 Oscars including Best Picture in 1998.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl057",
+   "text": "Who starred in Pretty Woman?",
+   "options": [
+    "Sandra Bullock",
+    "Julia Roberts",
+    "Meg Ryan",
+    "Cameron Diaz"
+   ],
+   "correctIndex": 1,
+   "explanation": "Julia Roberts played Vivian in the iconic romantic comedy Pretty Woman.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl058",
+   "text": "Which TV show is known for Ross and Rachel's romance?",
+   "options": [
+    "Friends",
+    "The Big Bang Theory",
+    "Sex and the City",
+    "The Office"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ross and Rachel's on-again-off-again relationship was central to Friends.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl059",
+   "text": "Who composed the ballet Romeo and Juliet?",
+   "options": [
+    "Tchaikovsky",
+    "Prokofiev",
+    "Stravinsky",
+    "Rachmaninoff"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sergei Prokofiev composed Romeo and Juliet ballet music in 1935.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl060",
+   "text": "Which Beatles song is considered the most romantic?",
+   "options": [
+    "Yesterday",
+    "Hey Jude",
+    "Something",
+    "Let It Be"
+   ],
+   "correctIndex": 2,
+   "explanation": "George Harrison's Something is considered one of the greatest love songs.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl061",
+   "text": "What color symbolizes love in China?",
+   "options": [
+    "White",
+    "Gold",
+    "Green",
+    "Red"
+   ],
+   "correctIndex": 3,
+   "explanation": "Red symbolizes love, happiness, and prosperity in Chinese culture.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl062",
+   "text": "What is a Japanese love letter called?",
+   "options": [
+    "Koibumi",
+    "Haiku",
+    "Tanka",
+    "Renga"
+   ],
+   "correctIndex": 0,
+   "explanation": "Koibumi is a traditional Japanese love letter, often written in poetic form.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl063",
+   "text": "Who wrote Eugene Onegin?",
+   "options": [
+    "Lermontov",
+    "Pushkin",
+    "Gogol",
+    "Turgenev"
+   ],
+   "correctIndex": 1,
+   "explanation": "Eugene Onegin is a novel in verse by Alexander Pushkin.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl064",
+   "text": "Who was Alexander Pushkin's great love?",
+   "options": [
+    "Anna Kern",
+    "Natalya Goncharova",
+    "Yekaterina Bakunina",
+    "Elizaveta Vorontsova"
+   ],
+   "correctIndex": 1,
+   "explanation": "Natalya Goncharova was Pushkin's wife and his greatest love.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl065",
+   "text": "Who wrote La Dame aux Camélias?",
+   "options": [
+    "Alexandre Dumas fils",
+    "Victor Hugo",
+    "Gustave Flaubert",
+    "Emile Zola"
+   ],
+   "correctIndex": 1,
+   "explanation": "Dumas fils wrote La Dame aux Camélias — a romantic love story.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl066",
+   "text": "Who was Pablo Picasso's muse?",
+   "options": [
+    "Frida Kahlo",
+    "Dora Maar",
+    "Jacqueline Kennedy",
+    "Marilyn Monroe"
+   ],
+   "correctIndex": 1,
+   "explanation": "Dora Maar was a photographer and painter, and one of Picasso's main muses.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl067",
+   "text": "Which Eldar Ryazanov film is about love?",
+   "options": [
+    "The Irony of Fate",
+    "Moscow Does Not Believe in Tears",
+    "Carnival Night",
+    "Office Romance"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Irony of Fate is a beloved Russian romantic comedy.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl068",
+   "text": "Which Russian rock opera is about love?",
+   "options": [
+    "Orpheus",
+    "Juno and Avos",
+    "War and Peace",
+    "The Master and Margarita"
+   ],
+   "correctIndex": 1,
+   "explanation": "Juno and Avos is a famous Russian rock opera about love by Alexey Rybnikov.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl069",
+   "text": "Who wrote 'I loved you' (Ya vas lyubil)?",
+   "options": [
+    "Pushkin",
+    "Lermontov",
+    "Yesenin",
+    "Fet"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pushkin wrote the famous poem 'I loved you' in 1829.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl070",
+   "text": "Which country gave the world tango?",
+   "options": [
+    "Spain",
+    "France",
+    "Brazil",
+    "Argentina"
+   ],
+   "correctIndex": 3,
+   "explanation": "Tango originated in Buenos Aires, Argentina in the late 19th century.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl071",
+   "text": "Which actress is called the queen of romantic comedies?",
+   "options": [
+    "Julia Roberts",
+    "Meg Ryan",
+    "Sandra Bullock",
+    "Katherine Heigl"
+   ],
+   "correctIndex": 1,
+   "explanation": "Meg Ryan starred in classic 1990s romcoms like Sleepless in Seattle and You've Got Mail.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl072",
+   "text": "Which Tom Hanks film is considered romantic?",
+   "options": [
+    "Forrest Gump",
+    "Cast Away",
+    "Sleepless in Seattle",
+    "The Terminal"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sleepless in Seattle (1993) is a romantic comedy starring Tom Hanks.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl073",
+   "text": "Who wrote Gone with the Wind?",
+   "options": [
+    "Margaret Mitchell",
+    "Emily Bronte",
+    "Charlotte Bronte",
+    "Jane Austen"
+   ],
+   "correctIndex": 0,
+   "explanation": "Margaret Mitchell wrote this single novel, winning the Pulitzer Prize.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl074",
+   "text": "What was the heroine's name in Gone with the Wind?",
+   "options": [
+    "Elizabeth",
+    "Scarlett",
+    "Jane",
+    "Mary"
+   ],
+   "correctIndex": 1,
+   "explanation": "Scarlett O'Hara is the protagonist of Margaret Mitchell's novel.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl075",
+   "text": "Which Italian song is famous for romance?",
+   "options": [
+    "Volare",
+    "Mambo Italiano",
+    "That's Amore",
+    "Bella Ciao"
+   ],
+   "correctIndex": 2,
+   "explanation": "That's Amore (1953) by Dean Martin is a classic Italian-American love song.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl076",
+   "text": "Which ballet tells the love story of Siegfried and Odette?",
+   "options": [
+    "The Nutcracker",
+    "Swan Lake",
+    "The Sleeping Beauty",
+    "La Bayadère"
+   ],
+   "correctIndex": 1,
+   "explanation": "Swan Lake tells the love story of Prince Siegfried and Odette.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl077",
+   "text": "What was the name of the Master's beloved in Bulgakov's novel?",
+   "options": [
+    "Margarita",
+    "Elena",
+    "Anna",
+    "Tatiana"
+   ],
+   "correctIndex": 0,
+   "explanation": "Margarita is the Master's beloved in The Master and Margarita.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl078",
+   "text": "Who wrote Three Comrades?",
+   "options": [
+    "Thomas Mann",
+    "Erich Maria Remarque",
+    "Heinrich Böll",
+    "Günter Grass"
+   ],
+   "correctIndex": 1,
+   "explanation": "Remarque's Three Comrades is a novel about love, friendship, and the lost generation.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl079",
+   "text": "Which Elvis Presley song is considered romantic?",
+   "options": [
+    "Jailhouse Rock",
+    "Love Me Tender",
+    "Hound Dog",
+    "Blue Suede Shoes"
+   ],
+   "correctIndex": 1,
+   "explanation": "Love Me Tender (1956) is one of Elvis's most romantic ballads.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl080",
+   "text": "Who sang Can't Help Falling in Love?",
+   "options": [
+    "Frank Sinatra",
+    "Elvis Presley",
+    "Bing Crosby",
+    "Dean Martin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Elvis Presley performed Can't Help Falling in Love in the film Blue Hawaii.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl081",
+   "text": "In which country do girls give chocolate to boys on Feb 14?",
+   "options": [
+    "China",
+    "Korea",
+    "Japan",
+    "Thailand"
+   ],
+   "correctIndex": 2,
+   "explanation": "In Japan, women give chocolate to men on Feb 14; men reciprocate on March 14.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl082",
+   "text": "What is Japan's March 14 holiday called?",
+   "options": [
+    "White Day",
+    "Answer Day",
+    "Pink Day",
+    "Black Day"
+   ],
+   "correctIndex": 0,
+   "explanation": "White Day on March 14 — men give gifts to those who gave them on Valentine's.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl083",
+   "text": "Which country celebrates Friend's Day instead of Valentine's?",
+   "options": [
+    "Italy",
+    "Finland",
+    "Poland",
+    "Greece"
+   ],
+   "correctIndex": 1,
+   "explanation": "In Finland, Feb 14 is Ystävänpäivä (Friend's Day) — more about friendship than romance.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl084",
+   "text": "Which holiday replaces Valentine's Day in Brazil?",
+   "options": [
+    "Carnival",
+    "Dia dos Namorados",
+    "Christmas",
+    "New Year"
+   ],
+   "correctIndex": 1,
+   "explanation": "Dia dos Namorados (Lovers' Day) is celebrated on June 12 in Brazil.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl085",
+   "text": "In which country is Valentine's celebrated in June?",
+   "options": [
+    "Brazil",
+    "Australia",
+    "Japan",
+    "Argentina"
+   ],
+   "correctIndex": 0,
+   "explanation": "Brazil celebrates Dia dos Namorados on June 12 instead of February 14.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl086",
+   "text": "What is Qixi — the Chinese Valentine's Day?",
+   "options": [
+    "Harvest festival",
+    "Lantern festival",
+    "Double Seventh Festival",
+    "Lunar New Year"
+   ],
+   "correctIndex": 2,
+   "explanation": "Qixi (Double Seventh Festival) falls on the 7th day of the 7th lunar month.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl087",
+   "text": "What legend is Qixi based on?",
+   "options": [
+    "Romeo and Juliet",
+    "The Cowherd and the Weaver Girl",
+    "Snow White",
+    "Trojan War"
+   ],
+   "correctIndex": 0,
+   "explanation": "The legend of Niulang (cowherd) and Zhinü (weaver girl) is China's eternal love story.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl088",
+   "text": "When is Korea's Black Day?",
+   "options": [
+    "April 14",
+    "February 14",
+    "March 14",
+    "May 14"
+   ],
+   "correctIndex": 0,
+   "explanation": "Black Day (April 14) — singles eat black noodles (jajangmyeon) after not receiving gifts.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl089",
+   "text": "What is traditionally given on Valentine's in Estonia?",
+   "options": [
+    "Gingerbread hearts",
+    "Flowers",
+    "Chocolate",
+    "Books"
+   ],
+   "correctIndex": 1,
+   "explanation": "In Estonia, gingerbread hearts (pühad südamed) are popular Valentine's gifts.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl090",
+   "text": "What is the Welsh name for Valentine's Day?",
+   "options": [
+    "Dydd Santes Dwynwen",
+    "Eisteddfod",
+    "Nos Galan",
+    "Calan Mai"
+   ],
+   "correctIndex": 0,
+   "explanation": "Dydd Santes Dwynwen — Welsh Saint Dwynwen's Day, the patron saint of love.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl091",
+   "text": "Who was Saint Dwynwen?",
+   "options": [
+    "English queen",
+    "Welsh saint of love",
+    "Roman martyr",
+    "French princess"
+   ],
+   "correctIndex": 3,
+   "explanation": "Saint Dwynwen is the Welsh patron saint of lovers, celebrated on January 25.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl092",
+   "text": "Which African holiday is similar to Valentine's Day?",
+   "options": [
+    "Kwanzaa",
+    "Freedom Day",
+    "Welsh Day",
+    "Not widely celebrated"
+   ],
+   "correctIndex": 3,
+   "explanation": "Western Valentine's Day only became popular in Africa in the 21st century.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl093",
+   "text": "What is 'love' in Sanskrit?",
+   "options": [
+    "Prema",
+    "Maitri",
+    "Bhakti",
+    "Kama"
+   ],
+   "correctIndex": 3,
+   "explanation": "In Sanskrit, prema means divine love, while kama means passionate desire.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl094",
+   "text": "Which country celebrates the 'Night of Fate'?",
+   "options": [
+    "India",
+    "Egypt",
+    "Iran",
+    "Turkey"
+   ],
+   "correctIndex": 2,
+   "explanation": "In Iran, Shab-e Yalda — winter solstice night — lovers give fruits and poetry.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl095",
+   "text": "How do you say 'I love you' in Italian?",
+   "options": [
+    "Je t'aime",
+    "Ti amo",
+    "Ich liebe dich",
+    "Te quiero"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ti amo is the Italian declaration of love — one of the most beautiful phrases.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl096",
+   "text": "How many love languages are there per Gary Chapman?",
+   "options": [
+    "5",
+    "7",
+    "10",
+    "3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Gary Chapman's Five Love Languages: words, time, gifts, acts of service, touch.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl097",
+   "text": "What is the most common love language?",
+   "options": [
+    "Words",
+    "Time",
+    "Gifts",
+    "Touch"
+   ],
+   "correctIndex": 2,
+   "explanation": "Physical touch is considered the most common primary love language.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl098",
+   "text": "What is the triangular theory of love?",
+   "options": [
+    "Three people",
+    "Three components: passion, intimacy, commitment",
+    "Three stages",
+    "Three types"
+   ],
+   "correctIndex": 3,
+   "explanation": "Sternberg's theory has three components: passion, intimacy, and commitment.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl099",
+   "text": "What hormone is called the love hormone?",
+   "options": [
+    "Oxytocin",
+    "Endorphin",
+    "Dopamine",
+    "Adrenaline"
+   ],
+   "correctIndex": 0,
+   "explanation": "Oxytocin — the cuddle hormone — is released through touch and strengthens bonding.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl100",
+   "text": "What happens in the brain during falling in love?",
+   "options": [
+    "Slows down",
+    "Dopamine and oxytocin release",
+    "Activity decreases",
+    "Memory shuts off"
+   ],
+   "correctIndex": 1,
+   "explanation": "Being in love activates the brain's reward system through dopamine and oxytocin.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl101",
+   "text": "How long does infatuation typically last?",
+   "options": [
+    "6 weeks",
+    "6 months",
+    "18–24 months",
+    "5 years"
+   ],
+   "correctIndex": 1,
+   "explanation": "Biological infatuation typically lasts 18 to 24 months.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl102",
+   "text": "Which organ is called the 'second brain' in love?",
+   "options": [
+    "The heart",
+    "The gut",
+    "The liver",
+    "The skin"
+   ],
+   "correctIndex": 0,
+   "explanation": "We love with our heart — and it has many nerve endings, earning it the nickname.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl103",
+   "text": "What are pheromones?",
+   "options": [
+    "Fear hormones",
+    "Vitamins",
+    "Chemical attraction signals",
+    "Antibiotics"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pheromones are chemical cues that subconsciously influence attractiveness.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl104",
+   "text": "What gesture is a universal expression of love?",
+   "options": [
+    "Handshake",
+    "Hug",
+    "Bow",
+    "Kissing hand"
+   ],
+   "correctIndex": 1,
+   "explanation": "Hugging is a universal gesture of love and affection across all cultures.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl105",
+   "text": "What is the 'suspension bridge effect'?",
+   "options": [
+    "Fear of heights",
+    "Falling in love where it's scary",
+    "Love of travel",
+    "Fear of bridges"
+   ],
+   "correctIndex": 1,
+   "explanation": "The suspense bridge effect — arousal from fear is misattributed as attraction.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl106",
+   "text": "Which sense is most important when falling in love?",
+   "options": [
+    "Sight",
+    "Smell",
+    "Touch",
+    "Hearing"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sight plays a key role — we primarily fall in love through the eyes.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl107",
+   "text": "How many times a day do people in love think of their partner?",
+   "options": [
+    "5–10",
+    "10–20",
+    "20–50",
+    "50–100"
+   ],
+   "correctIndex": 1,
+   "explanation": "People in love may think of their partner up to 85 times a day.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl108",
+   "text": "What is love at first sight called psychologically?",
+   "options": [
+    "Halo effect",
+    "Imprinting",
+    "Novelty effect",
+    "Mere exposure effect"
+   ],
+   "correctIndex": 1,
+   "explanation": "Imprinting is instant strong attachment, potentially happening at first sight.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl109",
+   "text": "Which continent is considered the most romantic?",
+   "options": [
+    "Asia",
+    "Africa",
+    "Europe",
+    "Australia"
+   ],
+   "correctIndex": 2,
+   "explanation": "Europe — with Paris, Venice, and Prague — is traditionally the most romantic continent.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl110",
+   "text": "What is limerence?",
+   "options": [
+    "Obsessive infatuation",
+    "Heart disease",
+    "Type of depression",
+    "Meditation style"
+   ],
+   "correctIndex": 2,
+   "explanation": "Limerence is a psychological state of obsessive romantic infatuation.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl111",
+   "text": "What is the most expensive Valentine's gift category?",
+   "options": [
+    "Houses",
+    "Ships",
+    "Jewelry",
+    "Apartments"
+   ],
+   "correctIndex": 2,
+   "explanation": "Jewelry — especially diamond rings — is the most expensive Valentine's gift category.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl112",
+   "text": "What percentage of marriage proposals happen on Feb 14?",
+   "options": [
+    "1%",
+    "5%",
+    "10%",
+    "15%"
+   ],
+   "correctIndex": 3,
+   "explanation": "About 15% of marriage proposals occur on Valentine's Day.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl113",
+   "text": "Which country has the most weddings in February?",
+   "options": [
+    "Russia",
+    "USA",
+    "India",
+    "China"
+   ],
+   "correctIndex": 2,
+   "explanation": "The US sees a high number of weddings on and around Valentine's Day.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl114",
+   "text": "What is an engagement?",
+   "options": [
+    "Official announcement of future marriage",
+    "First date",
+    "Living together",
+    "Friendly dinner"
+   ],
+   "correctIndex": 1,
+   "explanation": "Engagement is a public promise to marry, usually with a ring.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl115",
+   "text": "Which finger is for the wedding ring?",
+   "options": [
+    "Index",
+    "Middle",
+    "Thumb",
+    "Ring"
+   ],
+   "correctIndex": 2,
+   "explanation": "In Western tradition, the wedding ring is worn on the left ring finger.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl116",
+   "text": "Where did the wedding ring tradition originate?",
+   "options": [
+    "Ancient Rome",
+    "Ancient Egypt",
+    "Ancient Greece",
+    "Mesopotamia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ancient Egyptians believed a vein in the ring finger leads directly to the heart.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl117",
+   "text": "What gem is most common in wedding rings?",
+   "options": [
+    "Ruby",
+    "Sapphire",
+    "Diamond",
+    "Emerald"
+   ],
+   "correctIndex": 2,
+   "explanation": "Diamonds are the most popular gemstone for engagement and wedding rings.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl118",
+   "text": "Which company popularized 'A Diamond Is Forever'?",
+   "options": [
+    "De Beers",
+    "Tiffany & Co",
+    "Cartier",
+    "Harry Winston"
+   ],
+   "correctIndex": 0,
+   "explanation": "De Beers launched the 'A Diamond Is Forever' campaign in 1947.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl119",
+   "text": "In which country does bride kidnapping exist?",
+   "options": [
+    "Italy",
+    "Kyrgyzstan",
+    "France",
+    "Spain"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bride kidnapping exists in Kyrgyzstan, though it is officially illegal.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl120",
+   "text": "What is a 'crown of celibacy'?",
+   "options": [
+    "Wedding crown",
+    "Superstition about inability to marry",
+    "Church ritual",
+    "Childless marriage"
+   ],
+   "correctIndex": 2,
+   "explanation": "Crown of celibacy is a folk superstition about being predestined to remain single.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl121",
+   "text": "How many calories does a kiss burn?",
+   "options": [
+    "2–5",
+    "6–12",
+    "15–20",
+    "25–30"
+   ],
+   "correctIndex": 3,
+   "explanation": "A single minute of kissing burns 6 to 12 calories.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl122",
+   "text": "How many facial muscles are used in kissing?",
+   "options": [
+    "34",
+    "12",
+    "20",
+    "50"
+   ],
+   "correctIndex": 1,
+   "explanation": "Kissing uses 34 facial muscles.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl123",
+   "text": "Which people invented the first kiss?",
+   "options": [
+    "Egyptians",
+    "Indians",
+    "Greeks",
+    "Romans"
+   ],
+   "correctIndex": 1,
+   "explanation": "The first written mention of kissing is in the Indian Vedas (1500 BCE).",
+   "difficulty": 2
+  },
+  {
+   "id": "vl124",
+   "text": "What is a French kiss?",
+   "options": [
+    "Cheek kiss",
+    "Closed-eye kiss",
+    "Tongue kiss",
+    "Kiss with a flower"
+   ],
+   "correctIndex": 3,
+   "explanation": "A French kiss involves kissing with open mouth and tongue contact.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl125",
+   "text": "What percentage of the world's cultures kiss?",
+   "options": [
+    "10%",
+    "50%",
+    "90%",
+    "30%"
+   ],
+   "correctIndex": 2,
+   "explanation": "About 90% of cultures practice some form of kissing.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl126",
+   "text": "Who wrote Ars Amatoria (The Art of Love)?",
+   "options": [
+    "Ovid",
+    "Plato",
+    "Petronius",
+    "Martial"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ovid wrote Ars Amatoria — a guide to seduction in ancient Rome.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl127",
+   "text": "What is a marriage of convenience?",
+   "options": [
+    "Fake marriage",
+    "Marriage for economic reasons",
+    "Arranged marriage",
+    "Forced marriage"
+   ],
+   "correctIndex": 3,
+   "explanation": "A marriage of convenience is based on material benefit rather than love.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl128",
+   "text": "What is the fear of falling in love called?",
+   "options": [
+    "Acrophobia",
+    "Philophobia",
+    "Sociophobia",
+    "Agoraphobia"
+   ],
+   "correctIndex": 1,
+   "explanation": "Philophobia is the fear of falling in love or emotional attachment.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl129",
+   "text": "What does 'soulmate' mean?",
+   "options": [
+    "Someone you share a deep connection with",
+    "Family member",
+    "Spiritual teacher",
+    "Twin"
+   ],
+   "correctIndex": 3,
+   "explanation": "A soulmate is someone with whom you feel an inexplicably deep bond.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl130",
+   "text": "How many times does the average person fall in love?",
+   "options": [
+    "1",
+    "2–3",
+    "5–7",
+    "10+"
+   ],
+   "correctIndex": 2,
+   "explanation": "The average person falls in love 5–7 times in their life.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl131",
+   "text": "What is considered the most romantic gift in the 21st century?",
+   "options": [
+    "Car",
+    "Travel",
+    "Apartment",
+    "Hot air balloon ride"
+   ],
+   "correctIndex": 1,
+   "explanation": "Traveling together is one of the most popular romantic gifts.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl132",
+   "text": "Where is the most famous 'love lock' bridge?",
+   "options": [
+    "Paris",
+    "Rome",
+    "Prague",
+    "Venice"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pont des Arts in Paris was famous for love locks until they were removed in 2015.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl133",
+   "text": "What are love locks?",
+   "options": [
+    "Padlocks on bridges as love symbols",
+    "Love letters",
+    "Rings",
+    "Love amulets"
+   ],
+   "correctIndex": 0,
+   "explanation": "Love locks are padlocks placed on bridges by couples as a symbol of eternal love.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl134",
+   "text": "Which city banned love locks on bridges?",
+   "options": [
+    "London",
+    "New York",
+    "Paris",
+    "Tokyo"
+   ],
+   "correctIndex": 2,
+   "explanation": "Paris removed thousands of locks from Pont des Arts due to weight and safety concerns.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl135",
+   "text": "Which tree is a symbol of love?",
+   "options": [
+    "Oak",
+    "Cherry blossom",
+    "Birch",
+    "Maple"
+   ],
+   "correctIndex": 1,
+   "explanation": "Cherry blossoms (sakura) symbolize love and beauty in Japanese culture.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl136",
+   "text": "Which gemstone symbolizes love?",
+   "options": [
+    "Emerald",
+    "Garnet",
+    "Ruby",
+    "Amethyst"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ruby is the gemstone of love, passion, and energy.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl137",
+   "text": "What does 'Love is blind' mean?",
+   "options": [
+    "Lovers don't see faults",
+    "Love without sight",
+    "Trust",
+    "Blind faith"
+   ],
+   "correctIndex": 1,
+   "explanation": "Love is blind means lovers tend to idealize each other and ignore flaws.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl138",
+   "text": "How many years did the longest marriage last?",
+   "options": [
+    "50",
+    "70",
+    "80",
+    "96"
+   ],
+   "correctIndex": 0,
+   "explanation": "The longest marriage on record was 96 years, from Bangladesh.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl139",
+   "text": "Which country ranks highest for romance?",
+   "options": [
+    "France",
+    "Italy",
+    "Spain",
+    "Greece"
+   ],
+   "correctIndex": 1,
+   "explanation": "Italy ranks highest for romantic atmosphere among world countries.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl140",
+   "text": "Which city is considered the most romantic in the world?",
+   "options": [
+    "Venice",
+    "Prague",
+    "Paris",
+    "Rome"
+   ],
+   "correctIndex": 2,
+   "explanation": "Paris is traditionally considered the most romantic city in the world.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl141",
+   "text": "What is the most romantic mode of transport?",
+   "options": [
+    "Boat ride",
+    "Car",
+    "Plane",
+    "Bicycle"
+   ],
+   "correctIndex": 0,
+   "explanation": "A gondola ride in Venice is the most romantic mode of transport.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl142",
+   "text": "When did heart-shaped candy boxes first appear?",
+   "options": [
+    "1798",
+    "1901",
+    "1850",
+    "1920"
+   ],
+   "correctIndex": 2,
+   "explanation": "Heart-shaped candy boxes for Valentine's Day appeared in the early 20th century.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl143",
+   "text": "Which color evokes the strongest feelings of love?",
+   "options": [
+    "White",
+    "Red",
+    "Pink",
+    "Purple"
+   ],
+   "correctIndex": 1,
+   "explanation": "Red raises heart rate and is strongly associated with passion.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl144",
+   "text": "What is a 'love map' according to researchers?",
+   "options": [
+    "Travel itinerary",
+    "Internal image of the ideal partner",
+    "City love map",
+    "Love horoscope"
+   ],
+   "correctIndex": 1,
+   "explanation": "A love map is the subconscious image of an ideal partner formed by age 8–10.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl145",
+   "text": "Who introduced the concept of 'love map'?",
+   "options": [
+    "Dr. John Money",
+    "Sigmund Freud",
+    "Carl Jung",
+    "Erich Fromm"
+   ],
+   "correctIndex": 1,
+   "explanation": "John Money coined the term 'love map' for subconscious partner preferences.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl146",
+   "text": "How long does the average first date last?",
+   "options": [
+    "30 min",
+    "1 hour",
+    "2–3 hours",
+    "5 hours"
+   ],
+   "correctIndex": 0,
+   "explanation": "The average first date lasts between 2 and 3 hours.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl147",
+   "text": "What percentage of couples break up after the first date?",
+   "options": [
+    "10%",
+    "30%",
+    "50%",
+    "70%"
+   ],
+   "correctIndex": 1,
+   "explanation": "About 30% of couples don't continue dating after the first date.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl148",
+   "text": "Which app is most popular for dating?",
+   "options": [
+    "Instagram",
+    "Facebook",
+    "Tinder",
+    "Telegram"
+   ],
+   "correctIndex": 2,
+   "explanation": "Tinder is the most popular dating app in the world.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl149",
+   "text": "What visual content increases dating success?",
+   "options": [
+    "Smiling photo",
+    "Full body photo",
+    "Hobby photo",
+    "All three"
+   ],
+   "correctIndex": 0,
+   "explanation": "A smiling selfie, full body shot, and hobby photo all increase matches.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl150",
+   "text": "How many countries use Tinder?",
+   "options": [
+    "50",
+    "100",
+    "150",
+    "190+"
+   ],
+   "correctIndex": 3,
+   "explanation": "Tinder is available in more than 190 countries worldwide.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl151",
+   "text": "Who is the goddess of marriage in Greek mythology?",
+   "options": [
+    "Aphrodite",
+    "Hera",
+    "Demeter",
+    "Athena"
+   ],
+   "correctIndex": 1,
+   "explanation": "Hera is the goddess of marriage, family, and childbirth in Greek mythology.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl152",
+   "text": "What is a honeymoon?",
+   "options": [
+    "Sweet month",
+    "Vacation after getting married",
+    "First month of relationship",
+    "Honey harvesting season"
+   ],
+   "correctIndex": 3,
+   "explanation": "A honeymoon is a vacation taken by newlyweds immediately after their wedding.",
+   "difficulty": 4
+  },
+  {
+   "id": "vl153",
+   "text": "Where does the term 'honeymoon' come from?",
+   "options": [
+    "Ancient tradition of drinking mead for a month",
+    "Sweet month",
+    "Roman tradition",
+    "Nordic legend"
+   ],
+   "correctIndex": 2,
+   "explanation": "Newlyweds in ancient times drank mead (honey wine) for a full moon cycle.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl154",
+   "text": "Which country has the longest honeymoon tradition?",
+   "options": [
+    "France",
+    "Italy",
+    "USA",
+    "Iceland"
+   ],
+   "correctIndex": 3,
+   "explanation": "Icelandic tradition sees newlyweds traveling for a month-long honeymoon.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl155",
+   "text": "What percentage of people believe in love at first sight?",
+   "options": [
+    "20%",
+    "40%",
+    "60%",
+    "80%"
+   ],
+   "correctIndex": 1,
+   "explanation": "About 40% of people say they believe in love at first sight.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl156",
+   "text": "What quality is most attractive in a partner?",
+   "options": [
+    "Wealth",
+    "Intelligence",
+    "Sense of humor",
+    "Athleticism"
+   ],
+   "correctIndex": 1,
+   "explanation": "A good sense of humor is consistently ranked as one of the most attractive traits.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl157",
+   "text": "What type of humor is most attractive?",
+   "options": [
+    "Self-deprecation",
+    "Dark humor",
+    "Intellectual humor",
+    "Silly humor"
+   ],
+   "correctIndex": 0,
+   "explanation": "Self-deprecating humor is considered the most attractive type for first impressions.",
+   "difficulty": 1
+  },
+  {
+   "id": "vl158",
+   "text": "What clothing item is considered most romantic?",
+   "options": [
+    "Dress",
+    "Jacket",
+    "Scarf",
+    "Hat"
+   ],
+   "correctIndex": 2,
+   "explanation": "A long dress is classic romantic attire.",
+   "difficulty": 3
+  },
+  {
+   "id": "vl159",
+   "text": "What is broken heart syndrome?",
+   "options": [
+    "Psychosis",
+    "Temporary weakening of the heart muscle from stress",
+    "Depression",
+    "Hormonal imbalance"
+   ],
+   "correctIndex": 1,
+   "explanation": "Takotsubo cardiomyopathy mimics a heart attack and is triggered by emotional stress.",
+   "difficulty": 2
+  },
+  {
+   "id": "vl160",
+   "text": "Which film ends with the line 'Love is all we need'?",
+   "options": [
+    "Love Actually",
+    "Titanic",
+    "Pretty Woman",
+    "Notting Hill"
+   ],
+   "correctIndex": 0,
+   "explanation": "Love Actually ends with a voiceover saying that love is all we need.",
+   "difficulty": 1
+  }
+ ]
+}

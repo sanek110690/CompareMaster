@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+        Android 11 и ниже.
+        Исключаем игровой прогресс из Auto Backup.
+        При переустановке — прогресс сбрасывается.
+    -->
+    <exclude domain="database" path="." />
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="datastore/" />
+</full-backup-content>

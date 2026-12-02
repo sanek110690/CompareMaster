@@ -1,0 +1,28 @@
+# -*- coding: utf-8 -*-
+# Писатели, файл 11 (финал: классики литературы)
+QUESTIONS = [
+    {'d': 1, 'ru': ("Кто написал «Ревизор?", ["Николай Гоголь", "Александр Островский", "Антон Чехов", "Денис Фонвизин"], 0, "Гоголь написал комедию в 1836 году."),
+     'en': ("Who wrote The Government Inspector?", ["Nikolai Gogol", "Alexander Ostrovsky", "Anton Chekhov", "Denis Fonvizin"], 0, "Gogol wrote the comedy in 1836.")},
+    {'d': 1, 'ru': ("Кто написал «Горе от ума?", ["Александр Грибоедов", "Александр Пушкин", "Михаил Лермонтов", "Александр Островский"], 0, "Грибоедов написал комедию в 1824 году."),
+     'en': ("Who wrote Woe from Wit?", ["Alexander Griboyedov", "Alexander Pushkin", "Mikhail Lermontov", "Alexander Ostrovsky"], 0, "Griboyedov wrote the comedy in 1824.")},
+    {'d': 1, 'ru': ("Кто написал «Недоросль?", ["Денис Фонвизин", "Александр Островский", "Николай Гоголь", "Антон Чехов"], 0, "Фонвизин написал пьесу в 1782 году."),
+     'en': ("Who wrote The Minor?", ["Denis Fonvizin", "Alexander Ostrovsky", "Nikolai Gogol", "Anton Chekhov"], 0, "Fonvizin wrote the play in 1782.")},
+    {'d': 2, 'ru': ("Кто написал «Тараса Бульбу?", ["Николай Гоголь", "Александр Пушкин", "Михаил Лермонтов", "Тарас Шевченко"], 0, "Гоголь написал повесть в 1835 году."),
+     'en': ("Who wrote Taras Bulba?", ["Nikolai Gogol", "Alexander Pushkin", "Mikhail Lermontov", "Taras Shevchenko"], 0, "Gogol wrote the novel in 1835.")},
+    {'d': 2, 'ru': ("Кто написал «Повести Белкина?", ["Александр Пушкин", "Михаил Лермонтов", "Николай Гоголь", "Иван Бунин"], 0, "Пушкин написал цикл повестей в 1830 году."),
+     'en': ("Who wrote The Belkin Tales?", ["Alexander Pushkin", "Mikhail Lermontov", "Nikolai Gogol", "Ivan Bunin"], 0, "Pushkin wrote the story cycle in 1830.")},
+    {'d': 2, 'ru': ("Кто написал «Пиковую даму?", ["Александр Пушкин", "Фёдор Достоевский", "Михаил Лермонтов", "Иван Тургенев"], 0, "Пушкин написал повесть в 1833 году."),
+     'en': ("Who wrote The Queen of Spades?", ["Alexander Pushkin", "Fyodor Dostoevsky", "Mikhail Lermontov", "Ivan Turgenev"], 0, "Pushkin wrote the short story in 1833.")},
+    {'d': 3, 'ru': ("Кто написал «Капитанскую дочку?", ["Александр Пушкин", "Михаил Лермонтов", "Николай Гоголь", "Лев Толстой"], 0, "Пушкин написал роман в 1836 году."),
+     'en': ("Who wrote The Captain's Daughter?", ["Alexander Pushkin", "Mikhail Lermontov", "Nikolai Gogol", "Leo Tolstoy"], 0, "Pushkin wrote the novel in 1836.")},
+    {'d': 3, 'ru': ("Кто написал «Дубровского?", ["Александр Пушкин", "Иван Тургенев", "Лев Толстой", "Михаил Лермонтов"], 0, "Пушкин написал роман в 1833 году."),
+     'en': ("Who wrote Dubrovsky?", ["Alexander Pushkin", "Ivan Turgenev", "Leo Tolstoy", "Mikhail Lermontov"], 0, "Pushkin wrote the novel in 1833.")},
+    {'d': 3, 'ru': ("Кто написал «Цыганы?", ["Александр Пушкин", "Михаил Лермонтов", "Николай Некрасов", "Иван Крылов"], 0, "Пушкин написал поэму в 1824 году."),
+     'en': ("Who wrote The Gypsies?", ["Alexander Pushkin", "Mikhail Lermontov", "Nikolai Nekrasov", "Ivan Krylov"], 0, "Pushkin wrote the poem in 1824.")},
+    {'d': 4, 'ru': ("Кто написал «Песню про купца Калашникова?", ["Михаил Лермонтов", "Александр Пушкин", "Николай Некрасов", "Александр Блок"], 0, "Лермонтов написал поэму в 1837 году."),
+     'en': ("Who wrote The Song of the Merchant Kalashnikov?", ["Mikhail Lermontov", "Alexander Pushkin", "Nikolai Nekrasov", "Alexander Blok"], 0, "Lermontov wrote the poem in 1837.")},
+    {'d': 4, 'ru': ("Кто написал «Демона?", ["Михаил Лермонтов", "Александр Пушкин", "Николай Гоголь", "Василий Жуковский"], 0, "Лермонтов писал поэму с 1829 по 1839 год."),
+     'en': ("Who wrote The Demon?", ["Mikhail Lermontov", "Alexander Pushkin", "Nikolai Gogol", "Vasily Zhukovsky"], 0, "Lermontov wrote the poem from 1829 to 1839.")},
+    {'d': 4, 'ru': ("Кто написал «Мцыри?", ["Михаил Лермонтов", "Александр Пушкин", "Николай Некрасов", "Афанасий Фет"], 0, "Лермонтов написал поэму в 1839 году."),
+     'en': ("Who wrote Mtsyri?", ["Mikhail Lermontov", "Alexander Pushkin", "Nikolai Nekrasov", "Afanasy Fet"], 0, "Lermontov wrote the poem in 1839.")},
+]

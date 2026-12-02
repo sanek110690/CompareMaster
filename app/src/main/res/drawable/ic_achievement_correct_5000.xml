@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- ===== Цифры "5000" сверху (по центру) ===== -->
+    <!-- "5" -->
+    <path
+        android:pathData="M6,1.5 L8,1.5 M6,1.5 L6,3.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M6,3.2 L7.2,3.2 L7.2,4.8 A0.8,0.8 0 0,1 6.4,5.6 L5.6,5.6 A0.8,0.8 0 0,1 4.8,4.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- "0" первый -->
+    <path
+        android:pathData="M10,1.5 L10.8,1.5 A0.7,0.7 0 0,1 11.5,2.2 L11.5,4.9 A0.7,0.7 0 0,1 10.8,5.6 L10,5.6 A0.7,0.7 0 0,1 9.3,4.9 L9.3,2.2 A0.7,0.7 0 0,1 10,1.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.1"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- "0" второй -->
+    <path
+        android:pathData="M14,1.5 L14.8,1.5 A0.7,0.7 0 0,1 15.5,2.2 L15.5,4.9 A0.7,0.7 0 0,1 14.8,5.6 L14,5.6 A0.7,0.7 0 0,1 13.3,4.9 L13.3,2.2 A0.7,0.7 0 0,1 14,1.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.1"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- "0" третий -->
+    <path
+        android:pathData="M18,1.5 L18.8,1.5 A0.7,0.7 0 0,1 19.5,2.2 L19.5,4.9 A0.7,0.7 0 0,1 18.8,5.6 L18,5.6 A0.7,0.7 0 0,1 17.3,4.9 L17.3,2.2 A0.7,0.7 0 0,1 18,1.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.1"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- ===== Две галочки снизу ===== -->
+    <!-- Первая галочка (меньше, выше) -->
+    <path
+        android:pathData="M5,13 L8,16 L13,10"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Вторая галочка (больше, ниже) -->
+    <path
+        android:pathData="M7,18 L11,22 L19,13"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

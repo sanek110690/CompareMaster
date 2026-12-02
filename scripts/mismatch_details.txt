@@ -1,0 +1,200 @@
+
+=== RU ===
+
+h040:
+  text: Какая звезда ярче всего сияет на зимнем небе?
+  ci=0 correct="Сириус"
+  opts: ['Сириус', 'Полярная', 'Вега', 'Бетельгейзе']
+  expl mentions wrong: "Полярная" at idx 1
+  expl: Сириус — ярчайшая звезда неба; Полярная лишь около 50-й.
+
+h117:
+  text: Как называется венгерский маковый рулет?
+  ci=3 correct="Гуляш"
+  opts: ['Бейгли', 'Кюртёшкалач', 'Лангош', 'Гуляш']
+  expl mentions wrong: "Бейгли" at idx 0
+  expl: Бейгли — рулет с маком или орехами, стол венгерского Рождества.
+
+h152:
+  text: Сколько примерно огней на ёлке Рокфеллер-центра?
+  ci=3 correct="500 000"
+  opts: ['5 000', '15 000', '50 000', '500 000']
+  expl mentions wrong: "50 000" at idx 2
+  expl: Около 50 000 лампочек и звезда Swarovski на вершине.
+
+h160:
+  text: Как называется стеклянная верхушка-пика на ёлку?
+  ci=3 correct="Капюшон"
+  opts: ['Воронка', 'Колокольчик', 'Шпиль', 'Капюшон']
+  expl mentions wrong: "Шпиль" at idx 2
+  expl: Шпиль — стеклянная пика, которую надевают на макушку.
+
+h247:
+  text: Какого числа наступает Новый год в России?
+  ci=2 correct="1 января"
+  opts: ['31 декабря', '2 января', '1 января', '7 января']
+  expl mentions wrong: "31 декабря" at idx 0
+  expl: Новый год наступает в ночь с 31 декабря на 1 января.
+
+h307:
+  text: Какой российский город называют столицей Заполярья?
+  ci=3 correct="Краснодар"
+  opts: ['Мурманск', 'Сочи', 'Казань', 'Краснодар']
+  expl mentions wrong: "Мурманск" at idx 0
+  expl: Мурманск — крупнейший город за полярным кругом.
+
+h308:
+  text: Какая пустыня зимой покрыта снегом?
+  ci=2 correct="Калахари"
+  opts: ['Сахара', 'Гоби', 'Калахари', 'Атакама']
+  expl mentions wrong: "Гоби" at idx 1
+  expl: Гоби — холодная пустыня: зимой там снег и морозы.
+
+h320:
+  text: Какой российский полуостров лежит в ледяной Арктике?
+  ci=3 correct="Синай"
+  opts: ['Крым', 'Ямал', 'Пелопоннес', 'Синай']
+  expl mentions wrong: "Ямал" at idx 1
+  expl: Ямал — арктический полуостров вечной мерзлоты.
+
+h324:
+  text: Кто помогает Деду Морозу раздавать подарки?
+  ci=3 correct="Метель"
+  opts: ['Снеговик', 'Почтальон', 'Снегурочка', 'Метель']
+  expl mentions wrong: "Снегурочка" at idx 2
+  expl: Снегурочка — внучка и помощница Деда Мороза.
+
+h359:
+  text: Кто устроил первый живой вертеп в 1223 году?
+  ci=2 correct="Григорий XIII"
+  opts: ['Франциск Ассизский', 'Ричард Львиное Сердце', 'Григорий XIII', 'Мартин Лютер']
+  expl mentions wrong: "Франциск Ассизский" at idx 0
+  expl: Первый живой вертеп показал Франциск Ассизский.
+
+h366:
+  text: Как называется спуск на надувном круге?
+  ci=1 correct="Сёрфинг"
+  opts: ['Тюбинг', 'Сёрфинг', 'Снорклинг', 'Батут']
+  expl mentions wrong: "Тюбинг" at idx 0
+  expl: Тюбинг — катание со склона на надувных санях-тюбах.
+
+h378:
+  text: Как называется зимнее купание в проруби?
+  ci=1 correct="Снорклинг"
+  opts: ['Моржевание', 'Снорклинг', 'Сёрфинг', 'Дайвинг']
+  expl mentions wrong: "Моржевание" at idx 0
+  expl: Моржевание — закаливающие купания в ледяной воде.
+
+=== EN ===
+
+h040:
+  text: Which star shines the brightest in the winter sky?
+  ci=0 correct="Sirius"
+  opts: ['Sirius', 'Polaris', 'Vega', 'Betelgeuse']
+  expl mentions wrong: "Polaris" at idx 1
+  expl: Sirius is the brightest star; Polaris ranks near 50th.
+
+h063:
+  text: Who wrote the novella 'The Night Before Christmas' about devils and witches?
+  ci=0 correct="Dickens"
+  opts: ['Dickens', 'Pushkin', 'Gogol', 'Andersen']
+  expl mentions wrong: "Gogol" at idx 2
+  expl: Nikolai Gogol included it in 'Evenings on a Farm Near Dikanka'.
+
+h117:
+  text: What is the Hungarian poppy roll called?
+  ci=3 correct="Goulash"
+  opts: ['Bejgli', 'Kürtőskalács', 'Lángos', 'Goulash']
+  expl mentions wrong: "Bejgli" at idx 0
+  expl: Bejgli — poppy or walnut roll — fills Hungarian tables.
+
+h152:
+  text: About how many lights shine on the Rockefeller tree?
+  ci=3 correct="500,000"
+  opts: ['5,000', '15,000', '50,000', '500,000']
+  expl mentions wrong: "50,000" at idx 2
+  expl: About 50,000 bulbs and a Swarovski star on top.
+
+h174:
+  text: Which holiday was "Jingle Bells" originally written for?
+  ci=1 correct="Thanksgiving"
+  opts: ['Christmas', 'Thanksgiving', 'Easter', 'Halloween']
+  expl mentions wrong: "Christmas" at idx 0
+  expl: Written for Thanksgiving, it became a Christmas song.
+
+h247:
+  text: On what date does the New Year begin?
+  ci=2 correct="January 1"
+  opts: ['December 31', 'January 2', 'January 1', 'January 7']
+  expl mentions wrong: "December 31" at idx 0
+  expl: The New Year begins on the night of December 31.
+
+h248:
+  text: Which day comes after Tuesday?
+  ci=3 correct="Friday"
+  opts: ['Monday', 'Thursday', 'Wednesday', 'Friday']
+  expl mentions wrong: "Wednesday" at idx 2
+  expl: Wednesday follows Tuesday — midweek.
+
+h251:
+  text: When is the Old New Year celebrated?
+  ci=2 correct="The night of January 13–14"
+  opts: ['December 31', 'January 1', 'The night of January 13–14', 'December 25']
+  expl mentions wrong: "January 1" at idx 1
+  expl: The Old New Year falls on the night of January 13.
+
+h288:
+  text: What is the science of weather called?
+  ci=3 correct="Astronomy"
+  opts: ['Geology', 'Biology', 'Meteorology', 'Astronomy']
+  expl mentions wrong: "Meteorology" at idx 2
+  expl: Meteorology is the study of weather.
+
+h307:
+  text: Which Russian city is called the capital of the Arctic?
+  ci=3 correct="Krasnodar"
+  opts: ['Murmansk', 'Sochi', 'Kazan', 'Krasnodar']
+  expl mentions wrong: "Murmansk" at idx 0
+  expl: Murmansk is the largest city beyond the polar circle.
+
+h308:
+  text: Which desert is covered with snow in winter?
+  ci=2 correct="The Kalahari"
+  opts: ['The Sahara', 'The Gobi', 'The Kalahari', 'The Atacama']
+  expl mentions wrong: "The Gobi" at idx 1
+  expl: The Gobi is a cold desert — snowy and frosty in winter.
+
+h320:
+  text: Which Russian peninsula lies in the icy Arctic?
+  ci=3 correct="Sinai"
+  opts: ['Crimea', 'Yamal', 'Peloponnese', 'Sinai']
+  expl mentions wrong: "Yamal" at idx 1
+  expl: Yamal is an Arctic peninsula of permafrost.
+
+h324:
+  text: Who helps Ded Moroz hand out the presents?
+  ci=3 correct="A blizzard"
+  opts: ['A snowman', 'A postman', 'Snegurochka', 'A blizzard']
+  expl mentions wrong: "Snegurochka" at idx 2
+  expl: Snegurochka, the Snow Maiden, is his helper.
+
+h359:
+  text: Who staged the first live nativity scene in 1223?
+  ci=2 correct="Gregory XIII"
+  opts: ['Francis of Assisi', 'Richard the Lionheart', 'Gregory XIII', 'Martin Luther']
+  expl mentions wrong: "Francis of Assisi" at idx 0
+  expl: Francis of Assisi staged the first living nativity.
+
+h366:
+  text: What is riding an inflatable ring down a slope called?
+  ci=1 correct="Surfing"
+  opts: ['Tubing', 'Surfing', 'Snorkeling', 'Trampoline']
+  expl mentions wrong: "Tubing" at idx 0
+  expl: Tubing is sledding down slopes on inflatable rings.
+
+h378:
+  text: What is winter swimming in an ice hole called?
+  ci=1 correct="Snorkeling"
+  opts: ['Winter swimming', 'Snorkeling', 'Surfing', 'Diving']
+  expl mentions wrong: "Winter swimming" at idx 0
+  expl: Winter swimming means icy dips for hardening.

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="About Quiz Master: Music by ABVSoft — an offline Android trivia game with 6,000 questions about music across 6 genres, with genre filtering, eight game modes.">
+<meta name="theme-color" content="#1A1A24"><title>Quiz Master: Music — About</title>
+<style>
+:root{--paper:#1A1A24;--paper2:#24243A;--card:#2D2D42;--ink:#F0EDE8;--soft:#A0AAB8;--muted:#6E7B8C;--gold:#D4A030;--pink:#C04A6A;--cyan:#1A8A9F;--purple:#6A3B9A;--orange:#C55A1A;--line:3px solid var(--ink);--shadow:6px 6px 0 var(--gold)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);background:repeating-linear-gradient(0deg,transparent 0 23px,rgba(176,170,186,.05) 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,rgba(176,170,186,.05) 23px 24px),radial-gradient(circle at 12% 5%,rgba(212,160,48,.18),transparent 22rem),radial-gradient(circle at 92% 18%,rgba(192,74,106,.15),transparent 24rem),var(--paper);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+.container{width:min(940px,calc(100% - 32px));margin:auto;padding:38px 0 54px}header{text-align:center;margin-bottom:28px}.logo{width:80px;height:80px;margin:0 auto 17px;display:grid;place-items:center;background:var(--paper2);border:var(--line);border-radius:20px;box-shadow:var(--shadow);transform:rotate(-4deg)}.logo svg{width:52px;height:56px;display:block}.brand{display:inline-block;margin:0;padding:2px 12px 8px;font-size:clamp(26px,5.4vw,46px);line-height:1.05;font-weight:1000;letter-spacing:-1.3px;color:var(--ink);text-shadow:2px 2px 0 var(--gold)}.brand .edition{color:var(--gold)}.subtitle{margin:8px 0 0;color:var(--soft);font-size:15px;font-weight:750}.only-ru{display:none}.only-en{display:none}html[lang="ru"] .only-ru{display:inline}html[lang="en"] .only-en{display:inline}
+.lang-switch{display:inline-flex;gap:6px;margin:22px auto 0;padding:5px;background:var(--card);border:var(--line);border-radius:13px;box-shadow:4px 4px 0 var(--gold)}.lang-switch button{border:2px solid transparent;border-radius:8px;padding:9px 15px;background:transparent;color:var(--soft);font-size:14px;font-weight:850;cursor:pointer}.lang-switch button.active{color:var(--paper);background:var(--gold);border-color:var(--ink)}
+.card{background:var(--card);border:var(--line);border-radius:18px;padding:27px;margin-bottom:20px;box-shadow:var(--shadow)}.card:nth-of-type(2n){box-shadow:6px 6px 0 var(--pink)}h1,h2,h3{margin-top:0;line-height:1.2}h2{display:inline-block;margin-bottom:17px;padding:5px 12px;background:var(--gold);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);border-radius:7px;font-size:21px;font-weight:950;color:var(--paper)}h3{margin-bottom:5px;font-size:17px;font-weight:950}p{margin:0 0 12px;color:var(--soft)}p:last-child{margin-bottom:0}strong,.highlight{color:var(--ink);font-weight:900}.highlight{background:linear-gradient(transparent 55%,var(--gold) 55%)}.lead{color:var(--ink);font-size:17px;font-weight:650}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.pill{display:inline-block;padding:5px 10px;border:2px solid var(--ink);border-radius:8px;background:var(--paper2);color:var(--ink);font-size:12px;font-weight:900}.pill:nth-child(5n+1){background:var(--gold);color:var(--paper)}.pill:nth-child(5n+2){background:var(--orange);color:var(--paper)}.pill:nth-child(5n+3){background:#312846}.pill:nth-child(5n+4){background:#263A4A}.pill:nth-child(5n){background:#2D3048}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:15px;border:2px solid var(--ink);border-radius:12px;background:var(--paper2);box-shadow:3px 3px 0 var(--ink)}.tile:nth-child(6n+1){background:#2A2537}.tile:nth-child(6n+2){background:#302840}.tile:nth-child(6n+3){background:#26313B}.tile:nth-child(6n+4){background:#2E2844}.tile:nth-child(6n+5){background:#242E42}.tile:nth-child(6n){background:#332A40}.tile p{margin:0;font-size:14px}.tile h3{display:flex;align-items:center;gap:8px}.num{display:inline-grid;place-items:center;flex:0 0 27px;width:27px;height:27px;border:2px solid var(--ink);border-radius:7px;background:var(--gold);color:var(--paper);font-size:13px}details{margin-top:12px;padding:13px 15px;background:var(--paper2);border:2px solid var(--ink);border-radius:10px}summary{cursor:pointer;font-weight:900}a{color:var(--gold);font-weight:850;text-decoration-thickness:2px}a:hover{color:var(--ink)}footer{text-align:center;color:var(--muted);font-size:13px;font-weight:700;padding-top:10px}.lang{display:none}.lang.active{display:block}
+@media(max-width:640px){.container{width:min(100% - 22px,940px);padding-top:25px}.card{padding:21px 18px;border-radius:14px;box-shadow:4px 4px 0 var(--gold)}.grid{grid-template-columns:1fr}.brand{letter-spacing:-.8px}}
+</style></head><body><div class="container">
+<header>
+  <div class="logo" aria-hidden="true"><svg viewBox="24 12 60 96"><path d="M36,48 C36,34 43.5,27 53,27 C63.5,27 71,34 71,43.5 C71,50.5 66.5,53.5 60.5,57.5 C56.5,60.2 55.5,62 55.5,65" fill="none" stroke="#D4A030" stroke-width="10" stroke-linecap="round"/><circle cx="55.5" cy="91" r="21" fill="#D4A030"/><circle cx="55.5" cy="91" r="3" fill="#1A1A24"/><circle cx="55.5" cy="82" r="5" fill="#1A1A24"/><circle cx="64.5" cy="91" r="5" fill="#1A1A24"/><circle cx="55.5" cy="100" r="5" fill="#1A1A24"/><circle cx="46.5" cy="91" r="5" fill="#1A1A24"/></svg></div>
+  <h1 class="brand"><span class="only-ru">Квиз Мастер<span class="edition">: Музыка</span></span><span class="only-en">Quiz Master<span class="edition">: Music</span></span></h1>
+  <p class="subtitle"><span class="only-ru">ABVSoft · Тренажёр ума на каждый день</span><span class="only-en">ABVSoft · Your daily brain workout</span></p>
+  <div class="lang-switch" aria-label="Language selector"><button id="ruBtn" onclick="setLanguage('ru')" type="button">RU · Русский</button><button id="enBtn" onclick="setLanguage('en')" type="button">EN · English</button></div>
+</header>
+<main>
+<div id="ru" class="lang">
+  <div class="card">
+    <h2>О приложении</h2>
+    <p class="lead"><strong>«Квиз Мастер: Музыка»</strong> — бесплатная офлайн-викторина для Android о мире музыки: от Led Zeppelin и Майлза Дэвиса до Aphex Twin и Kendrick Lamar.</p>
+    <p>Внутри — <strong>6000 вопросов</strong> на русском и английском, шесть жанров: рок, метал, поп, хип-хоп, электроника и джаз. Каждый вопрос — с четырьмя вариантами ответа и коротким фактом-объяснением: история записи, инструментальная деталь, биография артиста, хит-парадный рекорд.</p>
+    <p><strong>Выбирайте стиль</strong> — на главном экране или в настройках можно отфильтровать вопросы по одному или нескольким жанрам. Хотите только джаз и электронику? Пожалуйста.</p>
+    <div class="pill-row">
+      <span class="pill">6000 вопросов</span>
+      <span class="pill">6 жанров</span>
+      <span class="pill">Фильтр стилей</span>
+      <span class="pill">8 режимов</span>
+      <span class="pill">Полностью офлайн</span>
+      <span class="pill">RU / EN</span>
+      <span class="pill">56 достижений</span>
+      <span class="pill">Дуэль</span>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Шесть жанров</h2>
+    <p>1000 вопросов в каждом — от классики рока до авангардного джаза, от золотого века хип-хопа до современной электронной сцены.</p>
+    <div class="grid">
+      <div class="tile"><h3><span class="num">1</span>Рок</h3><p>Ручные вопросы: Led Zeppelin, Pink Floyd, Nirvana — истории песен, альбомов и концертов.</p></div>
+      <div class="tile"><h3><span class="num">2</span>Метал</h3><p>Black Sabbath, Metallica, Opeth — от хеви-метала до дэт-метала.</p></div>
+      <div class="tile"><h3><span class="num">3</span>Поп</h3><p>Ручные вопросы: Madonna, Michael Jackson, Beyoncé — продюсеры, чарты, поп-культурные феномены.</p></div>
+      <div class="tile"><h3><span class="num">4</span>Хип-хоп</h3><p>2Pac, The Notorious B.I.G., Eminem, Drake — бифы, биты, наследие.</p></div>
+      <div class="tile"><h3><span class="num">5</span>Электроника</h3><p>Kraftwerk, Daft Punk, Aphex Twin — синтезаторы, драм-машины, танцпол.</p></div>
+      <div class="tile"><h3><span class="num">6</span>Джаз</h3><p>Miles Davis, John Coltrane, Louis Armstrong — эпоха свинга, бибоп, фьюжн.</p></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Восемь режимов</h2>
+    <div class="grid">
+      <div class="tile"><h3><span class="num">1</span>Классический</h3><p>15 вопросов без таймера.</p></div>
+      <div class="tile"><h3><span class="num">2</span>На время</h3><p>15 секунд на вопрос.</p></div>
+      <div class="tile"><h3><span class="num">3</span>Ва-банк</h3><p>Банк удваивается с каждым верным ответом — успей забрать.</p></div>
+      <div class="tile"><h3><span class="num">4</span>Путешествие</h3><p>Кампания из 30 уровней и 90 звёзд.</p></div>
+      <div class="tile"><h3><span class="num">5</span>Без ошибок</h3><p>Одна жизнь на всю партию.</p></div>
+      <div class="tile"><h3><span class="num">6</span>Выживание</h3><p>3 жизни и 10 секунд на вопрос.</p></div>
+      <div class="tile"><h3><span class="num">7</span>Испытание дня</h3><p>Одинаковые вопросы у всех, одна попытка в день.</p></div>
+      <div class="tile"><h3><span class="num">8</span>Дуэль</h3><p>Двое за одним экраном или против бота, до 7 очков.</p></div>
+    </div>
+    <p style="margin-top:14px">Сложность на выбор: адаптивный «Микс» или Лёгкий / Средний / Сложный / Эксперт. Боты Дуэли — <strong>Черепаха, Сова и Сокол</strong> — играют в разном темпе и с разной точностью.</p>
+  </div>
+  <div class="card">
+    <h2>Что ещё внутри</h2>
+    <p><strong>Колесо фортуны</strong> — бесплатная прокрутка раз в сутки: очки, множитель ×2, защита серии испытания дня.</p>
+    <p><strong>56 достижений</strong> с прогресс-барами, <strong>комбо</strong> с множителем до ×2, <strong>7 рангов</strong> от «Игрока» до «Легенды», подробная статистика и история игр.</p>
+    <p><strong>Подсказки</strong> — 50/50, заморозка таймера и звонок другу: по одной за партию. <strong>Работа над ошибками</strong> — пересмотрите свои неверные ответы после партии.</p>
+  </div>
+  <div class="card">
+    <h2>Для родителей и учителей</h2>
+    <p>Вопросы построены как <strong>факты, а не мнения</strong>: дата выхода, альбом, инструмент, рекорд, история создания. Форма «4 варианта» тренирует и эрудицию, и логику исключения. Играть можно без интернета — в дороге, в очереди, на переменке. Фильтр жанров позволяет фокусироваться на конкретном музыкальном направлении.</p>
+  </div>
+  <div class="card">
+    <h2>Другие выпуски «Квиз Мастера»</h2>
+    <p>У приложения есть выпуски-сёстры с тем же движком и своим контентом:</p>
+    <p>
+      <strong>Квиз Мастер</strong> (классика) · <strong>Животные</strong> · <strong>Знаменитые люди</strong> · <strong>Изобретения и техника</strong> · <strong>Кино и сериалы</strong>
+    </p>
+    <p>Все выпуски доступны в Google Play — ищите «ABVSoft».</p>
+  </div>
+  <div class="card">
+    <h2>Контакты и документы</h2>
+    <p>Вопросы, идеи новых тем или нашедшаяся ошибка — пишите: <strong>abvsoft.apps@gmail.com</strong>.</p>
+    <p><a href="https://sanek110690.github.io/quiz-master-music-privacy-policy/">Политика конфиденциальности</a></p>
+  </div>
+</div>
+<div id="en" class="lang">
+  <div class="card">
+    <h2>About the app</h2>
+    <p class="lead"><strong>Quiz Master: Music</strong> is a free offline Android quiz about the world of music: from Led Zeppelin and Miles Davis to Aphex Twin and Kendrick Lamar.</p>
+    <p>Inside — <strong>6,000 questions</strong> in English and Russian across six genres: rock, metal, pop, hip-hop, electronic and jazz. Every question has four answer options and a short fact as the explanation: recording history, instrumental detail, artist biography, chart record.</p>
+    <p><strong>Genre filter</strong> — on the home screen or in settings, you can filter questions by one or more genres. Jazz only? Electronic and hip-hop? You decide.</p>
+    <div class="pill-row">
+      <span class="pill">6,000 questions</span>
+      <span class="pill">6 genres</span>
+      <span class="pill">Genre filter</span>
+      <span class="pill">8 modes</span>
+      <span class="pill">Fully offline</span>
+      <span class="pill">EN / RU</span>
+      <span class="pill">56 achievements</span>
+      <span class="pill">Duel</span>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Six genres</h2>
+    <p>1,000 questions each — from classic rock to avant-garde jazz, from the golden age of hip-hop to the modern electronic scene.</p>
+    <div class="grid">
+      <div class="tile"><h3><span class="num">1</span>Rock</h3><p>Hand-crafted: Led Zeppelin, Pink Floyd, Nirvana — stories of songs, albums and gigs.</p></div>
+      <div class="tile"><h3><span class="num">2</span>Metal</h3><p>Black Sabbath, Metallica, Opeth — from heavy metal to death metal.</p></div>
+      <div class="tile"><h3><span class="num">3</span>Pop</h3><p>Hand-crafted: Madonna, Michael Jackson, Beyoncé — producers, charts, pop culture icons.</p></div>
+      <div class="tile"><h3><span class="num">4</span>Hip-Hop</h3><p>2Pac, The Notorious B.I.G., Eminem, Drake — beefs, beats, legacy.</p></div>
+      <div class="tile"><h3><span class="num">5</span>Electronic</h3><p>Kraftwerk, Daft Punk, Aphex Twin — synths, drum machines, dancefloors.</p></div>
+      <div class="tile"><h3><span class="num">6</span>Jazz</h3><p>Miles Davis, John Coltrane, Louis Armstrong — swing, bebop, fusion.</p></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Eight game modes</h2>
+    <div class="grid">
+      <div class="tile"><h3><span class="num">1</span>Classic</h3><p>15 questions, no timer.</p></div>
+      <div class="tile"><h3><span class="num">2</span>Time attack</h3><p>15 seconds per question.</p></div>
+      <div class="tile"><h3><span class="num">3</span>All-in</h3><p>Your bank doubles with every correct answer — cash out in time.</p></div>
+      <div class="tile"><h3><span class="num">4</span>Journey</h3><p>A 30-level campaign with 90 stars.</p></div>
+      <div class="tile"><h3><span class="num">5</span>Perfect</h3><p>One life for the whole run.</p></div>
+      <div class="tile"><h3><span class="num">6</span>Survival</h3><p>3 lives and 10 seconds per question.</p></div>
+      <div class="tile"><h3><span class="num">7</span>Daily challenge</h3><p>Same questions for everyone, one attempt per day.</p></div>
+      <div class="tile"><h3><span class="num">8</span>Duel</h3><p>Two players on one device or against a bot, first to 7 points.</p></div>
+    </div>
+    <p style="margin-top:14px">Pick your difficulty: adaptive Mix or Easy / Medium / Hard / Expert. The Duel bots — <strong>Turtle, Owl and Falcon</strong> — play at different speeds and accuracy.</p>
+  </div>
+  <div class="card">
+    <h2>What else is inside</h2>
+    <p><strong>Wheel of fortune</strong> — one free spin per day: points, a ×2 multiplier, daily-streak protection.</p>
+    <p><strong>56 achievements</strong> with progress bars, <strong>combos</strong> with a multiplier up to ×2, <strong>7 ranks</strong> from Player to Legend, detailed stats and game history.</p>
+    <p><strong>Hints</strong> — 50/50, timer freeze and phone-a-friend: one of each per run. <strong>Mistakes review</strong> — revisit your wrong answers after every game.</p>
+  </div>
+  <div class="card">
+    <h2>For parents and teachers</h2>
+    <p>Questions are built from <strong>facts, not opinions</strong>: release date, album, instrument, record, creation story. The four-option format trains both knowledge and elimination logic. Everything works offline — on a commute, in a queue, between classes. The genre filter lets you focus on a specific musical direction.</p>
+  </div>
+  <div class="card">
+    <h2>Other Quiz Master editions</h2>
+    <p>The app has sister editions sharing the same engine with their own content:</p>
+    <p>
+      <strong>Quiz Master</strong> (classic) · <strong>Animals</strong> · <strong>Famous People</strong> · <strong>Inventions &amp; Technology</strong> · <strong>Movies &amp; Series</strong>
+    </p>
+    <p>All editions are on Google Play — search for "ABVSoft".</p>
+  </div>
+  <div class="card">
+    <h2>Contacts and documents</h2>
+    <p>Questions, ideas for new topics or a found mistake — write to: <strong>abvsoft.apps@gmail.com</strong>.</p>
+    <p><a href="https://sanek110690.github.io/quiz-master-music-privacy-policy/">Privacy Policy</a></p>
+  </div>
+</div>
+</main><footer><span id="footerText"></span></footer></div>
+<script>
+const STORAGE_KEY='quizMasterMusicAboutLanguage';
+function setLanguage(language){const selected=language==='ru'?'ru':'en';document.documentElement.lang=selected;document.querySelectorAll('.lang').forEach(el=>el.classList.toggle('active',el.id===selected));document.getElementById('ruBtn').classList.toggle('active',selected==='ru');document.getElementById('enBtn').classList.toggle('active',selected==='en');document.getElementById('footerText').textContent=selected==='ru'?'© 2026 ABVSoft. Все права защищены.':'© 2026 ABVSoft. All rights reserved.';try{localStorage.setItem(STORAGE_KEY,selected)}catch(_){}}
+function getInitialLanguage(){try{const saved=localStorage.getItem(STORAGE_KEY);if(saved==='ru'||saved==='en')return saved}catch(_){}return navigator.language&&navigator.language.toLowerCase().startsWith('ru')?'ru':'en'}setLanguage(getInitialLanguage());
+</script></body></html>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 1. Верхняя центральная грань (яркая) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7,3 L17,3 L12,9 Z" />
+
+    <!-- 2. Левая верхняя грань (светлая) -->
+    <path
+        android:fillColor="#E0FFFFFF"
+        android:pathData="M7,3 L12,9 L3,9 Z" />
+
+    <!-- 3. Правая верхняя грань (светлая) -->
+    <path
+        android:fillColor="#E0FFFFFF"
+        android:pathData="M17,3 L21,9 L12,9 Z" />
+
+    <!-- 4. Левая нижняя грань (средняя) -->
+    <path
+        android:fillColor="#B0FFFFFF"
+        android:pathData="M3,9 L12,9 L12,21 Z" />
+
+    <!-- 5. Правая нижняя грань (яркая) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M21,9 L12,9 L12,21 Z" />
+
+    <!-- 6. Контур бриллианта (обводка для чёткости) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="0.8"
+        android:pathData="M3,9 L7,3 L17,3 L21,9 L12,21 Z" />
+
+</vector>

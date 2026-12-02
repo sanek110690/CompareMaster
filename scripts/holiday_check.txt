@@ -1,0 +1,62 @@
+
+=== RU === 440 total questions
+London-related: 4
+  h064: ci=2 correct="Лондон"
+    text: Где напечатали первую коммерческую рождественскую открытку?
+    opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+  h417: ci=0 correct="В Рио-де-Жанейро"
+    text: В каком городе ставят гигантскую плавучую ёлку?
+    opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  h421: ci=1 correct="Норвегия"
+    text: Какая страна дарит Лондону рождественскую ель?
+    opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+  h433: ci=0 correct="Сиднейский"
+    text: Какой новогодний салют смотрит весь мир?
+    opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  MISMATCH h040: ci=0 correct="Сириус" but expl has "Полярная"
+  MISMATCH h117: ci=3 correct="Гуляш" but expl has "Бейгли"
+  MISMATCH h152: ci=3 correct="500 000" but expl has "50 000"
+  MISMATCH h160: ci=3 correct="Капюшон" but expl has "Шпиль"
+  MISMATCH h247: ci=2 correct="1 января" but expl has "31 декабря"
+  MISMATCH h307: ci=3 correct="Краснодар" but expl has "Мурманск"
+  MISMATCH h308: ci=2 correct="Калахари" but expl has "Гоби"
+  MISMATCH h320: ci=3 correct="Синай" but expl has "Ямал"
+  MISMATCH h324: ci=3 correct="Метель" but expl has "Снегурочка"
+  MISMATCH h359: ci=2 correct="Григорий XIII" but expl has "Франциск Ассизский"
+  MISMATCH h366: ci=1 correct="Сёрфинг" but expl has "Тюбинг"
+  MISMATCH h378: ci=1 correct="Снорклинг" but expl has "Моржевание"
+Explanation mentions wrong option: 12
+Broken year questions: 0
+
+=== EN === 440 total questions
+London-related: 4
+  h064: ci=2 correct="London"
+    text: Where was the first commercial Christmas card printed?
+    opts: ['Paris', 'Vienna', 'London', 'Boston']
+  h417: ci=0 correct="Rio de Janeiro"
+    text: Which city floats a giant Christmas tree on a lake?
+    opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  h421: ci=1 correct="Norway"
+    text: Which country gives London its Christmas tree?
+    opts: ['France', 'Norway', 'The USA', 'Sweden']
+  h433: ci=0 correct="Sydney"
+    text: Which New Year fireworks does the whole world watch?
+    opts: ['Sydney', 'London', 'Moscow', 'New York']
+  MISMATCH h040: ci=0 correct="Sirius" but expl has "Polaris"
+  MISMATCH h063: ci=0 correct="Dickens" but expl has "Gogol"
+  MISMATCH h117: ci=3 correct="Goulash" but expl has "Bejgli"
+  MISMATCH h152: ci=3 correct="500,000" but expl has "50,000"
+  MISMATCH h174: ci=1 correct="Thanksgiving" but expl has "Christmas"
+  MISMATCH h247: ci=2 correct="January 1" but expl has "December 31"
+  MISMATCH h248: ci=3 correct="Friday" but expl has "Wednesday"
+  MISMATCH h251: ci=2 correct="The night of January 13–14" but expl has "January 1"
+  MISMATCH h288: ci=3 correct="Astronomy" but expl has "Meteorology"
+  MISMATCH h307: ci=3 correct="Krasnodar" but expl has "Murmansk"
+  MISMATCH h308: ci=2 correct="The Kalahari" but expl has "The Gobi"
+  MISMATCH h320: ci=3 correct="Sinai" but expl has "Yamal"
+  MISMATCH h324: ci=3 correct="A blizzard" but expl has "Snegurochka"
+  MISMATCH h359: ci=2 correct="Gregory XIII" but expl has "Francis of Assisi"
+  MISMATCH h366: ci=1 correct="Surfing" but expl has "Tubing"
+Explanation mentions wrong option: 16
+Broken year questions: 0
+Questions with Cyrillic: 0

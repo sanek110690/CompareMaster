@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Детское приложение: Yandex Ads вызовет setAgeRestricted(true).
+         Флаг переопределяется в flavor'е через одноимённый res/values/bools.xml. -->
+    <bool name="age_restricted">false</bool>
+
+    <!-- Дизайн-профиль: false — нео-брутализм (обводки, плоские offset-тени).
+         true — «мягкий» экспериментальный профиль (см. animals). -->
+    <bool name="ui_soft_design">false</bool>
+
+    <!-- Селектор жанров на главной и в настройках (только music).
+         Другие издания наследуют false из main. -->
+    <bool name="show_genre_selector">false</bool>
+</resources>

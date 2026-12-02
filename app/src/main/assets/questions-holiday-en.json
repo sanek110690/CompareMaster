@@ -1,0 +1,5728 @@
+{
+ "packId": "quiz-holiday-en-v1",
+ "name": "Holiday Quiz",
+ "version": 1,
+ "language": "en",
+ "questions": [
+  {
+   "id": "h001",
+   "text": "How many times do the Kremlin chimes strike at midnight?",
+   "options": [
+    "6",
+    "9",
+    "12",
+    "24"
+   ],
+   "correctIndex": 2,
+   "explanation": "Midnight is the twelfth hour — the chimes strike twelve times.",
+   "difficulty": 1
+  },
+  {
+   "id": "h002",
+   "text": "What color is Santa Claus's traditional hat?",
+   "options": [
+    "Green",
+    "Red",
+    "Blue",
+    "White"
+   ],
+   "correctIndex": 1,
+   "explanation": "Santa's red-and-white look became standard in the 19th century.",
+   "difficulty": 1
+  },
+  {
+   "id": "h003",
+   "text": "How many arms does a snowflake have?",
+   "options": [
+    "Five",
+    "Seven",
+    "Six",
+    "Eight"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ice crystals always grow with sixfold symmetry.",
+   "difficulty": 1
+  },
+  {
+   "id": "h004",
+   "text": "What is the name of Ded Moroz's granddaughter in Russia?",
+   "options": [
+    "Marfusha",
+    "Vasilisa",
+    "Aksinya",
+    "Snegurochka"
+   ],
+   "correctIndex": 3,
+   "explanation": "Snegurochka has accompanied Ded Moroz since the 1930s.",
+   "difficulty": 1
+  },
+  {
+   "id": "h005",
+   "text": "What tree do families decorate for the New Year?",
+   "options": [
+    "A fir tree",
+    "An oak",
+    "A maple",
+    "A willow"
+   ],
+   "correctIndex": 0,
+   "explanation": "The decorated tree tradition began in 16th-century Germany.",
+   "difficulty": 1
+  },
+  {
+   "id": "h006",
+   "text": "What color is the reindeer Rudolph's nose?",
+   "options": [
+    "Blue",
+    "Red",
+    "Green",
+    "Yellow"
+   ],
+   "correctIndex": 1,
+   "explanation": "Rudolph and his glowing nose first appeared in 1939.",
+   "difficulty": 1
+  },
+  {
+   "id": "h007",
+   "text": "What do people build out of snow in the yard?",
+   "options": [
+    "A sandpit",
+    "A birdhouse",
+    "A snowman",
+    "A raft"
+   ],
+   "correctIndex": 2,
+   "explanation": "Three stacked snowballs make the classic snowman.",
+   "difficulty": 1
+  },
+  {
+   "id": "h008",
+   "text": "What do children look for under the tree on New Year's Eve?",
+   "options": [
+    "Keys",
+    "Presents",
+    "Mushrooms",
+    "Letters"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ded Moroz leaves presents under the tree while everyone sleeps.",
+   "difficulty": 1
+  },
+  {
+   "id": "h009",
+   "text": "How many days are there in December?",
+   "options": [
+    "30",
+    "28",
+    "33",
+    "31"
+   ],
+   "correctIndex": 3,
+   "explanation": "December closes the year with 31 days.",
+   "difficulty": 1
+  },
+  {
+   "id": "h010",
+   "text": "What twinkles with colored lights on the tree?",
+   "options": [
+    "A tablecloth",
+    "A curtain",
+    "String lights",
+    "A rug"
+   ],
+   "correctIndex": 2,
+   "explanation": "Early tree lights were candles; today they are LEDs.",
+   "difficulty": 1
+  },
+  {
+   "id": "h011",
+   "text": "Which country invented the advent calendar?",
+   "options": [
+    "Switzerland",
+    "Germany",
+    "Finland",
+    "Norway"
+   ],
+   "correctIndex": 1,
+   "explanation": "Calendars with little doors appeared in Germany around 1908.",
+   "difficulty": 2
+  },
+  {
+   "id": "h012",
+   "text": "What do long New Year noodles symbolize in Japan?",
+   "options": [
+    "Wealth",
+    "Friendship",
+    "A long life",
+    "Luck"
+   ],
+   "correctIndex": 2,
+   "explanation": "Long unbroken noodles carry a wish of longevity.",
+   "difficulty": 2
+  },
+  {
+   "id": "h013",
+   "text": "How many reindeer pulled Santa's sleigh in the 1823 poem?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "correctIndex": 1,
+   "explanation": "Eight reindeer — Rudolph became the ninth only in 1939.",
+   "difficulty": 2
+  },
+  {
+   "id": "h014",
+   "text": "Which fruit is smashed on the doorstep in Greece for luck?",
+   "options": [
+    "An apple",
+    "An orange",
+    "A pomegranate",
+    "A tangerine"
+   ],
+   "correctIndex": 2,
+   "explanation": "More seeds on the doorstep, luckier the coming year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h015",
+   "text": "Which plant do people kiss under at Christmas?",
+   "options": [
+    "Mistletoe",
+    "Holly",
+    "Ivy",
+    "Fern"
+   ],
+   "correctIndex": 0,
+   "explanation": "Kissing under the mistletoe comes from Scandinavia.",
+   "difficulty": 2
+  },
+  {
+   "id": "h016",
+   "text": "How many grapes do Spaniards eat as the clock strikes twelve?",
+   "options": [
+    "7",
+    "9",
+    "12",
+    "15"
+   ],
+   "correctIndex": 2,
+   "explanation": "One grape per chime — twelve for luck all year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h017",
+   "text": "What is traditionally hidden in a British Christmas pudding?",
+   "options": [
+    "A button",
+    "A coin",
+    "A pencil",
+    "A key"
+   ],
+   "correctIndex": 1,
+   "explanation": "Whoever finds the coin in their slice gets luck.",
+   "difficulty": 2
+  },
+  {
+   "id": "h018",
+   "text": "Which country celebrates the New Year in April with water fights?",
+   "options": [
+    "Thailand",
+    "Nepal",
+    "Indonesia",
+    "Vietnam"
+   ],
+   "correctIndex": 0,
+   "explanation": "Songkran in Thailand drenches everyone for the new year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h019",
+   "text": "Who brings gifts to Italian children at Christmas?",
+   "options": [
+    "Père Noël",
+    "Santa Claus",
+    "Joulupukki",
+    "Befana"
+   ],
+   "correctIndex": 3,
+   "explanation": "Befana, a kind witch on a broom, visits on January 6.",
+   "difficulty": 2
+  },
+  {
+   "id": "h020",
+   "text": "What do American children leave out for Santa on Christmas Eve?",
+   "options": [
+    "Milk",
+    "Coffee",
+    "Tea",
+    "Cocoa"
+   ],
+   "correctIndex": 0,
+   "explanation": "Milk and cookies are the classic treat for Santa.",
+   "difficulty": 2
+  },
+  {
+   "id": "h021",
+   "text": "In which country do people burn effigies of the old year?",
+   "options": [
+    "Peru",
+    "Ecuador",
+    "Chile",
+    "Mexico"
+   ],
+   "correctIndex": 1,
+   "explanation": "The 'Año Viejo' effigy burns in Ecuador on New Year's Eve.",
+   "difficulty": 3
+  },
+  {
+   "id": "h022",
+   "text": "What do Danes throw at their friends' doors on New Year's Eve?",
+   "options": [
+    "Old plates",
+    "Coins",
+    "Rice",
+    "Flower petals"
+   ],
+   "correctIndex": 0,
+   "explanation": "Broken dishes at the door mean friendship and luck.",
+   "difficulty": 3
+  },
+  {
+   "id": "h023",
+   "text": "Which country greets the New Year before anyone else?",
+   "options": [
+    "New Zealand",
+    "Australia",
+    "Kiribati",
+    "Japan"
+   ],
+   "correctIndex": 2,
+   "explanation": "Kiribati lives at UTC+14 — first on the planet.",
+   "difficulty": 3
+  },
+  {
+   "id": "h024",
+   "text": "What do the 108 bell chimes at midnight mean in Japan?",
+   "options": [
+    "Calling ancestors",
+    "The start of spring",
+    "An hour of silence",
+    "Cleansing desires"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each chime purifies one of the 108 earthly desires.",
+   "difficulty": 3
+  },
+  {
+   "id": "h025",
+   "text": "How many gifts are given in total in \"The Twelve Days of Christmas\"?",
+   "options": [
+    "78",
+    "364",
+    "144",
+    "212"
+   ],
+   "correctIndex": 1,
+   "explanation": "Gifts repeat verse after verse — 364 in all.",
+   "difficulty": 3
+  },
+  {
+   "id": "h026",
+   "text": "Who wrote the novella \"A Christmas Carol\"?",
+   "options": [
+    "Alexandre Dumas",
+    "Nikolai Gogol",
+    "Charles Dickens",
+    "Theodore Dreiser"
+   ],
+   "correctIndex": 2,
+   "explanation": "Charles Dickens, 1843 — the story of Ebenezer Scrooge.",
+   "difficulty": 3
+  },
+  {
+   "id": "h027",
+   "text": "What do people gift in red envelopes in China?",
+   "options": [
+    "Money",
+    "Tea",
+    "Tickets",
+    "Books"
+   ],
+   "correctIndex": 0,
+   "explanation": "Red wards off misfortune; hongbao hold lucky money.",
+   "difficulty": 3
+  },
+  {
+   "id": "h028",
+   "text": "How many dishes are on a traditional Polish Christmas table?",
+   "options": [
+    "7",
+    "9",
+    "13",
+    "12"
+   ],
+   "correctIndex": 3,
+   "explanation": "Twelve dishes for twelve months of good luck.",
+   "difficulty": 3
+  },
+  {
+   "id": "h029",
+   "text": "What is the shortest day of the year called?",
+   "options": [
+    "The polar night",
+    "An equinox",
+    "Ice drift",
+    "The winter solstice"
+   ],
+   "correctIndex": 3,
+   "explanation": "Around December 21 the Sun is at its lowest.",
+   "difficulty": 3
+  },
+  {
+   "id": "h030",
+   "text": "What do the Japanese call the first sunrise of the new year?",
+   "options": [
+    "Hanami",
+    "Hatsuhinode",
+    "Omikuji",
+    "Tsukimi"
+   ],
+   "correctIndex": 1,
+   "explanation": "Hatsuhinode is greeted from hills and seashores.",
+   "difficulty": 3
+  },
+  {
+   "id": "h031",
+   "text": "In what year was the Gregorian calendar introduced?",
+   "options": [
+    "1582",
+    "1752",
+    "1918",
+    "1066"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pope Gregory XIII introduced it in 1582.",
+   "difficulty": 4
+  },
+  {
+   "id": "h032",
+   "text": "How many days vanished when the Gregorian calendar was adopted?",
+   "options": [
+    "11",
+    "10",
+    "12",
+    "14"
+   ],
+   "correctIndex": 1,
+   "explanation": "October 4, 1582 was followed by October 15.",
+   "difficulty": 4
+  },
+  {
+   "id": "h033",
+   "text": "In what year was a tree first lit with electric lights?",
+   "options": [
+    "1822",
+    "1902",
+    "1882",
+    "1932"
+   ],
+   "correctIndex": 2,
+   "explanation": "Edward Johnson, Edison's partner, lit a tree in 1882.",
+   "difficulty": 4
+  },
+  {
+   "id": "h034",
+   "text": "In which modern country did Saint Nicholas serve as a bishop?",
+   "options": [
+    "Greece",
+    "Italy",
+    "Egypt",
+    "Turkey"
+   ],
+   "correctIndex": 3,
+   "explanation": "Saint Nicholas was bishop of Myra in southern Turkey.",
+   "difficulty": 4
+  },
+  {
+   "id": "h035",
+   "text": "The Spanish name for Christmas, \"Navidad\", comes from a word meaning…",
+   "options": [
+    "Winter",
+    "A gift",
+    "Snow",
+    "Birth"
+   ],
+   "correctIndex": 3,
+   "explanation": "Natividad means birth — the birth of Christ.",
+   "difficulty": 4
+  },
+  {
+   "id": "h036",
+   "text": "Why does seawater freeze below 0 °C?",
+   "options": [
+    "Because of salt",
+    "Because of waves",
+    "Because of pressure",
+    "Because of currents"
+   ],
+   "correctIndex": 0,
+   "explanation": "Salt lowers the freezing point — about −2 °C on average.",
+   "difficulty": 4
+  },
+  {
+   "id": "h037",
+   "text": "What traditionally replaced the Christmas tree in Ukraine?",
+   "options": [
+    "A wheat sheaf — the didukh",
+    "A palm branch",
+    "Spruce branches",
+    "An olive branch"
+   ],
+   "correctIndex": 0,
+   "explanation": "The didukh, a wheat sheaf, honored the harvest spirit.",
+   "difficulty": 4
+  },
+  {
+   "id": "h038",
+   "text": "How many days does Hanukkah last?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "8"
+   ],
+   "correctIndex": 3,
+   "explanation": "Eight days honor the oil miracle in the Temple.",
+   "difficulty": 4
+  },
+  {
+   "id": "h039",
+   "text": "Which US city hosts the famous Rose Parade on New Year's Day?",
+   "options": [
+    "Chicago",
+    "Dallas",
+    "Boston",
+    "Pasadena"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Rose Parade has rolled in Pasadena since 1890.",
+   "difficulty": 4
+  },
+  {
+   "id": "h040",
+   "text": "Which star shines the brightest in the winter sky?",
+   "options": [
+    "Sirius",
+    "Polaris",
+    "Vega",
+    "Betelgeuse"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sirius is the brightest star; Polaris ranks near 50th.",
+   "difficulty": 4
+  },
+  {
+   "id": "h041",
+   "text": "What do the French call their gift-bringer?",
+   "options": [
+    "Joulupukki",
+    "Père Noël",
+    "Befana",
+    "Sinterklaas"
+   ],
+   "correctIndex": 1,
+   "explanation": "Père Noël means 'Christmas Father' in French.",
+   "difficulty": 1
+  },
+  {
+   "id": "h042",
+   "text": "In which country does Joulupukki live?",
+   "options": [
+    "Sweden",
+    "Denmark",
+    "Finland",
+    "Iceland"
+   ],
+   "correctIndex": 2,
+   "explanation": "Joulupukki is the Finnish Santa of Rovaniemi.",
+   "difficulty": 1
+  },
+  {
+   "id": "h043",
+   "text": "What do the British call their Christmas gift-bringer?",
+   "options": [
+    "Father Christmas",
+    "Jack Frost",
+    "Krampus",
+    "Grinch"
+   ],
+   "correctIndex": 0,
+   "explanation": "Father Christmas is the classic British gift-bringer.",
+   "difficulty": 1
+  },
+  {
+   "id": "h044",
+   "text": "What service reads letters to Ded Moroz all year round?",
+   "options": [
+    "A train station",
+    "A museum",
+    "A library",
+    "Ded Moroz's post office"
+   ],
+   "correctIndex": 3,
+   "explanation": "Ded Moroz post office in Veliky Ustyug reads letters all year.",
+   "difficulty": 1
+  },
+  {
+   "id": "h045",
+   "text": "Who brings gifts to Spanish children on January 6?",
+   "options": [
+    "Befana",
+    "The Three Kings",
+    "Joulupukki",
+    "Sinterklaas"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Three Kings deliver gifts on Epiphany, January 6.",
+   "difficulty": 1
+  },
+  {
+   "id": "h046",
+   "text": "Who helps Santa make presents at the North Pole?",
+   "options": [
+    "Gnomes",
+    "Trolls",
+    "Elves",
+    "Fairies"
+   ],
+   "correctIndex": 2,
+   "explanation": "Toy-making elves are the classic Santa helpers.",
+   "difficulty": 1
+  },
+  {
+   "id": "h047",
+   "text": "How does Santa enter homes in the legend?",
+   "options": [
+    "Through a window",
+    "Through the door",
+    "Down the chimney",
+    "From the balcony"
+   ],
+   "correctIndex": 2,
+   "explanation": "Santa slips down the chimney while children sleep.",
+   "difficulty": 1
+  },
+  {
+   "id": "h048",
+   "text": "What does the Italian Befana fly on?",
+   "options": [
+    "A plane",
+    "A sleigh",
+    "A bicycle",
+    "A broom"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Befana witch rides a broom to visit children.",
+   "difficulty": 1
+  },
+  {
+   "id": "h049",
+   "text": "In which country is Santa known as Sinterklaas?",
+   "options": [
+    "Netherlands",
+    "Germany",
+    "Poland",
+    "Czechia"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sinterklaas is the Dutch ancestor of American Santa.",
+   "difficulty": 1
+  },
+  {
+   "id": "h050",
+   "text": "What is hung on the front door at Christmas?",
+   "options": [
+    "A boot",
+    "A Christmas wreath",
+    "A bell",
+    "A lantern"
+   ],
+   "correctIndex": 1,
+   "explanation": "An evergreen wreath is the classic door decoration.",
+   "difficulty": 1
+  },
+  {
+   "id": "h051",
+   "text": "Where does the Belarusian Ded Moroz live?",
+   "options": [
+    "Braslav Lakes",
+    "Mir Castle",
+    "Belovezhskaya Pushcha",
+    "Brest Fortress"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Belarusian Ded Moroz resides in Belovezhskaya Pushcha.",
+   "difficulty": 2
+  },
+  {
+   "id": "h052",
+   "text": "How many Yule Lads visit Icelandic children?",
+   "options": [
+    "3",
+    "7",
+    "13",
+    "21"
+   ],
+   "correctIndex": 0,
+   "explanation": "Thirteen Yule Lads arrive one by one over 13 nights.",
+   "difficulty": 2
+  },
+  {
+   "id": "h053",
+   "text": "When does Saint Nicholas fill boots in Germany?",
+   "options": [
+    "December 1",
+    "December 25",
+    "December 31",
+    "December 6"
+   ],
+   "correctIndex": 3,
+   "explanation": "Nikolaus fills boots on the night of December 6.",
+   "difficulty": 2
+  },
+  {
+   "id": "h054",
+   "text": "What is the Kazakh New Year grandfather called?",
+   "options": [
+    "Korbobo",
+    "Ayaz-Ata",
+    "Père Noël",
+    "Joulupukki"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ayaz-Ata means 'Frost Grandfather' in Kazakh.",
+   "difficulty": 2
+  },
+  {
+   "id": "h055",
+   "text": "What is the Turkish Santa Claus called?",
+   "options": [
+    "Befana",
+    "Sinterklaas",
+    "Noel Baba",
+    "Viejo"
+   ],
+   "correctIndex": 2,
+   "explanation": "Noel Baba is Turkey's Christmas grandfather.",
+   "difficulty": 2
+  },
+  {
+   "id": "h056",
+   "text": "Who is the horned companion of Saint Nicholas in the Alps?",
+   "options": [
+    "Krampus",
+    "Grinch",
+    "Joulupukki",
+    "Tonttu"
+   ],
+   "correctIndex": 0,
+   "explanation": "Krampus scares naughty children in Alpine folklore.",
+   "difficulty": 2
+  },
+  {
+   "id": "h057",
+   "text": "In which country does the Christ Child bring the gifts?",
+   "options": [
+    "Italy",
+    "Spain",
+    "Portugal",
+    "Germany"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Christkind — the Christ Child — brings gifts in Germany.",
+   "difficulty": 2
+  },
+  {
+   "id": "h058",
+   "text": "What is the Swedish Christmas gnome called?",
+   "options": [
+    "Julemanden",
+    "Jultomten",
+    "Joulupukki",
+    "Père Noël"
+   ],
+   "correctIndex": 1,
+   "explanation": "Jultomten is Sweden's Christmas gift-gnome.",
+   "difficulty": 2
+  },
+  {
+   "id": "h059",
+   "text": "What is a tonttu in Finnish folklore?",
+   "options": [
+    "A reindeer",
+    "A snowman",
+    "A household elf",
+    "A candle"
+   ],
+   "correctIndex": 2,
+   "explanation": "Tonttu elves guard the home and help Joulupukki.",
+   "difficulty": 2
+  },
+  {
+   "id": "h060",
+   "text": "Who are the 'Viejitos' of Mexican fiestas?",
+   "options": [
+    "Dancing old men",
+    "Reindeer",
+    "Elves",
+    "The Magi"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Viejitos are comic old-man dancers at Mexican fiestas.",
+   "difficulty": 2
+  },
+  {
+   "id": "h061",
+   "text": "Which Santa theme park sits underground near Rovaniemi?",
+   "options": [
+    "Disneyland",
+    "Santa Park",
+    "Legoland",
+    "Tivoli"
+   ],
+   "correctIndex": 1,
+   "explanation": "Santa Park is an underground theme park near Rovaniemi.",
+   "difficulty": 3
+  },
+  {
+   "id": "h062",
+   "text": "Which tradition gave American Santa his name?",
+   "options": [
+    "German",
+    "English",
+    "Dutch",
+    "Spanish"
+   ],
+   "correctIndex": 2,
+   "explanation": "Dutch settlers brought Sinterklaas to New Amsterdam.",
+   "difficulty": 3
+  },
+  {
+   "id": "h063",
+   "text": "Who wrote the novella 'The Night Before Christmas' about devils and witches?",
+   "options": [
+    "Dickens",
+    "Pushkin",
+    "Gogol",
+    "Andersen"
+   ],
+   "correctIndex": 2,
+   "explanation": "Nikolai Gogol included it in 'Evenings on a Farm Near Dikanka'.",
+   "difficulty": 3
+  },
+  {
+   "id": "h064",
+   "text": "Where was the first commercial Christmas card printed?",
+   "options": [
+    "Paris",
+    "Vienna",
+    "London",
+    "Boston"
+   ],
+   "correctIndex": 2,
+   "explanation": "The first Christmas card was printed in London in 1843.",
+   "difficulty": 3
+  },
+  {
+   "id": "h065",
+   "text": "Who drew the modern Santa for Harper's Weekly?",
+   "options": [
+    "Walt Disney",
+    "Thomas Nast",
+    "Norman Rockwell",
+    "Andy Warhol"
+   ],
+   "correctIndex": 1,
+   "explanation": "Thomas Nast drew Santa for Harper's Weekly from the 1860s.",
+   "difficulty": 3
+  },
+  {
+   "id": "h066",
+   "text": "When did Coca-Cola commission its famous Santa art?",
+   "options": [
+    "1901",
+    "1955",
+    "1931",
+    "1980"
+   ],
+   "correctIndex": 2,
+   "explanation": "Haddon Sundblom painted Santa for Coca-Cola in 1931.",
+   "difficulty": 3
+  },
+  {
+   "id": "h067",
+   "text": "Which Canadian city hosts an ice hotel each winter?",
+   "options": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Quebec City"
+   ],
+   "correctIndex": 3,
+   "explanation": "Hôtel de Glace is rebuilt from ice near Quebec City.",
+   "difficulty": 3
+  },
+  {
+   "id": "h068",
+   "text": "What does NORAD 'track' on Christmas Eve?",
+   "options": [
+    "Santa's flight",
+    "Polar lights",
+    "Meteors",
+    "Ships at sea"
+   ],
+   "correctIndex": 0,
+   "explanation": "Since 1955 NORAD has 'tracked' Santa's flight.",
+   "difficulty": 3
+  },
+  {
+   "id": "h069",
+   "text": "What is Ded Moroz's estate in Veliky Ustyug called?",
+   "options": [
+    "Usadba",
+    "Izba",
+    "Votchina",
+    "Khoromy"
+   ],
+   "correctIndex": 2,
+   "explanation": "The 'Votchina of Ded Moroz' opened in Veliky Ustyug in 1999.",
+   "difficulty": 3
+  },
+  {
+   "id": "h070",
+   "text": "Where do Finns say Santa Claus lives?",
+   "options": [
+    "Helsinki",
+    "Korvatunturi",
+    "Turku",
+    "Tampere"
+   ],
+   "correctIndex": 1,
+   "explanation": "Finns place Santa's home on the Korvatunturi fell.",
+   "difficulty": 3
+  },
+  {
+   "id": "h071",
+   "text": "When was the poem 'A Visit from St. Nicholas' published?",
+   "options": [
+    "1793",
+    "1843",
+    "1863",
+    "1823"
+   ],
+   "correctIndex": 3,
+   "explanation": "The famous poem appeared in print in 1823.",
+   "difficulty": 4
+  },
+  {
+   "id": "h072",
+   "text": "Who wrote the play 'The Snow Maiden'?",
+   "options": [
+    "Ostrovsky",
+    "Zhukovsky",
+    "Odoevsky",
+    "Aksakov"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ostrovsky wrote the play; Rimsky-Korsakov made the opera.",
+   "difficulty": 4
+  },
+  {
+   "id": "h073",
+   "text": "What does 'Joulupukki' literally mean in Finnish?",
+   "options": [
+    "Forest elder",
+    "Winter man",
+    "Gift elf",
+    "Yule Goat"
+   ],
+   "correctIndex": 3,
+   "explanation": "Joulupukki means 'Yule Goat', a nod to old Yule spirits.",
+   "difficulty": 4
+  },
+  {
+   "id": "h074",
+   "text": "Which newspaper published 'Yes, Virginia, there is a Santa Claus'?",
+   "options": [
+    "New York Sun",
+    "New York Times",
+    "Washington Post",
+    "Chicago Tribune"
+   ],
+   "correctIndex": 0,
+   "explanation": "Francis Church answered Virginia in the New York Sun, 1897.",
+   "difficulty": 4
+  },
+  {
+   "id": "h075",
+   "text": "In what year did the USSR bring back the New Year tree?",
+   "options": [
+    "1917",
+    "1925",
+    "1935",
+    "1945"
+   ],
+   "correctIndex": 2,
+   "explanation": "In 1935 the tree returned — as a New Year, not church, feast.",
+   "difficulty": 4
+  },
+  {
+   "id": "h076",
+   "text": "Which Alaskan town answers letters addressed to Santa?",
+   "options": [
+    "Fairbanks",
+    "North Pole",
+    "Anchorage",
+    "Juneau"
+   ],
+   "correctIndex": 1,
+   "explanation": "North Pole, Alaska embraces its Santa-themed name.",
+   "difficulty": 4
+  },
+  {
+   "id": "h077",
+   "text": "Which country issued the first Christmas postage stamp?",
+   "options": [
+    "Canada",
+    "Great Britain",
+    "USA",
+    "Australia"
+   ],
+   "correctIndex": 0,
+   "explanation": "Canada printed the first Christmas stamp in 1898.",
+   "difficulty": 4
+  },
+  {
+   "id": "h078",
+   "text": "What does the name 'Nicholas' mean in Greek?",
+   "options": [
+    "Gift-giver",
+    "Children protector",
+    "Light of the world",
+    "People victor"
+   ],
+   "correctIndex": 3,
+   "explanation": "Nikē means victory, laos means people.",
+   "difficulty": 4
+  },
+  {
+   "id": "h079",
+   "text": "In which country does the giant Yule Cat scare lazy folk?",
+   "options": [
+    "Norway",
+    "Denmark",
+    "Finland",
+    "Iceland"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Yule Cat targets those without new clothes.",
+   "difficulty": 4
+  },
+  {
+   "id": "h080",
+   "text": "When did the ballet 'The Nutcracker' premiere?",
+   "options": [
+    "1842",
+    "1892",
+    "1862",
+    "1912"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tchaikovsky's 'The Nutcracker' premiered in 1892.",
+   "difficulty": 4
+  },
+  {
+   "id": "h081",
+   "text": "Which salad stars on the Russian New Year table?",
+   "options": [
+    "Olivier",
+    "Vinaigrette",
+    "Caesar",
+    "Crab salad"
+   ],
+   "correctIndex": 0,
+   "explanation": "Chef Lucien Olivier invented the salad in 1860s Moscow.",
+   "difficulty": 1
+  },
+  {
+   "id": "h082",
+   "text": "Which citrus is a symbol of the Russian New Year?",
+   "options": [
+    "Lemon",
+    "Orange",
+    "Tangerine",
+    "Grapefruit"
+   ],
+   "correctIndex": 2,
+   "explanation": "Tangerines from Abkhazia filled Soviet homes each December.",
+   "difficulty": 1
+  },
+  {
+   "id": "h083",
+   "text": "The gingerbread house appears in which fairy tale?",
+   "options": [
+    "Red Riding Hood",
+    "Three Little Pigs",
+    "Kolobok",
+    "Hansel and Gretel"
+   ],
+   "correctIndex": 3,
+   "explanation": "The witch's gingerbread house comes from the Grimm brothers.",
+   "difficulty": 1
+  },
+  {
+   "id": "h084",
+   "text": "Which Christmas cookie is shaped like a little person?",
+   "options": [
+    "A gingerbread man",
+    "A marshmallow",
+    "An eclair",
+    "A meringue"
+   ],
+   "correctIndex": 1,
+   "explanation": "Gingerbread men are a Christmas classic across Europe.",
+   "difficulty": 1
+  },
+  {
+   "id": "h085",
+   "text": "Which beetroot soup opens the Polish Christmas Eve?",
+   "options": [
+    "Barszcz",
+    "Ciorba",
+    "Goulash",
+    "Broth"
+   ],
+   "correctIndex": 0,
+   "explanation": "Barszcz with tiny dumplings starts the Polish supper.",
+   "difficulty": 1
+  },
+  {
+   "id": "h086",
+   "text": "What are Italian amaretti cookies made with?",
+   "options": [
+    "With oats",
+    "With almonds",
+    "With rice",
+    "With corn"
+   ],
+   "correctIndex": 1,
+   "explanation": "Amaretti are almond cookies from Italy.",
+   "difficulty": 1
+  },
+  {
+   "id": "h087",
+   "text": "Which hot drink warms you after a winter walk?",
+   "options": [
+    "Compote",
+    "Kissel",
+    "Cocoa",
+    "Berry juice"
+   ],
+   "correctIndex": 2,
+   "explanation": "Cocoa is the cozy classic of winter evenings.",
+   "difficulty": 1
+  },
+  {
+   "id": "h088",
+   "text": "Which dried fruit fills a Christmas cake?",
+   "options": [
+    "Apricots",
+    "Prunes",
+    "Dates",
+    "Raisins"
+   ],
+   "correctIndex": 3,
+   "explanation": "Christmas cake is packed with raisins and candied peel.",
+   "difficulty": 1
+  },
+  {
+   "id": "h089",
+   "text": "Which sauce goes with American Christmas turkey?",
+   "options": [
+    "Tartar",
+    "Cranberry",
+    "Garlic",
+    "Soy"
+   ],
+   "correctIndex": 1,
+   "explanation": "Cranberry sauce is the classic partner of roast turkey.",
+   "difficulty": 1
+  },
+  {
+   "id": "h090",
+   "text": "What is the cane-shaped Christmas candy called?",
+   "options": [
+    "A candy cane",
+    "Toffee",
+    "Fudge",
+    "A lollipop"
+   ],
+   "correctIndex": 0,
+   "explanation": "The candy cane is a mint treat shaped like a shepherd's staff.",
+   "difficulty": 1
+  },
+  {
+   "id": "h091",
+   "text": "What is the French Christmas log dessert called?",
+   "options": [
+    "Macaron",
+    "Profiterole",
+    "Bûche de Noël",
+    "Eclair"
+   ],
+   "correctIndex": 2,
+   "explanation": "Bûche de Noël is a chocolate roll shaped like a yule log.",
+   "difficulty": 2
+  },
+  {
+   "id": "h092",
+   "text": "Which fast-food chain is a Japanese Christmas tradition?",
+   "options": [
+    "Burger King",
+    "KFC",
+    "Subway",
+    "Pizza Hut"
+   ],
+   "correctIndex": 1,
+   "explanation": "Many Japanese families order KFC chicken for Christmas.",
+   "difficulty": 2
+  },
+  {
+   "id": "h093",
+   "text": "What is hidden in Scandinavian Christmas rice pudding?",
+   "options": [
+    "An almond",
+    "A bead",
+    "A bean",
+    "A nail"
+   ],
+   "correctIndex": 0,
+   "explanation": "Find the almond and win luck (or a prize) for the year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h094",
+   "text": "How many dishes are in the 'Feast of the Seven Fishes'?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "correctIndex": 3,
+   "explanation": "Seven fishes mark the Christmas Eve vigil for Italian-Americans.",
+   "difficulty": 2
+  },
+  {
+   "id": "h095",
+   "text": "Which lucky beans do southerners eat on January 1?",
+   "options": [
+    "Chickpeas",
+    "Black-eyed peas",
+    "Kidney beans",
+    "Lentils"
+   ],
+   "correctIndex": 1,
+   "explanation": "Black-eyed peas promise luck in the American South.",
+   "difficulty": 2
+  },
+  {
+   "id": "h096",
+   "text": "What do lentils symbolize on the Italian New Year table?",
+   "options": [
+    "Money",
+    "Health",
+    "Love",
+    "Travel"
+   ],
+   "correctIndex": 2,
+   "explanation": "Lens-shaped lentils look like coins — to a rich year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h097",
+   "text": "Which cake hides a figurine in New Orleans?",
+   "options": [
+    "A king cake",
+    "A yule log",
+    "A stollen",
+    "A panettone"
+   ],
+   "correctIndex": 0,
+   "explanation": "Whoever finds the figurine in the king cake hosts the party.",
+   "difficulty": 2
+  },
+  {
+   "id": "h098",
+   "text": "What is the Dresden Christmas cake with dried fruit called?",
+   "options": [
+    "Strudel",
+    "Baumkuchen",
+    "Lebkuchen",
+    "Stollen"
+   ],
+   "correctIndex": 3,
+   "explanation": "Dresden stollen has been baked for Christmas since the 1400s.",
+   "difficulty": 2
+  },
+  {
+   "id": "h099",
+   "text": "What is kutya on the Christmas table?",
+   "options": [
+    "A meat pie",
+    "A fish soup",
+    "Wheat porridge with poppy and honey",
+    "A pea salad"
+   ],
+   "correctIndex": 2,
+   "explanation": "Kutya — grain, poppy seeds and honey — starts the supper.",
+   "difficulty": 2
+  },
+  {
+   "id": "h100",
+   "text": "For which holiday are potato latkes fried?",
+   "options": [
+    "Passover",
+    "Hanukkah",
+    "Purim",
+    "Rosh Hashanah"
+   ],
+   "correctIndex": 1,
+   "explanation": "Latkes are fried in oil, remembering the oil miracle.",
+   "difficulty": 2
+  },
+  {
+   "id": "h101",
+   "text": "What is hidden in the Greek New Year bread vasilopita?",
+   "options": [
+    "A button",
+    "A coin",
+    "A bean",
+    "A ring"
+   ],
+   "correctIndex": 1,
+   "explanation": "The coin in vasilopita brings luck to its finder.",
+   "difficulty": 3
+  },
+  {
+   "id": "h102",
+   "text": "What is the Portuguese 'king cake' called?",
+   "options": [
+    "Pastel de nata",
+    "Stollen",
+    "Panettone",
+    "Bolo Rei"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bolo Rei is the King Cake with candied fruit and surprises.",
+   "difficulty": 3
+  },
+  {
+   "id": "h103",
+   "text": "In which city was panettone born?",
+   "options": [
+    "Milan",
+    "Rome",
+    "Venice",
+    "Naples"
+   ],
+   "correctIndex": 0,
+   "explanation": "Panettone is Milan's yeasted cake with raisins and peel.",
+   "difficulty": 3
+  },
+  {
+   "id": "h104",
+   "text": "Which pork ribs star at Norwegian Christmas?",
+   "options": [
+    "Fårikål",
+    "Gravlax",
+    "Ribbe",
+    "Smørbrød"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ribbe — pork ribs with cabbage — tops the Norwegian table.",
+   "difficulty": 3
+  },
+  {
+   "id": "h105",
+   "text": "What do Swedes call their Christmas buffet?",
+   "options": [
+    "Midsommar",
+    "Julbord",
+    "Fika",
+    "Smörgåsbord"
+   ],
+   "correctIndex": 1,
+   "explanation": "The julbord is a Swedish buffet of dozens of dishes.",
+   "difficulty": 3
+  },
+  {
+   "id": "h106",
+   "text": "What is Spanish turron made of?",
+   "options": [
+    "Almonds and honey",
+    "Rice",
+    "Pumpkin",
+    "Lard"
+   ],
+   "correctIndex": 0,
+   "explanation": "Turron is a nougat of almonds and honey from Spain.",
+   "difficulty": 3
+  },
+  {
+   "id": "h107",
+   "text": "Which dessert crowns the Australian New Year table?",
+   "options": [
+    "Cheesecake",
+    "Tiramisu",
+    "Eclair",
+    "Pavlova"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pavlova with summer berries stars in Australian December.",
+   "difficulty": 3
+  },
+  {
+   "id": "h108",
+   "text": "What does sauerkraut promise on the German New Year table?",
+   "options": [
+    "Money",
+    "Health",
+    "Love",
+    "Friends"
+   ],
+   "correctIndex": 2,
+   "explanation": "Green like banknotes — sauerkraut promises wealth.",
+   "difficulty": 3
+  },
+  {
+   "id": "h109",
+   "text": "What is Norwegian fårikål made of?",
+   "options": [
+    "Fish and potatoes",
+    "Mutton and cabbage",
+    "Venison",
+    "Pork and peas"
+   ],
+   "correctIndex": 1,
+   "explanation": "Fårikål is mutton stewed with cabbage, a Norwegian favorite.",
+   "difficulty": 3
+  },
+  {
+   "id": "h110",
+   "text": "What are gozinaki on the Georgian table?",
+   "options": [
+    "Nuts in honey",
+    "Cheese breads",
+    "Chicken in walnut sauce",
+    "Flour halva"
+   ],
+   "correctIndex": 0,
+   "explanation": "Gozinaki are walnuts glazed in honey for the Georgian New Year.",
+   "difficulty": 3
+  },
+  {
+   "id": "h111",
+   "text": "Which cold beet soup is served in Lithuania at Christmas?",
+   "options": [
+    "Šaltibarščiai",
+    "Tkemali",
+    "Khachapuri",
+    "Chakhokhbili"
+   ],
+   "correctIndex": 0,
+   "explanation": "Šaltibarščiai is a pink cold soup of beets and kefir.",
+   "difficulty": 4
+  },
+  {
+   "id": "h112",
+   "text": "Which sausage is an Estonian Christmas classic?",
+   "options": [
+    "Mortadella",
+    "Verivorst",
+    "Quiche",
+    "Lukanka"
+   ],
+   "correctIndex": 1,
+   "explanation": "Verivorst — blood sausage — is the Estonian holiday classic.",
+   "difficulty": 4
+  },
+  {
+   "id": "h113",
+   "text": "Which fish tops the Portuguese Christmas Eve dinner?",
+   "options": [
+    "Sardine",
+    "Tuna",
+    "Salmon",
+    "Cod"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bacalhau, dried cod, is the star of the Portuguese table.",
+   "difficulty": 4
+  },
+  {
+   "id": "h114",
+   "text": "What is the Finnish swede casserole called?",
+   "options": [
+    "Kaalilaatikko",
+    "Macaronilaatikko",
+    "Lanttulaatikko",
+    "Maksalaatikko"
+   ],
+   "correctIndex": 2,
+   "explanation": "Lanttulaatikko is a swede casserole for the Finnish table.",
+   "difficulty": 4
+  },
+  {
+   "id": "h115",
+   "text": "What is Mexican hot atolé made of?",
+   "options": [
+    "Rice",
+    "Oats",
+    "Cocoa beans",
+    "Corn"
+   ],
+   "correctIndex": 3,
+   "explanation": "Atolé is a thick hot drink made from corn masa.",
+   "difficulty": 4
+  },
+  {
+   "id": "h116",
+   "text": "What is the Polish poppy roll called?",
+   "options": [
+    "Sekacz",
+    "Babka",
+    "Makowiec",
+    "Paska"
+   ],
+   "correctIndex": 2,
+   "explanation": "Makowiec is the poppy-seed roll of the Polish supper.",
+   "difficulty": 4
+  },
+  {
+   "id": "h117",
+   "text": "What is the Hungarian poppy roll called?",
+   "options": [
+    "Bejgli",
+    "Kürtőskalács",
+    "Lángos",
+    "Goulash"
+   ],
+   "correctIndex": 0,
+   "explanation": "Bejgli — poppy or walnut roll — fills Hungarian tables.",
+   "difficulty": 4
+  },
+  {
+   "id": "h118",
+   "text": "What are Greek honey cookies called?",
+   "options": [
+    "Cannoli",
+    "Biscotti",
+    "Macarons",
+    "Melomakarona"
+   ],
+   "correctIndex": 3,
+   "explanation": "Melomakarona are honey cookies with walnuts.",
+   "difficulty": 4
+  },
+  {
+   "id": "h119",
+   "text": "What is Scandinavian cured salmon called?",
+   "options": [
+    "Gravlax",
+    "Surströmming",
+    "Lutefisk",
+    "Fårikål"
+   ],
+   "correctIndex": 0,
+   "explanation": "Gravlax is salmon cured with salt, sugar and dill.",
+   "difficulty": 4
+  },
+  {
+   "id": "h120",
+   "text": "What is the Finnish Christmas rice porridge called?",
+   "options": [
+    "Maksalaatikko",
+    "Lefse",
+    "Riisipuuro",
+    "A Karelian pasty"
+   ],
+   "correctIndex": 2,
+   "explanation": "Riisipuuro is cinnamon rice porridge for Christmas morning.",
+   "difficulty": 4
+  },
+  {
+   "id": "h121",
+   "text": "What goes on the very top of the tree?",
+   "options": [
+    "A star",
+    "A ball",
+    "Lights",
+    "Tinsel"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Star of Bethlehem tops the classic Christmas tree.",
+   "difficulty": 1
+  },
+  {
+   "id": "h122",
+   "text": "Which fruit hung on trees before glass balls?",
+   "options": [
+    "Pears",
+    "Oranges",
+    "Apples",
+    "Pomegranates"
+   ],
+   "correctIndex": 2,
+   "explanation": "Apples stood for paradise on the first trees.",
+   "difficulty": 1
+  },
+  {
+   "id": "h123",
+   "text": "What do people launch into the New Year's sky?",
+   "options": [
+    "A balloon",
+    "A paper plane",
+    "Fireworks",
+    "A kite"
+   ],
+   "correctIndex": 2,
+   "explanation": "Fireworks come from China, where they scared off spirits.",
+   "difficulty": 1
+  },
+  {
+   "id": "h124",
+   "text": "What do children paint on windows for the New Year?",
+   "options": [
+    "Flowers",
+    "The sun",
+    "Clouds",
+    "Snowflakes"
+   ],
+   "correctIndex": 3,
+   "explanation": "Snowflakes are painted with toothpaste or gouache.",
+   "difficulty": 1
+  },
+  {
+   "id": "h125",
+   "text": "Which prickly bush with red berries decorates winter homes?",
+   "options": [
+    "Holly",
+    "Mistletoe",
+    "Ivy",
+    "Fern"
+   ],
+   "correctIndex": 0,
+   "explanation": "Holly with red berries is a winter symbol of Europe.",
+   "difficulty": 1
+  },
+  {
+   "id": "h126",
+   "text": "What hung on trees before toys appeared?",
+   "options": [
+    "Coins",
+    "Sweets",
+    "Keys",
+    "Books"
+   ],
+   "correctIndex": 1,
+   "explanation": "Early trees wore apples, nuts and sweets.",
+   "difficulty": 1
+  },
+  {
+   "id": "h127",
+   "text": "What sparkler do people hold in their hand at parties?",
+   "options": [
+    "A match",
+    "A tea candle",
+    "A sparkler",
+    "A torch"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sparklers crackle with cold golden sparks.",
+   "difficulty": 1
+  },
+  {
+   "id": "h128",
+   "text": "Which toy keeps 'snow' inside a glass globe?",
+   "options": [
+    "A kaleidoscope",
+    "An ornament ball",
+    "A snow globe",
+    "A soap bubble"
+   ],
+   "correctIndex": 2,
+   "explanation": "Glitter drifts like snow inside the snow globe.",
+   "difficulty": 1
+  },
+  {
+   "id": "h129",
+   "text": "What are artificial trees made of?",
+   "options": [
+    "Paper",
+    "Plastic",
+    "Glass",
+    "Cardboard"
+   ],
+   "correctIndex": 1,
+   "explanation": "Most artificial trees are PVC — and last for years.",
+   "difficulty": 1
+  },
+  {
+   "id": "h130",
+   "text": "Which calendar opens a little window every December day?",
+   "options": [
+    "A tear-off one",
+    "A lunar one",
+    "A perpetual one",
+    "An advent calendar"
+   ],
+   "correctIndex": 3,
+   "explanation": "Advent windows hide chocolate and tiny pictures.",
+   "difficulty": 1
+  },
+  {
+   "id": "h131",
+   "text": "How many candles does a classic advent wreath hold?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "correctIndex": 1,
+   "explanation": "One candle is lit on each Sunday of Advent.",
+   "difficulty": 2
+  },
+  {
+   "id": "h132",
+   "text": "Which country blew the first glass tree balls?",
+   "options": [
+    "Czechia",
+    "Italy",
+    "Germany",
+    "France"
+   ],
+   "correctIndex": 2,
+   "explanation": "Thuringian glassblowers made the first balls in the 1800s.",
+   "difficulty": 2
+  },
+  {
+   "id": "h133",
+   "text": "Which star does the tree-topper recall?",
+   "options": [
+    "Polaris",
+    "The Star of Bethlehem",
+    "Sirius",
+    "A shooting star"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Star of Bethlehem guided the Magi to the manger.",
+   "difficulty": 2
+  },
+  {
+   "id": "h134",
+   "text": "What is serpentine at a party?",
+   "options": [
+    "Colorful ribbons",
+    "Shiny foil",
+    "Lights",
+    "A cracker"
+   ],
+   "correctIndex": 3,
+   "explanation": "Serpentine is the paper streamers from party crackers.",
+   "difficulty": 2
+  },
+  {
+   "id": "h135",
+   "text": "How were candles fixed on trees before electric lights?",
+   "options": [
+    "With tape",
+    "With nails",
+    "With glue",
+    "With holders"
+   ],
+   "correctIndex": 3,
+   "explanation": "Candles sat in metal clips over buckets of water.",
+   "difficulty": 2
+  },
+  {
+   "id": "h136",
+   "text": "Which tiny ornament brings luck in Ukraine?",
+   "options": [
+    "A beetle",
+    "A snake",
+    "A spider",
+    "A cat"
+   ],
+   "correctIndex": 2,
+   "explanation": "A silver web on the tree brings luck, says the legend.",
+   "difficulty": 2
+  },
+  {
+   "id": "h137",
+   "text": "What is the giant Gävle goat made of?",
+   "options": [
+    "Wood",
+    "Metal",
+    "Glass",
+    "Straw"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Gävle goat is a straw giant as tall as a house.",
+   "difficulty": 2
+  },
+  {
+   "id": "h138",
+   "text": "How do children make a paper chain garland?",
+   "options": [
+    "Glue rings",
+    "Fold fans",
+    "Cut snowflakes",
+    "Fold planes"
+   ],
+   "correctIndex": 0,
+   "explanation": "Paper strips glued into rings make the chain.",
+   "difficulty": 2
+  },
+  {
+   "id": "h139",
+   "text": "What is the German spinning pyramid with a propeller called?",
+   "options": [
+    "A carousel",
+    "A Christmas pyramid",
+    "A windmill",
+    "A helicopter"
+   ],
+   "correctIndex": 1,
+   "explanation": "Candle heat spins the pyramid's propeller.",
+   "difficulty": 2
+  },
+  {
+   "id": "h140",
+   "text": "What is the scene with the baby in the manger called?",
+   "options": [
+    "A mockup",
+    "A diorama",
+    "A nativity scene",
+    "A puppet show"
+   ],
+   "correctIndex": 2,
+   "explanation": "The nativity scene shows the birth of Christ in figures.",
+   "difficulty": 2
+  },
+  {
+   "id": "h141",
+   "text": "What is the German candle arch from the Ore Mountains called?",
+   "options": [
+    "Schwibbogen",
+    "Baumkuchen",
+    "Stollen",
+    "Lebkuchen"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Schwibbogen is an arch of lights from the Ore Mountains.",
+   "difficulty": 3
+  },
+  {
+   "id": "h142",
+   "text": "What regularly happens to the giant Gävle goat?",
+   "options": [
+    "It is painted",
+    "It is set on fire",
+    "It is sold",
+    "It is eaten"
+   ],
+   "correctIndex": 1,
+   "explanation": "Arsonists have burned the goat dozens of times since 1966.",
+   "difficulty": 3
+  },
+  {
+   "id": "h143",
+   "text": "Which country makes the wooden nutcracker soldiers?",
+   "options": [
+    "Austria",
+    "Switzerland",
+    "Germany",
+    "Netherlands"
+   ],
+   "correctIndex": 2,
+   "explanation": "Wooden nutcrackers come from Germany's Ore Mountains.",
+   "difficulty": 3
+  },
+  {
+   "id": "h144",
+   "text": "Which German cake is baked on a spit in rings, like tree wood?",
+   "options": [
+    "Stollen",
+    "Lebkuchen",
+    "Black Forest",
+    "Baumkuchen"
+   ],
+   "correctIndex": 3,
+   "explanation": "Baumkuchen means 'tree cake' — rings like a tree cross-section.",
+   "difficulty": 3
+  },
+  {
+   "id": "h145",
+   "text": "Who traditionally crowns the tree in Germany instead of a star?",
+   "options": [
+    "An angel",
+    "A rooster",
+    "A cat",
+    "A knight"
+   ],
+   "correctIndex": 0,
+   "explanation": "In Germany an angel often tops the tree.",
+   "difficulty": 3
+  },
+  {
+   "id": "h146",
+   "text": "What is the frost pattern on windows called?",
+   "options": [
+    "Condensation",
+    "Soot",
+    "Film",
+    "Frostwork"
+   ],
+   "correctIndex": 3,
+   "explanation": "Frost crystals paint fern-like patterns on cold glass.",
+   "difficulty": 3
+  },
+  {
+   "id": "h147",
+   "text": "What was the first tinsel made of?",
+   "options": [
+    "Foil",
+    "Glass",
+    "Real silver",
+    "Paper"
+   ],
+   "correctIndex": 2,
+   "explanation": "Early tinsel was woven from real silver thread.",
+   "difficulty": 3
+  },
+  {
+   "id": "h148",
+   "text": "Which Japanese paper art decorates New Year homes?",
+   "options": [
+    "Ikebana",
+    "Bonsai",
+    "Sumo",
+    "Origami"
+   ],
+   "correctIndex": 3,
+   "explanation": "Origami stars and cranes are winter decor in Japan.",
+   "difficulty": 3
+  },
+  {
+   "id": "h149",
+   "text": "What were Soviet tree toys made of before plastic (besides glass)?",
+   "options": [
+    "Cotton wool",
+    "Metal",
+    "Clay",
+    "Straw"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cotton toys were shaped by hand and starch-coated.",
+   "difficulty": 3
+  },
+  {
+   "id": "h150",
+   "text": "Which famous tree lights up Rockefeller Center each December?",
+   "options": [
+    "Times Square",
+    "The Rockefeller tree",
+    "Central Park",
+    "Broadway"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Rockefeller tree has lit up New York since 1933.",
+   "difficulty": 3
+  },
+  {
+   "id": "h151",
+   "text": "What were the first artificial trees made of in the 1800s?",
+   "options": [
+    "Goose feathers",
+    "Glass",
+    "Rubber",
+    "Cellulose"
+   ],
+   "correctIndex": 0,
+   "explanation": "German 'feather trees' were goose feathers on wire.",
+   "difficulty": 4
+  },
+  {
+   "id": "h152",
+   "text": "About how many lights shine on the Rockefeller tree?",
+   "options": [
+    "5,000",
+    "15,000",
+    "50,000",
+    "500,000"
+   ],
+   "correctIndex": 2,
+   "explanation": "About 50,000 bulbs and a Swarovski star on top.",
+   "difficulty": 4
+  },
+  {
+   "id": "h153",
+   "text": "Which German town blew the first glass balls?",
+   "options": [
+    "Dresden",
+    "Lauscha",
+    "Munich",
+    "Nuremberg"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lauscha in Thuringia is the cradle of glass ornaments.",
+   "difficulty": 4
+  },
+  {
+   "id": "h154",
+   "text": "Whose star tops the Rockefeller tree?",
+   "options": [
+    "Cartier",
+    "Tiffany",
+    "Pandora",
+    "Swarovski"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Swarovski crystal star has topped it since 2004.",
+   "difficulty": 4
+  },
+  {
+   "id": "h155",
+   "text": "What is the many-pointed German star lantern called?",
+   "options": [
+    "A Moravian star",
+    "Polaris",
+    "A sea star",
+    "Star of David"
+   ],
+   "correctIndex": 0,
+   "explanation": "Moravian stars with dozens of points light German homes.",
+   "difficulty": 4
+  },
+  {
+   "id": "h156",
+   "text": "Which city is called the 'Capital of Christmas' for its fair?",
+   "options": [
+    "Vienna",
+    "Strasbourg",
+    "Prague",
+    "Copenhagen"
+   ],
+   "correctIndex": 1,
+   "explanation": "Strasbourg's Christkindelsmärik has run since 1570.",
+   "difficulty": 4
+  },
+  {
+   "id": "h157",
+   "text": "Which country makes most of the world's tree ornaments?",
+   "options": [
+    "Germany",
+    "Poland",
+    "China",
+    "USA"
+   ],
+   "correctIndex": 2,
+   "explanation": "Most Christmas ornaments are made in China.",
+   "difficulty": 4
+  },
+  {
+   "id": "h158",
+   "text": "What are the German wooden smoker figurines called?",
+   "options": [
+    "Räuchermann",
+    "Nutcrackers",
+    "Tonttu",
+    "Jultomte"
+   ],
+   "correctIndex": 0,
+   "explanation": "Räuchermann figurines hold incense in the Ore Mountains.",
+   "difficulty": 4
+  },
+  {
+   "id": "h159",
+   "text": "Which Dresden fair is among the world's oldest (since 1434)?",
+   "options": [
+    "Vienna's fair",
+    "The Striezelmarkt",
+    "Basel's fair",
+    "Brussels' fair"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Striezelmarkt has run in Dresden since 1434.",
+   "difficulty": 4
+  },
+  {
+   "id": "h160",
+   "text": "What is the glass spike on top of the tree called?",
+   "options": [
+    "A funnel",
+    "A bell",
+    "A spire",
+    "A hood"
+   ],
+   "correctIndex": 2,
+   "explanation": "The glass spire slides onto the very top of the tree.",
+   "difficulty": 4
+  },
+  {
+   "id": "h161",
+   "text": "Who pulls Santa's sleigh across the sky?",
+   "options": [
+    "Reindeer",
+    "Horses",
+    "Wolves",
+    "Geese"
+   ],
+   "correctIndex": 0,
+   "explanation": "Santa's reindeer team includes Rudolph the ninth.",
+   "difficulty": 1
+  },
+  {
+   "id": "h162",
+   "text": "Which green character tried to steal Christmas?",
+   "options": [
+    "A dragon",
+    "The Grinch",
+    "Koschei",
+    "A pirate"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Grinch stole gifts and trees from Whoville.",
+   "difficulty": 1
+  },
+  {
+   "id": "h163",
+   "text": "What is opened as the Kremlin chimes strike midnight?",
+   "options": [
+    "A window",
+    "A book",
+    "Champagne",
+    "A door"
+   ],
+   "correctIndex": 2,
+   "explanation": "A champagne bottle pops at midnight for a lucky year.",
+   "difficulty": 1
+  },
+  {
+   "id": "h164",
+   "text": "In which film is a boy left alone at Christmas?",
+   "options": [
+    "Harry Potter",
+    "Back to the Future",
+    "Casablanca",
+    "Home Alone"
+   ],
+   "correctIndex": 3,
+   "explanation": "Home Alone: Kevin defends his house from two burglars.",
+   "difficulty": 1
+  },
+  {
+   "id": "h165",
+   "text": "What color is a classic snowman?",
+   "options": [
+    "White",
+    "Red",
+    "Green",
+    "Blue"
+   ],
+   "correctIndex": 0,
+   "explanation": "Snowmen are snowy white — they are made of snow.",
+   "difficulty": 1
+  },
+  {
+   "id": "h166",
+   "text": "What does Santa's famous 'ho ho ho' mean?",
+   "options": [
+    "A magic spell",
+    "A counting rhyme",
+    "A secret code",
+    "A merry laugh"
+   ],
+   "correctIndex": 3,
+   "explanation": "'Ho ho ho' is Santa's famous booming laugh.",
+   "difficulty": 1
+  },
+  {
+   "id": "h167",
+   "text": "What is the song \"Jingle Bells\" about?",
+   "options": [
+    "Presents",
+    "Snowfall",
+    "Bells on a sleigh",
+    "A Christmas tree"
+   ],
+   "correctIndex": 2,
+   "explanation": "Jingle bells are the bells on a horse-drawn sleigh.",
+   "difficulty": 1
+  },
+  {
+   "id": "h168",
+   "text": "What is the Grinch's loyal dog called?",
+   "options": [
+    "Rex",
+    "Buddy",
+    "Spot",
+    "Max"
+   ],
+   "correctIndex": 3,
+   "explanation": "Max the dog helps the Grinch in every version.",
+   "difficulty": 1
+  },
+  {
+   "id": "h169",
+   "text": "Which sweater do people wear at fun winter parties?",
+   "options": [
+    "A reindeer sweater",
+    "A penguin suit",
+    "A T-shirt",
+    "A raincoat"
+   ],
+   "correctIndex": 0,
+   "explanation": "Reindeer-print Christmas sweaters are a silly tradition.",
+   "difficulty": 1
+  },
+  {
+   "id": "h170",
+   "text": "What is the circle dance around the tree called?",
+   "options": [
+    "The twist",
+    "A khorovod",
+    "Breakdance",
+    "The Macarena"
+   ],
+   "correctIndex": 1,
+   "explanation": "Khorovod — the circle song-dance of school parties.",
+   "difficulty": 1
+  },
+  {
+   "id": "h171",
+   "text": "Who wrote the song \"White Christmas\"?",
+   "options": [
+    "Cole Porter",
+    "George Gershwin",
+    "Irving Berlin",
+    "John Lennon"
+   ],
+   "correctIndex": 2,
+   "explanation": "Irving Berlin wrote it for a 1942 film.",
+   "difficulty": 2
+  },
+  {
+   "id": "h172",
+   "text": "In which film did \"White Christmas\" first appear?",
+   "options": [
+    "Casablanca",
+    "The Wizard of Oz",
+    "Singin' in the Rain",
+    "Holiday Inn"
+   ],
+   "correctIndex": 3,
+   "explanation": "White Christmas was first sung in the film Holiday Inn.",
+   "difficulty": 2
+  },
+  {
+   "id": "h173",
+   "text": "Which Mariah Carey song is a forever Christmas hit?",
+   "options": [
+    "Hero",
+    "Fantasy",
+    "All I Want for Christmas Is You",
+    "Emotions"
+   ],
+   "correctIndex": 2,
+   "explanation": "The 1994 hit returns to the charts every December.",
+   "difficulty": 2
+  },
+  {
+   "id": "h174",
+   "text": "Which holiday was \"Jingle Bells\" originally written for?",
+   "options": [
+    "Christmas",
+    "Thanksgiving",
+    "Easter",
+    "Halloween"
+   ],
+   "correctIndex": 1,
+   "explanation": "Written for Thanksgiving, it became a Christmas song.",
+   "difficulty": 2
+  },
+  {
+   "id": "h175",
+   "text": "Who played Kevin in Home Alone?",
+   "options": [
+    "John Cusack",
+    "Tom Hanks",
+    "Macaulay Culkin",
+    "River Phoenix"
+   ],
+   "correctIndex": 2,
+   "explanation": "Macaulay Culkin was ten during filming.",
+   "difficulty": 2
+  },
+  {
+   "id": "h176",
+   "text": "What is the train that carries a boy to Santa called?",
+   "options": [
+    "Orient Express",
+    "Red Arrow",
+    "The Bullet",
+    "The Polar Express"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Polar Express races children to the North Pole.",
+   "difficulty": 2
+  },
+  {
+   "id": "h177",
+   "text": "What happens to Frosty the snowman in the song?",
+   "options": [
+    "He comes to life",
+    "He melts forever",
+    "He flies away",
+    "He runs off"
+   ],
+   "correctIndex": 0,
+   "explanation": "A magic hat brings Frosty to life in the 1950 song.",
+   "difficulty": 2
+  },
+  {
+   "id": "h178",
+   "text": "Which band sang \"Last Christmas\"?",
+   "options": [
+    "Queen",
+    "Wham!",
+    "ABBA",
+    "The Beatles"
+   ],
+   "correctIndex": 1,
+   "explanation": "Wham! released Last Christmas in 1984.",
+   "difficulty": 2
+  },
+  {
+   "id": "h179",
+   "text": "What is the heroine of the Soviet classic \"Irony of Fate\" called?",
+   "options": [
+    "Luda",
+    "Galya",
+    "Nadya",
+    "Olya"
+   ],
+   "correctIndex": 2,
+   "explanation": "Nadya, a doctor from Leningrad, is the 1975 film heroine.",
+   "difficulty": 2
+  },
+  {
+   "id": "h180",
+   "text": "Where does the Grinch live in the story?",
+   "options": [
+    "In Whoville",
+    "In a castle",
+    "On the Moon",
+    "On a mountain"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Grinch lives in a cave on Mount Crumpit.",
+   "difficulty": 2
+  },
+  {
+   "id": "h181",
+   "text": "Who directed the Soviet classic \"Irony of Fate\"?",
+   "options": [
+    "Vladimir Menshov",
+    "Eldar Ryazanov",
+    "Leonid Gaidai",
+    "Nikita Mikhalkov"
+   ],
+   "correctIndex": 1,
+   "explanation": "Eldar Ryazanov directed Irony of Fate in 1975.",
+   "difficulty": 3
+  },
+  {
+   "id": "h182",
+   "text": "Who wrote the book \"How the Grinch Stole Christmas\"?",
+   "options": [
+    "Dr. Seuss",
+    "Lewis Carroll",
+    "A. A. Milne",
+    "Astrid Lindgren"
+   ],
+   "correctIndex": 0,
+   "explanation": "Dr. Seuss published the book in 1957.",
+   "difficulty": 3
+  },
+  {
+   "id": "h183",
+   "text": "Who played Zhenya Lukashin in \"Irony of Fate\"?",
+   "options": [
+    "Yuri Yakovlev",
+    "Alexander Shirvindt",
+    "Alexander Bashirov",
+    "Andrei Myagkov"
+   ],
+   "correctIndex": 3,
+   "explanation": "Myagkov played Zhenya; Yakovlev played Ippolit.",
+   "difficulty": 3
+  },
+  {
+   "id": "h184",
+   "text": "In what year was Home Alone released?",
+   "options": [
+    "1985",
+    "1995",
+    "1990",
+    "2000"
+   ],
+   "correctIndex": 2,
+   "explanation": "Home Alone hit the screens in 1990.",
+   "difficulty": 3
+  },
+  {
+   "id": "h185",
+   "text": "Whose recording of \"White Christmas\" sold the most?",
+   "options": [
+    "Frank Sinatra",
+    "Bing Crosby",
+    "Elvis Presley",
+    "Dean Martin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bing Crosby's single sold tens of millions.",
+   "difficulty": 3
+  },
+  {
+   "id": "h186",
+   "text": "Which song was the first music broadcast from space?",
+   "options": [
+    "Jingle Bells",
+    "Yesterday",
+    "Moon River",
+    "Over the Rainbow"
+   ],
+   "correctIndex": 0,
+   "explanation": "Gemini 6 astronauts played it in orbit in 1965.",
+   "difficulty": 3
+  },
+  {
+   "id": "h187",
+   "text": "Who composed the music for Home Alone?",
+   "options": [
+    "Hans Zimmer",
+    "Danny Elfman",
+    "James Horner",
+    "John Williams"
+   ],
+   "correctIndex": 3,
+   "explanation": "John Williams wrote the score and Somewhere in My Memory.",
+   "difficulty": 3
+  },
+  {
+   "id": "h188",
+   "text": "In what year was the fairy-tale film \"Charodei\" made?",
+   "options": [
+    "1975",
+    "1990",
+    "1982",
+    "1970"
+   ],
+   "correctIndex": 2,
+   "explanation": "Charodei is a Soviet New Year tale from 1982.",
+   "difficulty": 3
+  },
+  {
+   "id": "h189",
+   "text": "Who voiced the Grinch in the 1966 animated film?",
+   "options": [
+    "Jim Carrey",
+    "Boris Karloff",
+    "Danny DeVito",
+    "Jack Nicholson"
+   ],
+   "correctIndex": 1,
+   "explanation": "Boris Karloff voiced the Grinch and the narrator.",
+   "difficulty": 3
+  },
+  {
+   "id": "h190",
+   "text": "Who directed Home Alone?",
+   "options": [
+    "Chris Columbus",
+    "Steven Spielberg",
+    "Robert Zemeckis",
+    "Ron Howard"
+   ],
+   "correctIndex": 0,
+   "explanation": "Chris Columbus directed John Hughes's script.",
+   "difficulty": 3
+  },
+  {
+   "id": "h191",
+   "text": "What was \"Jingle Bells\" originally called?",
+   "options": [
+    "One Horse Open Sleigh",
+    "Sleigh Ride",
+    "Winter Bells",
+    "Snowy Road"
+   ],
+   "correctIndex": 0,
+   "explanation": "The 1857 song was registered as One Horse Open Sleigh.",
+   "difficulty": 4
+  },
+  {
+   "id": "h192",
+   "text": "What is the miser's name in Dickens's Christmas Carol?",
+   "options": [
+    "Benedict",
+    "Ebenezer Scrooge",
+    "Barnaby",
+    "Fagin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ebenezer Scrooge changed his heart in one night.",
+   "difficulty": 4
+  },
+  {
+   "id": "h193",
+   "text": "What did the astronauts play \"Jingle Bells\" on in orbit?",
+   "options": [
+    "A guitar",
+    "A tambourine",
+    "A harmonica",
+    "An accordion"
+   ],
+   "correctIndex": 2,
+   "explanation": "Gemini 6: a harmonica and sleigh bells, December 1965.",
+   "difficulty": 4
+  },
+  {
+   "id": "h194",
+   "text": "For which song did Irving Berlin win an Oscar?",
+   "options": [
+    "Over the Rainbow",
+    "Cheek to Cheek",
+    "God Bless America",
+    "White Christmas"
+   ],
+   "correctIndex": 3,
+   "explanation": "White Christmas won the 1943 Oscar for best song.",
+   "difficulty": 4
+  },
+  {
+   "id": "h195",
+   "text": "Who directed the 1966 animated Grinch?",
+   "options": [
+    "Chuck Jones",
+    "Walt Disney",
+    "Don Bluth",
+    "Hayao Miyazaki"
+   ],
+   "correctIndex": 0,
+   "explanation": "Chuck Jones directed the classic Looney Tunes shorts.",
+   "difficulty": 4
+  },
+  {
+   "id": "h196",
+   "text": "Who played Ippolit in \"Irony of Fate\"?",
+   "options": [
+    "Oleg Basilashvili",
+    "Yuri Yakovlev",
+    "Alexander Shirvindt",
+    "Armen Dzhigarkhanyan"
+   ],
+   "correctIndex": 1,
+   "explanation": "Yuri Yakovlev played the jilted Ippolit.",
+   "difficulty": 4
+  },
+  {
+   "id": "h197",
+   "text": "In which city does the Home Alone family live?",
+   "options": [
+    "New York",
+    "Boston",
+    "Chicago",
+    "Detroit"
+   ],
+   "correctIndex": 2,
+   "explanation": "The family flies to Paris from Chicago; Kevin stays home.",
+   "difficulty": 4
+  },
+  {
+   "id": "h198",
+   "text": "In what year was \"Last Christmas\" recorded?",
+   "options": [
+    "1980",
+    "1987",
+    "1991",
+    "1984"
+   ],
+   "correctIndex": 3,
+   "explanation": "Wham! recorded Last Christmas in 1984.",
+   "difficulty": 4
+  },
+  {
+   "id": "h199",
+   "text": "In which city was Irving Berlin, author of White Christmas, born?",
+   "options": [
+    "Tyumen",
+    "Odessa",
+    "Warsaw",
+    "Prague"
+   ],
+   "correctIndex": 0,
+   "explanation": "Irving Berlin was born in Tyumen, Siberia, in 1888.",
+   "difficulty": 4
+  },
+  {
+   "id": "h200",
+   "text": "Who played the Grinch in the 2000 film?",
+   "options": [
+    "Johnny Depp",
+    "Jim Carrey",
+    "Adam Sandler",
+    "Robin Williams"
+   ],
+   "correctIndex": 1,
+   "explanation": "Jim Carrey, buried in makeup, starred for Ron Howard.",
+   "difficulty": 4
+  },
+  {
+   "id": "h201",
+   "text": "What is snow made of?",
+   "options": [
+    "Ash",
+    "Soap foam",
+    "Snowflakes",
+    "Cotton wool"
+   ],
+   "correctIndex": 2,
+   "explanation": "Snow is made of tiny ice crystals — snowflakes.",
+   "difficulty": 1
+  },
+  {
+   "id": "h202",
+   "text": "What happens to snow in warmth?",
+   "options": [
+    "It hardens",
+    "It turns green",
+    "It flies up",
+    "It melts"
+   ],
+   "correctIndex": 3,
+   "explanation": "Above zero, snow melts and turns into water.",
+   "difficulty": 1
+  },
+  {
+   "id": "h203",
+   "text": "What appears on a cold window in deep frost?",
+   "options": [
+    "Dirt",
+    "Dust",
+    "Frost patterns",
+    "Flowers"
+   ],
+   "correctIndex": 2,
+   "explanation": "Frost paints lacy patterns on cold glass.",
+   "difficulty": 1
+  },
+  {
+   "id": "h204",
+   "text": "Which animal hibernates in winter?",
+   "options": [
+    "A wolf",
+    "A fox",
+    "A deer",
+    "A bear"
+   ],
+   "correctIndex": 3,
+   "explanation": "A bear sleeps in its den till spring on stored fat.",
+   "difficulty": 1
+  },
+  {
+   "id": "h205",
+   "text": "What color is snow?",
+   "options": [
+    "White",
+    "Yellow",
+    "Blue",
+    "Black"
+   ],
+   "correctIndex": 0,
+   "explanation": "Snow reflects all light — that is why it looks white.",
+   "difficulty": 1
+  },
+  {
+   "id": "h206",
+   "text": "Which bright bird visits city feeders in winter?",
+   "options": [
+    "A stork",
+    "A bullfinch",
+    "A swallow",
+    "A cuckoo"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bullfinches wander to cities — red-breasted winter guests.",
+   "difficulty": 1
+  },
+  {
+   "id": "h207",
+   "text": "What happens to a river in hard frost?",
+   "options": [
+    "It blooms",
+    "It dries up",
+    "It freezes",
+    "It floods"
+   ],
+   "correctIndex": 2,
+   "explanation": "The river freezes — a crust of ice grows on top.",
+   "difficulty": 1
+  },
+  {
+   "id": "h208",
+   "text": "Where do migratory birds fly for the winter?",
+   "options": [
+    "North",
+    "To the mountains",
+    "South",
+    "West"
+   ],
+   "correctIndex": 2,
+   "explanation": "Migratory birds winter in the south, where food remains.",
+   "difficulty": 1
+  },
+  {
+   "id": "h209",
+   "text": "What do people put on their hands in the frost?",
+   "options": [
+    "Mittens",
+    "Sandals",
+    "A sun hat",
+    "Flip-flops"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mittens warm fingers together — warmer than gloves.",
+   "difficulty": 1
+  },
+  {
+   "id": "h210",
+   "text": "Where does snow fall from?",
+   "options": [
+    "A rainbow",
+    "The ground",
+    "Chimneys",
+    "Clouds"
+   ],
+   "correctIndex": 3,
+   "explanation": "Snow is born in clouds from frozen droplets.",
+   "difficulty": 1
+  },
+  {
+   "id": "h211",
+   "text": "What is a snowflake made of?",
+   "options": [
+    "Snow",
+    "Glass",
+    "Ice crystals",
+    "Down feathers"
+   ],
+   "correctIndex": 2,
+   "explanation": "A snowflake is an ice crystal grown inside a cloud.",
+   "difficulty": 2
+  },
+  {
+   "id": "h212",
+   "text": "Which animal is the main predator of the Arctic?",
+   "options": [
+    "An Arctic fox",
+    "A wolf",
+    "A sable",
+    "A polar bear"
+   ],
+   "correctIndex": 3,
+   "explanation": "The polar bear is the largest land predator of the Arctic.",
+   "difficulty": 2
+  },
+  {
+   "id": "h213",
+   "text": "What is hoarfrost?",
+   "options": [
+    "Ice crystals from vapor",
+    "Slush",
+    "Rain with snow",
+    "River ice"
+   ],
+   "correctIndex": 0,
+   "explanation": "Hoarfrost is ice crystals settled from the air.",
+   "difficulty": 2
+  },
+  {
+   "id": "h214",
+   "text": "Why is it cold in winter in the Northern Hemisphere?",
+   "options": [
+    "The Sun moved farther from Earth",
+    "The Sun sits low and warms weakly",
+    "Earth cooled from inside",
+    "Clouds grew thicker"
+   ],
+   "correctIndex": 1,
+   "explanation": "The tilt of Earth makes winter sunshine low and weak.",
+   "difficulty": 2
+  },
+  {
+   "id": "h215",
+   "text": "What is wind with snow called?",
+   "options": [
+    "A storm tide",
+    "Heat wave",
+    "A snowstorm",
+    "A thunderstorm"
+   ],
+   "correctIndex": 2,
+   "explanation": "A snowstorm is snow lifted and driven by wind.",
+   "difficulty": 2
+  },
+  {
+   "id": "h216",
+   "text": "Which animal turns gray coat into white for winter?",
+   "options": [
+    "A wolf",
+    "A boar",
+    "A beaver",
+    "A snowshoe hare"
+   ],
+   "correctIndex": 3,
+   "explanation": "The snowshoe hare molts — white as snow in winter.",
+   "difficulty": 2
+  },
+  {
+   "id": "h217",
+   "text": "Why does a fir tree keep its needles in winter?",
+   "options": [
+    "Needles do not fear frost",
+    "Needles are glued on",
+    "It likes them too much",
+    "All trees do so"
+   ],
+   "correctIndex": 0,
+   "explanation": "Needles hold water well — the fir stays green all year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h218",
+   "text": "Which bird raises chicks in the middle of winter?",
+   "options": [
+    "A tit",
+    "A crossbill",
+    "A sparrow",
+    "A magpie"
+   ],
+   "correctIndex": 1,
+   "explanation": "Crossbills nest in winter, feeding chicks on cone seeds.",
+   "difficulty": 2
+  },
+  {
+   "id": "h219",
+   "text": "Why are icicles on roofs dangerous?",
+   "options": [
+    "They steal light",
+    "They jam antennas",
+    "They fall and hurt",
+    "They chew wires"
+   ],
+   "correctIndex": 2,
+   "explanation": "Melting icicles break off — stay clear of roof edges.",
+   "difficulty": 2
+  },
+  {
+   "id": "h220",
+   "text": "Which animal keeps a winter store of branches under ice?",
+   "options": [
+    "A muskrat",
+    "An otter",
+    "A nutria",
+    "A beaver"
+   ],
+   "correctIndex": 3,
+   "explanation": "Beavers stash branches underwater as a winter pantry.",
+   "difficulty": 2
+  },
+  {
+   "id": "h221",
+   "text": "Why does snow squeak underfoot in deep frost?",
+   "options": [
+    "It melts",
+    "Crystals break",
+    "The wind whistles",
+    "It rustles like paper"
+   ],
+   "correctIndex": 1,
+   "explanation": "Frost crushes snowflakes — that makes the squeak.",
+   "difficulty": 3
+  },
+  {
+   "id": "h222",
+   "text": "What is the northern lights?",
+   "options": [
+    "Air glowing from solar particles",
+    "City lights reflected",
+    "Winter lightning",
+    "A night rainbow"
+   ],
+   "correctIndex": 0,
+   "explanation": "Solar particles light up the atmosphere near the poles.",
+   "difficulty": 3
+  },
+  {
+   "id": "h223",
+   "text": "At what temperature does fresh water freeze?",
+   "options": [
+    "−10 °C",
+    "+10 °C",
+    "−1 °C",
+    "0 °C"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fresh water freezes at zero degrees.",
+   "difficulty": 3
+  },
+  {
+   "id": "h224",
+   "text": "Why are roads sprinkled with salt and sand in winter?",
+   "options": [
+    "For beauty",
+    "To melt ice and stop slipping",
+    "To feed the birds",
+    "For markings"
+   ],
+   "correctIndex": 1,
+   "explanation": "Salt lowers the freezing point — ice melts away.",
+   "difficulty": 3
+  },
+  {
+   "id": "h225",
+   "text": "What is hibernation?",
+   "options": [
+    "A game",
+    "A deep winter sleep",
+    "A vacation",
+    "An illness"
+   ],
+   "correctIndex": 1,
+   "explanation": "Hibernation is deep sleep lived off stored fat.",
+   "difficulty": 3
+  },
+  {
+   "id": "h226",
+   "text": "How does snow help winter crops?",
+   "options": [
+    "It covers them like a blanket",
+    "It feeds like fertilizer",
+    "It paints the field",
+    "It drives the wind"
+   ],
+   "correctIndex": 0,
+   "explanation": "The snowy blanket holds warmth and saves the shoots.",
+   "difficulty": 3
+  },
+  {
+   "id": "h227",
+   "text": "How is a snowflake born?",
+   "options": [
+    "From a raindrop",
+    "The wind carves it from ice",
+    "Polar air brings it",
+    "Vapor crystallizes around a speck"
+   ],
+   "correctIndex": 3,
+   "explanation": "In the cloud, vapor turns to ice around a tiny speck.",
+   "difficulty": 3
+  },
+  {
+   "id": "h228",
+   "text": "Why do fir branches not snap under snow?",
+   "options": [
+    "They are iron",
+    "Snow greases them",
+    "They bend down — snow slides off",
+    "The sun warms them"
+   ],
+   "correctIndex": 2,
+   "explanation": "Drooping branches shed the snow onto the ground.",
+   "difficulty": 3
+  },
+  {
+   "id": "h229",
+   "text": "What is freezing rain?",
+   "options": [
+    "Hail",
+    "Rain that freezes on cold surfaces",
+    "Morning dew",
+    "Low fog"
+   ],
+   "correctIndex": 1,
+   "explanation": "Freezing-rain drops harden the moment they touch cold.",
+   "difficulty": 3
+  },
+  {
+   "id": "h230",
+   "text": "Why do Arctic animals have small ears?",
+   "options": [
+    "To lose less heat",
+    "To hear better",
+    "For beauty",
+    "To fit in burrows"
+   ],
+   "correctIndex": 0,
+   "explanation": "Small ears and tails give off less warmth.",
+   "difficulty": 3
+  },
+  {
+   "id": "h231",
+   "text": "Why do all snowflakes have six arms?",
+   "options": [
+    "It flies better",
+    "Because of wind",
+    "Because of deep cold",
+    "Ice crystals grow on a hexagonal lattice"
+   ],
+   "correctIndex": 3,
+   "explanation": "Water molecules build a six-sided lattice of ice.",
+   "difficulty": 4
+  },
+  {
+   "id": "h232",
+   "text": "Which frog freezes solid in winter and wakes in spring?",
+   "options": [
+    "A pond frog",
+    "The cane toad",
+    "The wood frog",
+    "A surinam toad"
+   ],
+   "correctIndex": 2,
+   "explanation": "The wood frog winters frozen and thaws back alive.",
+   "difficulty": 4
+  },
+  {
+   "id": "h233",
+   "text": "Why do penguin feet not freeze on ice?",
+   "options": [
+    "They feel no cold",
+    "Blood vessels work like a heat exchanger",
+    "Penguins warm the ice with bodies",
+    "The ice under them is warm"
+   ],
+   "correctIndex": 1,
+   "explanation": "Cold blood of the feet is warmed by blood flowing back.",
+   "difficulty": 4
+  },
+  {
+   "id": "h234",
+   "text": "Which bird raises chicks in the Antarctic winter?",
+   "options": [
+    "The emperor penguin",
+    "An albatross",
+    "A gull",
+    "A flamingo"
+   ],
+   "correctIndex": 0,
+   "explanation": "Emperor penguins incubate their egg through polar night.",
+   "difficulty": 4
+  },
+  {
+   "id": "h235",
+   "text": "What is a fierce steppe snowstorm called?",
+   "options": [
+    "A breeze",
+    "A monsoon",
+    "A trade wind",
+    "A buran"
+   ],
+   "correctIndex": 3,
+   "explanation": "A buran is a steppe blizzard that buries everything.",
+   "difficulty": 4
+  },
+  {
+   "id": "h236",
+   "text": "Where does the moisture for window frost patterns come from?",
+   "options": [
+    "From rain",
+    "From plumbing",
+    "From room air",
+    "The wind brings it"
+   ],
+   "correctIndex": 2,
+   "explanation": "Room moisture settles on cold glass as crystals.",
+   "difficulty": 4
+  },
+  {
+   "id": "h237",
+   "text": "What is the polar night?",
+   "options": [
+    "A night without the Moon",
+    "The Sun does not rise for days",
+    "The longest night of the year",
+    "A night without auroras"
+   ],
+   "correctIndex": 1,
+   "explanation": "Beyond the polar circle the Sun stays down for days.",
+   "difficulty": 4
+  },
+  {
+   "id": "h238",
+   "text": "Which deepest lake on Earth freezes over in winter?",
+   "options": [
+    "Lake Baikal",
+    "Lake Ladoga",
+    "Lake Titicaca",
+    "Lake Victoria"
+   ],
+   "correctIndex": 0,
+   "explanation": "Baikal, the deepest lake, locks itself under ice.",
+   "difficulty": 4
+  },
+  {
+   "id": "h239",
+   "text": "What is the polar bear fur actually like?",
+   "options": [
+    "Red inside",
+    "Transparent hairs over black skin",
+    "Painted by snow",
+    "A blue undercoat"
+   ],
+   "correctIndex": 1,
+   "explanation": "Its hairs are transparent, and the skin is black.",
+   "difficulty": 4
+  },
+  {
+   "id": "h240",
+   "text": "What is black ice on a road?",
+   "options": [
+    "A transparent crust of ice",
+    "Wet asphalt",
+    "Tar",
+    "Fresh snow"
+   ],
+   "correctIndex": 0,
+   "explanation": "Black ice is clear and blends into the asphalt.",
+   "difficulty": 4
+  },
+  {
+   "id": "h241",
+   "text": "How many months are in a year?",
+   "options": [
+    "12",
+    "10",
+    "14",
+    "8"
+   ],
+   "correctIndex": 0,
+   "explanation": "A year is made of twelve months.",
+   "difficulty": 1
+  },
+  {
+   "id": "h242",
+   "text": "Which month is first in the year?",
+   "options": [
+    "December",
+    "January",
+    "February",
+    "May"
+   ],
+   "correctIndex": 1,
+   "explanation": "January opens the year in the common calendar.",
+   "difficulty": 1
+  },
+  {
+   "id": "h243",
+   "text": "How many days in a leap year?",
+   "options": [
+    "365",
+    "364",
+    "366",
+    "360"
+   ],
+   "correctIndex": 2,
+   "explanation": "A leap year has one extra day — 366.",
+   "difficulty": 1
+  },
+  {
+   "id": "h244",
+   "text": "How many seasons are there?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Winter, spring, summer and autumn — four seasons.",
+   "difficulty": 1
+  },
+  {
+   "id": "h245",
+   "text": "How many days are in a week?",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "correctIndex": 0,
+   "explanation": "A week runs seven days, Monday to Sunday.",
+   "difficulty": 1
+  },
+  {
+   "id": "h246",
+   "text": "Which month closes the year?",
+   "options": [
+    "November",
+    "December",
+    "October",
+    "September"
+   ],
+   "correctIndex": 1,
+   "explanation": "December is the twelfth and final month.",
+   "difficulty": 1
+  },
+  {
+   "id": "h247",
+   "text": "On what date does the New Year begin?",
+   "options": [
+    "December 31",
+    "January 2",
+    "January 1",
+    "January 7"
+   ],
+   "correctIndex": 2,
+   "explanation": "The New Year begins on the night of December 31.",
+   "difficulty": 1
+  },
+  {
+   "id": "h248",
+   "text": "Which day comes after Tuesday?",
+   "options": [
+    "Monday",
+    "Thursday",
+    "Wednesday",
+    "Friday"
+   ],
+   "correctIndex": 2,
+   "explanation": "Wednesday follows Tuesday — midweek.",
+   "difficulty": 1
+  },
+  {
+   "id": "h249",
+   "text": "How many hours are in a day?",
+   "options": [
+    "24",
+    "12",
+    "20",
+    "36"
+   ],
+   "correctIndex": 0,
+   "explanation": "A day is 24 hours — one spin of Earth.",
+   "difficulty": 1
+  },
+  {
+   "id": "h250",
+   "text": "Which season follows winter?",
+   "options": [
+    "Summer",
+    "Spring",
+    "Autumn",
+    "The rainy season"
+   ],
+   "correctIndex": 1,
+   "explanation": "Spring follows winter, and summer follows spring.",
+   "difficulty": 1
+  },
+  {
+   "id": "h251",
+   "text": "When is the Old New Year celebrated?",
+   "options": [
+    "December 31",
+    "January 1",
+    "The night of January 13–14",
+    "December 25"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Old New Year falls on the night of January 13.",
+   "difficulty": 2
+  },
+  {
+   "id": "h252",
+   "text": "How many days does February have in a common year?",
+   "options": [
+    "30",
+    "31",
+    "29",
+    "28"
+   ],
+   "correctIndex": 3,
+   "explanation": "In a common year February has 28 days.",
+   "difficulty": 2
+  },
+  {
+   "id": "h253",
+   "text": "Which year counts as a leap year?",
+   "options": [
+    "Divisible by four",
+    "Divisible by three",
+    "Any even year",
+    "Divisible by five"
+   ],
+   "correctIndex": 0,
+   "explanation": "A leap year divides by four: 2024, 2028…",
+   "difficulty": 2
+  },
+  {
+   "id": "h254",
+   "text": "How many animals are in the Chinese zodiac?",
+   "options": [
+    "8",
+    "12",
+    "10",
+    "16"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Chinese zodiac is a cycle of twelve animals.",
+   "difficulty": 2
+  },
+  {
+   "id": "h255",
+   "text": "When does the Chinese New Year fall?",
+   "options": [
+    "January 1",
+    "Exactly in February",
+    "Between late January and mid-February",
+    "In March"
+   ],
+   "correctIndex": 2,
+   "explanation": "It lands between late January and mid-February.",
+   "difficulty": 2
+  },
+  {
+   "id": "h256",
+   "text": "Which Chinese zodiac sign follows the Rat?",
+   "options": [
+    "Tiger",
+    "Rabbit",
+    "Dragon",
+    "Ox"
+   ],
+   "correctIndex": 3,
+   "explanation": "The cycle opens: Rat, then Ox.",
+   "difficulty": 2
+  },
+  {
+   "id": "h257",
+   "text": "How many days are in September?",
+   "options": [
+    "30",
+    "31",
+    "29",
+    "28"
+   ],
+   "correctIndex": 0,
+   "explanation": "September has 30 days.",
+   "difficulty": 2
+  },
+  {
+   "id": "h258",
+   "text": "What is Svyatki (Yuletide)?",
+   "options": [
+    "The week after Easter",
+    "Days from Christmas to Epiphany",
+    "A fasting month",
+    "An autumn festival"
+   ],
+   "correctIndex": 1,
+   "explanation": "Yuletide runs from Christmas to Epiphany.",
+   "difficulty": 2
+  },
+  {
+   "id": "h259",
+   "text": "How many days are in November?",
+   "options": [
+    "31",
+    "28",
+    "30",
+    "29"
+   ],
+   "correctIndex": 2,
+   "explanation": "November has 30 days.",
+   "difficulty": 2
+  },
+  {
+   "id": "h260",
+   "text": "Which animal opens the Chinese zodiac?",
+   "options": [
+    "Dragon",
+    "Tiger",
+    "Rooster",
+    "Rat"
+   ],
+   "correctIndex": 3,
+   "explanation": "The cycle opens with the Rat and ends with the Pig.",
+   "difficulty": 2
+  },
+  {
+   "id": "h261",
+   "text": "Why did the Old New Year appear?",
+   "options": [
+    "Marketers invented it",
+    "The calendar fell 13 days behind",
+    "Ded Moroz decreed it",
+    "It is a harvest day"
+   ],
+   "correctIndex": 1,
+   "explanation": "It is New Year by the old Julian calendar.",
+   "difficulty": 3
+  },
+  {
+   "id": "h262",
+   "text": "How many days behind is the Julian calendar today?",
+   "options": [
+    "13",
+    "10",
+    "7",
+    "3"
+   ],
+   "correctIndex": 0,
+   "explanation": "The gap to the Gregorian calendar is 13 days.",
+   "difficulty": 3
+  },
+  {
+   "id": "h263",
+   "text": "Who carried out the Gregorian calendar reform?",
+   "options": [
+    "Julius Caesar",
+    "Peter the Great",
+    "Martin Luther",
+    "Pope Gregory XIII"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pope Gregory XIII reformed the calendar in 1582.",
+   "difficulty": 3
+  },
+  {
+   "id": "h264",
+   "text": "How often does a leap year occur?",
+   "options": [
+    "Every year",
+    "Every 10 years",
+    "Every 4 years",
+    "Every 12 years"
+   ],
+   "correctIndex": 2,
+   "explanation": "Every fourth year is a leap year.",
+   "difficulty": 3
+  },
+  {
+   "id": "h265",
+   "text": "What is a time zone?",
+   "options": [
+    "A strip of sea",
+    "A region sharing one clock time",
+    "A mountain range",
+    "A latitude"
+   ],
+   "correctIndex": 1,
+   "explanation": "Everyone in one zone keeps the same time.",
+   "difficulty": 3
+  },
+  {
+   "id": "h266",
+   "text": "Where does the International Date Line run?",
+   "options": [
+    "In the Pacific Ocean",
+    "In the Atlantic",
+    "On the equator",
+    "Through Greenwich"
+   ],
+   "correctIndex": 0,
+   "explanation": "It runs through the Pacific near the 180th meridian.",
+   "difficulty": 3
+  },
+  {
+   "id": "h267",
+   "text": "Which festival closes the Chinese New Year?",
+   "options": [
+    "Mid-Autumn Festival",
+    "Dragon Boat Festival",
+    "Qingming Festival",
+    "The Lantern Festival"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Lantern Festival is day 15 of the celebrations.",
+   "difficulty": 3
+  },
+  {
+   "id": "h268",
+   "text": "Which Chinese zodiac sign follows the Snake?",
+   "options": [
+    "Dragon",
+    "Rabbit",
+    "Horse",
+    "Goat"
+   ],
+   "correctIndex": 2,
+   "explanation": "Around the zodiac wheel, Horse follows Snake.",
+   "difficulty": 3
+  },
+  {
+   "id": "h269",
+   "text": "With which month did the Roman year begin?",
+   "options": [
+    "January",
+    "March",
+    "July",
+    "November"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Roman year began in March, month of Mars.",
+   "difficulty": 3
+  },
+  {
+   "id": "h270",
+   "text": "What is Advent?",
+   "options": [
+    "The time of waiting for Christmas",
+    "A harvest festival",
+    "All Saints Day",
+    "A winter ball"
+   ],
+   "correctIndex": 0,
+   "explanation": "Advent is the four weeks of waiting for Christmas.",
+   "difficulty": 3
+  },
+  {
+   "id": "h271",
+   "text": "In what year did Russia adopt the Gregorian calendar?",
+   "options": [
+    "1582",
+    "1752",
+    "1900",
+    "1918"
+   ],
+   "correctIndex": 3,
+   "explanation": "The decree on the new calendar came in 1918.",
+   "difficulty": 4
+  },
+  {
+   "id": "h272",
+   "text": "How many days vanished from January 1918 in Russia?",
+   "options": [
+    "1",
+    "10",
+    "13",
+    "31"
+   ],
+   "correctIndex": 2,
+   "explanation": "January 31, 1918 was followed by February 14.",
+   "difficulty": 4
+  },
+  {
+   "id": "h273",
+   "text": "Who introduced the Julian calendar?",
+   "options": [
+    "Peter the Great",
+    "Julius Caesar",
+    "Gregory XIII",
+    "Napoleon"
+   ],
+   "correctIndex": 1,
+   "explanation": "Julius Caesar introduced it in 46 BC.",
+   "difficulty": 4
+  },
+  {
+   "id": "h274",
+   "text": "When is a century year still a leap year?",
+   "options": [
+    "When divisible by 100",
+    "When divisible by 40",
+    "When divisible by 400",
+    "When divisible by 1000"
+   ],
+   "correctIndex": 2,
+   "explanation": "2000 was leap, 1900 was not — the rule is 400.",
+   "difficulty": 4
+  },
+  {
+   "id": "h275",
+   "text": "How long is the mean solar year?",
+   "options": [
+    "364 days",
+    "Exactly 365 days",
+    "366 days",
+    "About 365.25 days"
+   ],
+   "correctIndex": 3,
+   "explanation": "That is why February 29 appears every four years.",
+   "difficulty": 4
+  },
+  {
+   "id": "h276",
+   "text": "Which zodiac sign covers early January birthdays?",
+   "options": [
+    "Sagittarius",
+    "Aquarius",
+    "Capricorn",
+    "Pisces"
+   ],
+   "correctIndex": 2,
+   "explanation": "Capricorn rules until January 20.",
+   "difficulty": 4
+  },
+  {
+   "id": "h277",
+   "text": "When do Orthodox churches celebrate Christmas?",
+   "options": [
+    "December 25",
+    "January 7",
+    "January 6",
+    "January 19"
+   ],
+   "correctIndex": 1,
+   "explanation": "January 7 is Christmas by the Julian calendar.",
+   "difficulty": 4
+  },
+  {
+   "id": "h278",
+   "text": "In what year did England adopt the Gregorian calendar?",
+   "options": [
+    "1752",
+    "1582",
+    "1918",
+    "1700"
+   ],
+   "correctIndex": 0,
+   "explanation": "England switched calendars in 1752.",
+   "difficulty": 4
+  },
+  {
+   "id": "h279",
+   "text": "How many time zones does Russia span?",
+   "options": [
+    "9",
+    "13",
+    "24",
+    "11"
+   ],
+   "correctIndex": 3,
+   "explanation": "Russia lives across eleven time zones.",
+   "difficulty": 4
+  },
+  {
+   "id": "h280",
+   "text": "What day of the week was January 1, 2000?",
+   "options": [
+    "Saturday",
+    "Monday",
+    "Wednesday",
+    "Friday"
+   ],
+   "correctIndex": 0,
+   "explanation": "The first day of 2000 fell on a Saturday.",
+   "difficulty": 4
+  },
+  {
+   "id": "h281",
+   "text": "What falls from the sky most often in winter?",
+   "options": [
+    "Snow",
+    "Rain",
+    "Stones",
+    "Leaves"
+   ],
+   "correctIndex": 0,
+   "explanation": "In winter, precipitation falls as snow.",
+   "difficulty": 1
+  },
+  {
+   "id": "h282",
+   "text": "Which Finnish city is called the capital of Santa Claus?",
+   "options": [
+    "Helsinki",
+    "Rovaniemi",
+    "Oulu",
+    "Tampere"
+   ],
+   "correctIndex": 1,
+   "explanation": "Rovaniemi in Lapland is the tourist capital of Santa.",
+   "difficulty": 1
+  },
+  {
+   "id": "h283",
+   "text": "What is a snowdrift?",
+   "options": [
+    "A puddle",
+    "A ridge of grass",
+    "A big heap of snow",
+    "An icicle"
+   ],
+   "correctIndex": 2,
+   "explanation": "A snowdrift is a heap of snow piled by the wind.",
+   "difficulty": 1
+  },
+  {
+   "id": "h284",
+   "text": "What is a floating mountain of ice in the sea called?",
+   "options": [
+    "A reef",
+    "A shallow",
+    "Surf",
+    "An iceberg"
+   ],
+   "correctIndex": 3,
+   "explanation": "An iceberg shows only its tip above the water.",
+   "difficulty": 1
+  },
+  {
+   "id": "h285",
+   "text": "Which continent is the coldest?",
+   "options": [
+    "Antarctica",
+    "Africa",
+    "Australia",
+    "South America"
+   ],
+   "correctIndex": 0,
+   "explanation": "Antarctica is the coldest place on Earth.",
+   "difficulty": 1
+  },
+  {
+   "id": "h286",
+   "text": "Which country is the largest by area?",
+   "options": [
+    "Canada",
+    "Russia",
+    "China",
+    "USA"
+   ],
+   "correctIndex": 1,
+   "explanation": "Russia is the largest country in the world.",
+   "difficulty": 1
+  },
+  {
+   "id": "h287",
+   "text": "Where does the polar night happen in winter?",
+   "options": [
+    "At the equator",
+    "In the tropics",
+    "Beyond the polar circle",
+    "In the desert"
+   ],
+   "correctIndex": 2,
+   "explanation": "The polar night occurs beyond the polar circle.",
+   "difficulty": 1
+  },
+  {
+   "id": "h288",
+   "text": "What is the science of weather called?",
+   "options": [
+    "Geology",
+    "Biology",
+    "Meteorology",
+    "Astronomy"
+   ],
+   "correctIndex": 2,
+   "explanation": "Meteorology is the study of weather.",
+   "difficulty": 1
+  },
+  {
+   "id": "h289",
+   "text": "Which bird stays in the city for winter?",
+   "options": [
+    "A tit",
+    "A starling",
+    "A nightingale",
+    "A swift"
+   ],
+   "correctIndex": 0,
+   "explanation": "Tits stay all winter, visiting feeders.",
+   "difficulty": 1
+  },
+  {
+   "id": "h290",
+   "text": "Which winter sport uses a single board?",
+   "options": [
+    "Skiing",
+    "Snowboarding",
+    "Skating",
+    "Sledding"
+   ],
+   "correctIndex": 1,
+   "explanation": "Snowboarding is riding downhill on one board.",
+   "difficulty": 1
+  },
+  {
+   "id": "h291",
+   "text": "In which hemisphere is December a summer month?",
+   "options": [
+    "Northern",
+    "Eastern",
+    "Southern",
+    "Western"
+   ],
+   "correctIndex": 2,
+   "explanation": "Southern seasons are mirrored — December is summer.",
+   "difficulty": 2
+  },
+  {
+   "id": "h292",
+   "text": "Which village in Yakutia is called the Pole of Cold?",
+   "options": [
+    "Sochi",
+    "Tuapse",
+    "Norilsk",
+    "Oymyakon"
+   ],
+   "correctIndex": 3,
+   "explanation": "Oymyakon is the Pole of Cold of the Northern Hemisphere.",
+   "difficulty": 2
+  },
+  {
+   "id": "h293",
+   "text": "Which strait separates Russia and Alaska?",
+   "options": [
+    "The Bering Strait",
+    "Gibraltar",
+    "Magellan",
+    "The English Channel"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Bering Strait lies between Chukotka and Alaska.",
+   "difficulty": 2
+  },
+  {
+   "id": "h294",
+   "text": "Which country is famous for fjords and northern lights?",
+   "options": [
+    "Denmark",
+    "Norway",
+    "Netherlands",
+    "Belgium"
+   ],
+   "correctIndex": 1,
+   "explanation": "Norway is the land of fjords and polar nights.",
+   "difficulty": 2
+  },
+  {
+   "id": "h295",
+   "text": "Which world capital is the coldest?",
+   "options": [
+    "Ottawa",
+    "Moscow",
+    "Ulaanbaatar",
+    "Astana"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ulaanbaatar is the frostiest capital on Earth.",
+   "difficulty": 2
+  },
+  {
+   "id": "h296",
+   "text": "What is a fjord?",
+   "options": [
+    "A desert",
+    "A geyser",
+    "A snow cave",
+    "A narrow sea inlet between cliffs"
+   ],
+   "correctIndex": 3,
+   "explanation": "A fjord is a narrow inlet between cliffs, as in Norway.",
+   "difficulty": 2
+  },
+  {
+   "id": "h297",
+   "text": "Which great Siberian river locks itself in ice for winter?",
+   "options": [
+    "The Lena",
+    "The Nile",
+    "The Amazon",
+    "The Rhine"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Lena is a Siberian river frozen in winter.",
+   "difficulty": 2
+  },
+  {
+   "id": "h298",
+   "text": "Which mountains divide Europe and Asia?",
+   "options": [
+    "The Alps",
+    "The Urals",
+    "The Andes",
+    "The Carpathians"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Ural Mountains mark the Europe–Asia border.",
+   "difficulty": 2
+  },
+  {
+   "id": "h299",
+   "text": "What is tundra?",
+   "options": [
+    "A rainforest",
+    "A steppe",
+    "Cold treeless plains",
+    "A desert"
+   ],
+   "correctIndex": 2,
+   "explanation": "Tundra is frost and mosses — trees do not grow.",
+   "difficulty": 2
+  },
+  {
+   "id": "h300",
+   "text": "Which Norwegian city lies beyond the polar circle?",
+   "options": [
+    "Bergen",
+    "Stavanger",
+    "Oslo",
+    "Tromsø"
+   ],
+   "correctIndex": 3,
+   "explanation": "Tromsø sits far north, beyond the polar circle.",
+   "difficulty": 2
+  },
+  {
+   "id": "h301",
+   "text": "What is a zimnik?",
+   "options": [
+    "A winter house",
+    "A road over ice and snow",
+    "A winter sport",
+    "A warm scarf"
+   ],
+   "correctIndex": 1,
+   "explanation": "A zimnik is a temporary road over ice and snow.",
+   "difficulty": 3
+  },
+  {
+   "id": "h302",
+   "text": "Which city stands on the Neva River?",
+   "options": [
+    "Saint Petersburg",
+    "Moscow",
+    "Kazan",
+    "Sochi"
+   ],
+   "correctIndex": 0,
+   "explanation": "Saint Petersburg stands on the Neva.",
+   "difficulty": 3
+  },
+  {
+   "id": "h303",
+   "text": "Which US state is the northernmost and coldest?",
+   "options": [
+    "Florida",
+    "Texas",
+    "Hawaii",
+    "Alaska"
+   ],
+   "correctIndex": 3,
+   "explanation": "Alaska is the northernmost US state.",
+   "difficulty": 3
+  },
+  {
+   "id": "h304",
+   "text": "Where are the northern lights seen best?",
+   "options": [
+    "At the equator",
+    "In the tropics",
+    "In polar latitudes",
+    "In the desert"
+   ],
+   "correctIndex": 2,
+   "explanation": "Auroras shine brightest near the poles.",
+   "difficulty": 3
+  },
+  {
+   "id": "h305",
+   "text": "Which country is called the land of a thousand lakes?",
+   "options": [
+    "Sweden",
+    "Finland",
+    "Estonia",
+    "Iceland"
+   ],
+   "correctIndex": 1,
+   "explanation": "Finland hosts almost 188,000 lakes.",
+   "difficulty": 3
+  },
+  {
+   "id": "h306",
+   "text": "Which ocean is the largest?",
+   "options": [
+    "The Pacific",
+    "The Atlantic",
+    "The Indian",
+    "The Arctic"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Pacific is the largest ocean on Earth.",
+   "difficulty": 3
+  },
+  {
+   "id": "h307",
+   "text": "Which Russian city is called the capital of the Arctic?",
+   "options": [
+    "Murmansk",
+    "Sochi",
+    "Kazan",
+    "Krasnodar"
+   ],
+   "correctIndex": 0,
+   "explanation": "Murmansk is the largest city beyond the polar circle.",
+   "difficulty": 3
+  },
+  {
+   "id": "h308",
+   "text": "Which desert is covered with snow in winter?",
+   "options": [
+    "The Sahara",
+    "The Gobi",
+    "The Kalahari",
+    "The Atacama"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Gobi is a cold desert — snowy and frosty in winter.",
+   "difficulty": 3
+  },
+  {
+   "id": "h309",
+   "text": "Which country is famous for geysers and hot springs?",
+   "options": [
+    "Portugal",
+    "Iceland",
+    "Malta",
+    "Cyprus"
+   ],
+   "correctIndex": 1,
+   "explanation": "Iceland is an island of geysers and icy volcanoes.",
+   "difficulty": 3
+  },
+  {
+   "id": "h310",
+   "text": "What is the polar circle?",
+   "options": [
+    "The line of polar days and nights",
+    "An explorer route",
+    "An ocean border",
+    "The path of Ded Moroz"
+   ],
+   "correctIndex": 0,
+   "explanation": "Beyond it lie the polar day and polar night.",
+   "difficulty": 3
+  },
+  {
+   "id": "h311",
+   "text": "What frost was recorded in Oymyakon?",
+   "options": [
+    "About −40 °C",
+    "About −55 °C",
+    "About −68 °C",
+    "About −80 °C"
+   ],
+   "correctIndex": 2,
+   "explanation": "Temperatures near −68 °C were recorded in Oymyakon.",
+   "difficulty": 4
+  },
+  {
+   "id": "h312",
+   "text": "Which island, almost all covered in ice, belongs to Denmark?",
+   "options": [
+    "Iceland",
+    "Ireland",
+    "Tasmania",
+    "Greenland"
+   ],
+   "correctIndex": 3,
+   "explanation": "Greenland is a Danish island under an ice shield.",
+   "difficulty": 4
+  },
+  {
+   "id": "h313",
+   "text": "Which mountain is the highest in the world?",
+   "options": [
+    "Everest",
+    "Elbrus",
+    "Mont Blanc",
+    "Kilimanjaro"
+   ],
+   "correctIndex": 0,
+   "explanation": "Everest rises almost nine kilometers.",
+   "difficulty": 4
+  },
+  {
+   "id": "h314",
+   "text": "Which current keeps the port of Murmansk ice-free?",
+   "options": [
+    "Kuroshio",
+    "The Gulf Stream",
+    "The Peru Current",
+    "The Labrador Current"
+   ],
+   "correctIndex": 1,
+   "explanation": "A Gulf Stream branch keeps Murmansk warm.",
+   "difficulty": 4
+  },
+  {
+   "id": "h315",
+   "text": "Which place is the Pole of Cold of the Southern Hemisphere?",
+   "options": [
+    "Cairo",
+    "Sydney",
+    "Vostok Station",
+    "Cape Town"
+   ],
+   "correctIndex": 2,
+   "explanation": "Vostok Station in Antarctica recorded −89 °C.",
+   "difficulty": 4
+  },
+  {
+   "id": "h316",
+   "text": "Which Antarctic sea is famous for its heavy ice?",
+   "options": [
+    "The Black Sea",
+    "The Baltic",
+    "The Red Sea",
+    "The Weddell Sea"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Weddell Sea is the harsh ice sea of Antarctica.",
+   "difficulty": 4
+  },
+  {
+   "id": "h317",
+   "text": "Which major Canadian city is the coldest?",
+   "options": [
+    "Winnipeg",
+    "Vancouver",
+    "Halifax",
+    "Victoria"
+   ],
+   "correctIndex": 0,
+   "explanation": "Winnipeg is the coldest large city of Canada.",
+   "difficulty": 4
+  },
+  {
+   "id": "h318",
+   "text": "What is permafrost?",
+   "options": [
+    "Fresh snow",
+    "Ground that never thaws for years",
+    "Sea water",
+    "A mountain glacier"
+   ],
+   "correctIndex": 1,
+   "explanation": "Permafrost is ground that stays frozen for years.",
+   "difficulty": 4
+  },
+  {
+   "id": "h319",
+   "text": "What is the polar aurora called in the Southern Hemisphere?",
+   "options": [
+    "A winter rainbow",
+    "Sea lightning",
+    "The southern lights",
+    "Green rain"
+   ],
+   "correctIndex": 2,
+   "explanation": "By the south pole, the aurora is the southern lights.",
+   "difficulty": 4
+  },
+  {
+   "id": "h320",
+   "text": "Which Russian peninsula lies in the icy Arctic?",
+   "options": [
+    "Crimea",
+    "Yamal",
+    "Peloponnese",
+    "Sinai"
+   ],
+   "correctIndex": 1,
+   "explanation": "Yamal is an Arctic peninsula of permafrost.",
+   "difficulty": 4
+  },
+  {
+   "id": "h321",
+   "text": "What are the winter door-to-door greeting songs called?",
+   "options": [
+    "Kolyadki",
+    "Chastushki",
+    "Jokes",
+    "Counting rhymes"
+   ],
+   "correctIndex": 0,
+   "explanation": "Kolyadki are carols wishing goodness and harvest.",
+   "difficulty": 1
+  },
+  {
+   "id": "h322",
+   "text": "What is hung by the fireplace in the USA at Christmas?",
+   "options": [
+    "Towels",
+    "Stockings",
+    "Aprons",
+    "Scarves"
+   ],
+   "correctIndex": 1,
+   "explanation": "Santa fills the Christmas stockings with gifts.",
+   "difficulty": 1
+  },
+  {
+   "id": "h323",
+   "text": "What do people make a wish for as the chimes strike?",
+   "options": [
+    "A riddle",
+    "A puzzle",
+    "A wish",
+    "A password"
+   ],
+   "correctIndex": 2,
+   "explanation": "While the chimes strike, people make a wish.",
+   "difficulty": 1
+  },
+  {
+   "id": "h324",
+   "text": "Who helps Ded Moroz hand out the presents?",
+   "options": [
+    "A snowman",
+    "A postman",
+    "Snegurochka",
+    "A blizzard"
+   ],
+   "correctIndex": 2,
+   "explanation": "Snegurochka, the Snow Maiden, is his helper.",
+   "difficulty": 1
+  },
+  {
+   "id": "h325",
+   "text": "What do people do with glasses at New Year midnight?",
+   "options": [
+    "Clink them",
+    "Put them away",
+    "Hide them",
+    "Give them to neighbors"
+   ],
+   "correctIndex": 0,
+   "explanation": "At midnight glasses rise and clink for the new year.",
+   "difficulty": 1
+  },
+  {
+   "id": "h326",
+   "text": "What is lit in the window on Christmas in Ireland?",
+   "options": [
+    "A fireplace",
+    "A candle",
+    "A TV",
+    "A flashlight"
+   ],
+   "correctIndex": 1,
+   "explanation": "A candle in the window welcomes guests and light.",
+   "difficulty": 1
+  },
+  {
+   "id": "h327",
+   "text": "What do people launch into the sky for New Year in Asia?",
+   "options": [
+    "Balloons",
+    "Soap bubbles",
+    "Sky lanterns",
+    "Kites"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sky lanterns carry wishes up to the stars.",
+   "difficulty": 1
+  },
+  {
+   "id": "h328",
+   "text": "What do Americans decorate with lights before Christmas?",
+   "options": [
+    "Cars",
+    "Garages",
+    "Fences",
+    "Houses"
+   ],
+   "correctIndex": 3,
+   "explanation": "Houses shine with lights — whole streets glow.",
+   "difficulty": 1
+  },
+  {
+   "id": "h329",
+   "text": "What do people say to each other at New Year midnight?",
+   "options": [
+    "Happy New Year!",
+    "Good morning!",
+    "Enjoy your meal!",
+    "Good night!"
+   ],
+   "correctIndex": 0,
+   "explanation": "Midnight greets come as wishes for a happy year.",
+   "difficulty": 1
+  },
+  {
+   "id": "h330",
+   "text": "Which snow packs into balls best?",
+   "options": [
+    "Dry snow",
+    "Wet snow",
+    "Icy snow",
+    "Colored snow"
+   ],
+   "correctIndex": 1,
+   "explanation": "Wet snow is sticky — perfect for snowmen.",
+   "difficulty": 1
+  },
+  {
+   "id": "h331",
+   "text": "What is the first guest of the new year called in Scotland?",
+   "options": [
+    "First flower",
+    "Midnighter",
+    "The first-foot",
+    "A zimnik"
+   ],
+   "correctIndex": 2,
+   "explanation": "The first-foot is the first guest, bringing luck.",
+   "difficulty": 2
+  },
+  {
+   "id": "h332",
+   "text": "What do people jump over before the Iranian New Year?",
+   "options": [
+    "A stream",
+    "A snowdrift",
+    "A rope",
+    "A bonfire"
+   ],
+   "correctIndex": 3,
+   "explanation": "Chaharshanbe Suri means leaping over bonfires.",
+   "difficulty": 2
+  },
+  {
+   "id": "h333",
+   "text": "What is the advent wreath woven from?",
+   "options": [
+    "Evergreen branches",
+    "Straw",
+    "Paper",
+    "Ribbons"
+   ],
+   "correctIndex": 0,
+   "explanation": "Evergreen wreath with candles — one per advent Sunday.",
+   "difficulty": 2
+  },
+  {
+   "id": "h334",
+   "text": "What is Christmas Eve called?",
+   "options": [
+    "Maslenitsa",
+    "Sochelnik",
+    "Kolyada",
+    "Svyatki"
+   ],
+   "correctIndex": 1,
+   "explanation": "Christmas Eve supper starts with the first star.",
+   "difficulty": 2
+  },
+  {
+   "id": "h335",
+   "text": "How do the French wish a Merry Christmas?",
+   "options": [
+    "Merry Christmas",
+    "With Christmas",
+    "Joyeux Noël",
+    "Gong Xi Fa Cai"
+   ],
+   "correctIndex": 2,
+   "explanation": "Joyeux Noël is the French Christmas greeting.",
+   "difficulty": 2
+  },
+  {
+   "id": "h336",
+   "text": "What is the Polish Christmas Eve supper called?",
+   "options": [
+    "Lunch",
+    "Brunch",
+    "A buffet",
+    "Wigilia"
+   ],
+   "correctIndex": 3,
+   "explanation": "Wigilia is the ceremonial Polish Christmas Eve meal.",
+   "difficulty": 2
+  },
+  {
+   "id": "h337",
+   "text": "What are Christmas songs called in English?",
+   "options": [
+    "Carols",
+    "Blues",
+    "Marches",
+    "Work chants"
+   ],
+   "correctIndex": 0,
+   "explanation": "A carol is an English Christmas song.",
+   "difficulty": 2
+  },
+  {
+   "id": "h338",
+   "text": "What happens to tree ornaments after the holidays?",
+   "options": [
+    "They are burned",
+    "Taken down and stored till next year",
+    "Given to neighbors",
+    "Left up forever"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ornaments are packed away carefully for next year.",
+   "difficulty": 2
+  },
+  {
+   "id": "h339",
+   "text": "What is written in chalk on doors in Poland at Christmas?",
+   "options": [
+    "Hearts",
+    "Smileys",
+    "K+M+B — initials of the three kings",
+    "Guest names"
+   ],
+   "correctIndex": 2,
+   "explanation": "K+M+B blesses the house — initials of the Magi.",
+   "difficulty": 2
+  },
+  {
+   "id": "h340",
+   "text": "What happens on Times Square at New Year midnight?",
+   "options": [
+    "Lights go out",
+    "A parade marches",
+    "Balloons fly off",
+    "The famous ball drops"
+   ],
+   "correctIndex": 3,
+   "explanation": "Since 1907 the ball drops on Times Square at midnight.",
+   "difficulty": 2
+  },
+  {
+   "id": "h341",
+   "text": "What does the first-foot bring to the household?",
+   "options": [
+    "Ash",
+    "Coal and bread",
+    "Flowers",
+    "A toy"
+   ],
+   "correctIndex": 1,
+   "explanation": "The first-foot brings coal and bread for warmth and food.",
+   "difficulty": 3
+  },
+  {
+   "id": "h342",
+   "text": "When does Advent begin?",
+   "options": [
+    "Four Sundays before Christmas",
+    "December 1",
+    "December 25",
+    "January 6"
+   ],
+   "correctIndex": 0,
+   "explanation": "Advent starts on the Sunday four weeks before Christmas.",
+   "difficulty": 3
+  },
+  {
+   "id": "h343",
+   "text": "What do the 12 dishes of Polish Wigilia symbolize?",
+   "options": [
+    "The apostles",
+    "The planets",
+    "Alphabet letters",
+    "The months of the year"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each dish stands for one month of the coming year.",
+   "difficulty": 3
+  },
+  {
+   "id": "h344",
+   "text": "What do the Japanese do to their homes before New Year?",
+   "options": [
+    "Hold a parade",
+    "Jump over fires",
+    "Osoji — a deep clean",
+    "Fly kites"
+   ],
+   "correctIndex": 2,
+   "explanation": "Osoji is the big clean-up to greet the year fresh.",
+   "difficulty": 3
+  },
+  {
+   "id": "h345",
+   "text": "What is Svyatki fortune-telling?",
+   "options": [
+    "Sports betting",
+    "Divination between Christmas and Epiphany",
+    "Cooking experiments",
+    "Board games"
+   ],
+   "correctIndex": 1,
+   "explanation": "During Yuletide, girls told fortunes about the future.",
+   "difficulty": 3
+  },
+  {
+   "id": "h346",
+   "text": "What do British children leave out for Santa?",
+   "options": [
+    "Sherry and a mince pie",
+    "Coffee",
+    "Lemonade",
+    "Juice"
+   ],
+   "correctIndex": 0,
+   "explanation": "British kids leave Santa sherry and a mince pie.",
+   "difficulty": 3
+  },
+  {
+   "id": "h347",
+   "text": "When are presents opened in Germany?",
+   "options": [
+    "January 1",
+    "The morning of December 25",
+    "December 6",
+    "The evening of December 24"
+   ],
+   "correctIndex": 3,
+   "explanation": "German gift-giving happens on Holy Eve, December 24.",
+   "difficulty": 3
+  },
+  {
+   "id": "h348",
+   "text": "Which funny log tradition belongs to Catalonia?",
+   "options": [
+    "Dancing around a burning log",
+    "Painting logs blue",
+    "Tió de Nadal — a log that yields gifts",
+    "Gifting logs to neighbors"
+   ],
+   "correctIndex": 2,
+   "explanation": "Tió de Nadal hides small gifts for the children.",
+   "difficulty": 3
+  },
+  {
+   "id": "h349",
+   "text": "How do people get to Christmas morning mass in Caracas?",
+   "options": [
+    "Swimming in the ocean",
+    "On roller skates",
+    "By helicopter",
+    "Playing golf"
+   ],
+   "correctIndex": 1,
+   "explanation": "In the Venezuelan capital, mass-goers skate to church.",
+   "difficulty": 3
+  },
+  {
+   "id": "h350",
+   "text": "What is the yule log custom?",
+   "options": [
+    "A log burned on Christmas Eve",
+    "A Christmas cake",
+    "A fire dance",
+    "An old song"
+   ],
+   "correctIndex": 0,
+   "explanation": "The log burned in the hearth lit the candles.",
+   "difficulty": 3
+  },
+  {
+   "id": "h351",
+   "text": "Which word did kolyadki come from?",
+   "options": [
+    "A Greek chorus",
+    "The name Kolya",
+    "Latin Calendae — the first day of the month",
+    "The word for cola"
+   ],
+   "correctIndex": 2,
+   "explanation": "Kolyada traces back to Latin Calendae.",
+   "difficulty": 4
+  },
+  {
+   "id": "h352",
+   "text": "When do Catholics celebrate Three Kings Day?",
+   "options": [
+    "December 25",
+    "January 1",
+    "February 2",
+    "January 6"
+   ],
+   "correctIndex": 3,
+   "explanation": "Epiphany on January 6 closes the Christmas cycle.",
+   "difficulty": 4
+  },
+  {
+   "id": "h353",
+   "text": "What is the Orthodox Christmas fast called?",
+   "options": [
+    "The Philippian fast",
+    "Great Lent",
+    "The Peter fast",
+    "The Dormition fast"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Christmas fast is also called the Philippian fast.",
+   "difficulty": 4
+  },
+  {
+   "id": "h354",
+   "text": "Where did the stocking-by-the-chimney custom come from?",
+   "options": [
+    "From ad campaigns",
+    "From the legend of Saint Nicholas",
+    "From 19th-century fashion",
+    "From a Santa movie"
+   ],
+   "correctIndex": 1,
+   "explanation": "Saint Nicholas tossed gold into stockings by the fire.",
+   "difficulty": 4
+  },
+  {
+   "id": "h355",
+   "text": "Where is the longest Christmas season in the world?",
+   "options": [
+    "Only the day itself",
+    "All of December",
+    "The Philippines — September to January",
+    "Only Christmas Eve"
+   ],
+   "correctIndex": 2,
+   "explanation": "In the Philippines the season starts in September.",
+   "difficulty": 4
+  },
+  {
+   "id": "h356",
+   "text": "What is the Japanese long New Year noodle called?",
+   "options": [
+    "Ramen",
+    "Udon",
+    "Funchoza",
+    "Toshikoshi soba"
+   ],
+   "correctIndex": 3,
+   "explanation": "Toshikoshi soba — long noodles for a long life.",
+   "difficulty": 4
+  },
+  {
+   "id": "h357",
+   "text": "Which Swedish winter holiday falls on December 13?",
+   "options": [
+    "Saint Lucia Day — a candle procession",
+    "The King day",
+    "Fisherman Day",
+    "Snow Day"
+   ],
+   "correctIndex": 0,
+   "explanation": "Lucia Day brings girls in candle crowns.",
+   "difficulty": 4
+  },
+  {
+   "id": "h358",
+   "text": "What is Hanukkah gelt?",
+   "options": [
+    "A candle",
+    "Money for children, now chocolate coins",
+    "A cookie",
+    "A spinning toy"
+   ],
+   "correctIndex": 1,
+   "explanation": "Gelt — Hanukkah money, today chocolate coins.",
+   "difficulty": 4
+  },
+  {
+   "id": "h359",
+   "text": "Who staged the first live nativity scene in 1223?",
+   "options": [
+    "Francis of Assisi",
+    "Richard the Lionheart",
+    "Gregory XIII",
+    "Martin Luther"
+   ],
+   "correctIndex": 0,
+   "explanation": "Francis of Assisi staged the first living nativity.",
+   "difficulty": 4
+  },
+  {
+   "id": "h360",
+   "text": "What is the Yule Log on American television?",
+   "options": [
+    "A snowman show",
+    "A cartoon marathon",
+    "A New York parade",
+    "A broadcast of a burning fireplace"
+   ],
+   "correctIndex": 3,
+   "explanation": "Yule Log is a TV broadcast of a crackling fire.",
+   "difficulty": 4
+  },
+  {
+   "id": "h361",
+   "text": "What do you ride down a snowy hill?",
+   "options": [
+    "A sled",
+    "A scooter",
+    "A bicycle",
+    "Roller skates"
+   ],
+   "correctIndex": 0,
+   "explanation": "A sled is the classic ride for backyard hills.",
+   "difficulty": 1
+  },
+  {
+   "id": "h362",
+   "text": "What do you wear to skate on ice?",
+   "options": [
+    "Fins",
+    "Skates",
+    "Sneakers",
+    "Slippers"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ice skating needs bladed skates.",
+   "difficulty": 1
+  },
+  {
+   "id": "h363",
+   "text": "Where do people skate in a city?",
+   "options": [
+    "On the beach",
+    "In the pool",
+    "At the rink",
+    "On the lawn"
+   ],
+   "correctIndex": 2,
+   "explanation": "A rink is an ice-covered area for skating.",
+   "difficulty": 1
+  },
+  {
+   "id": "h364",
+   "text": "What game uses thrown snow?",
+   "options": [
+    "Ball",
+    "Snowballs",
+    "Puck",
+    "Bowling"
+   ],
+   "correctIndex": 3,
+   "explanation": "Snowball fights test your aim and dodging.",
+   "difficulty": 1
+  },
+  {
+   "id": "h365",
+   "text": "Which winter sport uses sticks and a puck?",
+   "options": [
+    "Hockey",
+    "Football",
+    "Basketball",
+    "Tennis"
+   ],
+   "correctIndex": 0,
+   "explanation": "Hockey teams chase a puck across the ice.",
+   "difficulty": 1
+  },
+  {
+   "id": "h366",
+   "text": "What is riding an inflatable ring down a slope called?",
+   "options": [
+    "Tubing",
+    "Surfing",
+    "Snorkeling",
+    "Trampoline"
+   ],
+   "correctIndex": 0,
+   "explanation": "Tubing is sledding down slopes on inflatable rings.",
+   "difficulty": 1
+  },
+  {
+   "id": "h367",
+   "text": "What are racing on skis called?",
+   "options": [
+    "Pool sprints",
+    "Road marathons",
+    "Cross-country races",
+    "Cyclocross"
+   ],
+   "correctIndex": 2,
+   "explanation": "Cross-country skiing races pit skiers against the clock.",
+   "difficulty": 1
+  },
+  {
+   "id": "h368",
+   "text": "What is built from snow like a fortress?",
+   "options": [
+    "A sandcastle",
+    "A snow fort",
+    "A birdhouse",
+    "A tent"
+   ],
+   "correctIndex": 3,
+   "explanation": "Snow forts make walls for snowball fights.",
+   "difficulty": 1
+  },
+  {
+   "id": "h369",
+   "text": "What are the main winter competitions of the planet called?",
+   "options": [
+    "The Winter Olympics",
+    "A yard festival",
+    "A weekend tournament",
+    "A fun run"
+   ],
+   "correctIndex": 0,
+   "explanation": "Winter athletes meet at the Olympic Games.",
+   "difficulty": 1
+  },
+  {
+   "id": "h370",
+   "text": "What is a ski track?",
+   "options": [
+    "An icy river",
+    "A trail left by skis",
+    "A forest path",
+    "A mountain road"
+   ],
+   "correctIndex": 1,
+   "explanation": "A ski track is the groove skis leave in snow.",
+   "difficulty": 1
+  },
+  {
+   "id": "h371",
+   "text": "Where were the first Winter Olympic Games held?",
+   "options": [
+    "Moscow",
+    "Sochi",
+    "Chamonix",
+    "Lake Placid"
+   ],
+   "correctIndex": 2,
+   "explanation": "The first Winter Games were held in Chamonix in 1924.",
+   "difficulty": 2
+  },
+  {
+   "id": "h372",
+   "text": "What do ski jumpers do from the ramp?",
+   "options": [
+    "High jump",
+    "Somersaults",
+    "Snake flying",
+    "Jump as far as possible"
+   ],
+   "correctIndex": 3,
+   "explanation": "Ski jumping measures the length of the flight.",
+   "difficulty": 2
+  },
+  {
+   "id": "h373",
+   "text": "Which sport combines skiing and shooting?",
+   "options": [
+    "Biathlon",
+    "Slalom",
+    "Cross-country",
+    "Hockey"
+   ],
+   "correctIndex": 0,
+   "explanation": "Biathlon is a ski race with rifle shooting.",
+   "difficulty": 2
+  },
+  {
+   "id": "h374",
+   "text": "What is slalom?",
+   "options": [
+    "High jump",
+    "A downhill run between flags",
+    "Lap running",
+    "Puck shots"
+   ],
+   "correctIndex": 1,
+   "explanation": "Slalom weaves between flags down the slope.",
+   "difficulty": 2
+  },
+  {
+   "id": "h375",
+   "text": "Which country is the home of ice hockey?",
+   "options": [
+    "USA",
+    "Russia",
+    "Canada",
+    "Sweden"
+   ],
+   "correctIndex": 2,
+   "explanation": "Modern ice hockey was born in Canada.",
+   "difficulty": 2
+  },
+  {
+   "id": "h376",
+   "text": "What is a snowboard?",
+   "options": [
+    "A ski pole",
+    "Skates",
+    "A sled",
+    "A board for riding down slopes"
+   ],
+   "correctIndex": 3,
+   "explanation": "A snowboard is one board for downhill riding.",
+   "difficulty": 2
+  },
+  {
+   "id": "h377",
+   "text": "Where do speed skaters race?",
+   "options": [
+    "On an oval of ice",
+    "On grass",
+    "On asphalt",
+    "In a sandbox"
+   ],
+   "correctIndex": 0,
+   "explanation": "Speed skating runs on an oval ice track.",
+   "difficulty": 2
+  },
+  {
+   "id": "h378",
+   "text": "What is winter swimming in an ice hole called?",
+   "options": [
+    "Winter swimming",
+    "Snorkeling",
+    "Surfing",
+    "Diving"
+   ],
+   "correctIndex": 0,
+   "explanation": "Winter swimming means icy dips for hardening.",
+   "difficulty": 2
+  },
+  {
+   "id": "h379",
+   "text": "What do curlers slide across the ice?",
+   "options": [
+    "A puck",
+    "A ball",
+    "A stone",
+    "A shot"
+   ],
+   "correctIndex": 2,
+   "explanation": "Curling stones slide toward the target rings.",
+   "difficulty": 2
+  },
+  {
+   "id": "h380",
+   "text": "What is the headfirst sled race called?",
+   "options": [
+    "Bobsled",
+    "Curling",
+    "Short track",
+    "Skeleton"
+   ],
+   "correctIndex": 3,
+   "explanation": "Skeleton races headfirst on a small sled.",
+   "difficulty": 2
+  },
+  {
+   "id": "h381",
+   "text": "Which country leads in all-time Winter Olympic medals?",
+   "options": [
+    "USA",
+    "Norway",
+    "Russia",
+    "Germany"
+   ],
+   "correctIndex": 1,
+   "explanation": "Norway holds the record for Winter Games medals.",
+   "difficulty": 3
+  },
+  {
+   "id": "h382",
+   "text": "In what year were the first Winter Olympics held?",
+   "options": [
+    "1924",
+    "1896",
+    "1936",
+    "1952"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Winter Olympics started in Chamonix in 1924.",
+   "difficulty": 3
+  },
+  {
+   "id": "h383",
+   "text": "What is bobsled?",
+   "options": [
+    "Tower diving",
+    "Straight-line skiing",
+    "Backwards skating",
+    "Racing steerable sleds down a track"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bobsled capsules race down an icy chute.",
+   "difficulty": 3
+  },
+  {
+   "id": "h384",
+   "text": "What is short track?",
+   "options": [
+    "Long jump",
+    "Downhill racing",
+    "Speed skating on a small oval",
+    "Grass skiing"
+   ],
+   "correctIndex": 2,
+   "explanation": "Short track is sprint skating on a tight oval.",
+   "difficulty": 3
+  },
+  {
+   "id": "h385",
+   "text": "Which city hosted the 2014 Winter Olympics?",
+   "options": [
+    "Moscow",
+    "Sochi",
+    "Kazan",
+    "Saint Petersburg"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sochi 2014 — Winter Games by the Black Sea.",
+   "difficulty": 3
+  },
+  {
+   "id": "h386",
+   "text": "Which country first used skates as transport?",
+   "options": [
+    "The Netherlands",
+    "Italy",
+    "Spain",
+    "Greece"
+   ],
+   "correctIndex": 0,
+   "explanation": "Skates are a Dutch way across frozen canals.",
+   "difficulty": 3
+  },
+  {
+   "id": "h387",
+   "text": "What is the ski jump ramp called?",
+   "options": [
+    "A staircase",
+    "A gate",
+    "A bridge",
+    "The jump hill"
+   ],
+   "correctIndex": 3,
+   "explanation": "The jump hill launches skiers into flight.",
+   "difficulty": 3
+  },
+  {
+   "id": "h388",
+   "text": "What do hockey players do with the puck?",
+   "options": [
+    "Carry it by foot",
+    "Throw it in a basket",
+    "Shoot it into the goal",
+    "Kick it"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sticks send the puck into the rival goal.",
+   "difficulty": 3
+  },
+  {
+   "id": "h389",
+   "text": "What does a biathlete need besides skis?",
+   "options": [
+    "A ball",
+    "A rifle",
+    "A racket",
+    "A stick"
+   ],
+   "correctIndex": 1,
+   "explanation": "At the range, biathletes shoot a small-bore rifle.",
+   "difficulty": 3
+  },
+  {
+   "id": "h390",
+   "text": "What is freestyle skiing?",
+   "options": [
+    "Acrobatics on skis",
+    "Walking on skis",
+    "Steeplechase",
+    "Sail skiing"
+   ],
+   "correctIndex": 0,
+   "explanation": "Freestyle skiing is flips and tricks mid-air.",
+   "difficulty": 3
+  },
+  {
+   "id": "h391",
+   "text": "Which Winter Olympics had the 1980 Miracle on Ice?",
+   "options": [
+    "Sapporo",
+    "Grenoble",
+    "Lake Placid",
+    "Calgary"
+   ],
+   "correctIndex": 2,
+   "explanation": "Lake Placid 1980: the US hockey Miracle on Ice.",
+   "difficulty": 4
+  },
+  {
+   "id": "h392",
+   "text": "What is the Vasaloppet?",
+   "options": [
+    "A skating festival",
+    "An Austrian biathlon",
+    "A sledding championship",
+    "A famous ski race in Sweden"
+   ],
+   "correctIndex": 3,
+   "explanation": "Vasaloppet is the legendary 90 km Swedish ski race.",
+   "difficulty": 4
+  },
+  {
+   "id": "h393",
+   "text": "Which winter sport is called chess on ice?",
+   "options": [
+    "Curling",
+    "Chess",
+    "Figure skating",
+    "Hockey"
+   ],
+   "correctIndex": 0,
+   "explanation": "Curling is tactical — hence the chess nickname.",
+   "difficulty": 4
+  },
+  {
+   "id": "h394",
+   "text": "What is a halfpipe in snowboarding?",
+   "options": [
+    "A jump ramp",
+    "A half-tube for tricks",
+    "Flag gates",
+    "A straight slope"
+   ],
+   "correctIndex": 1,
+   "explanation": "A halfpipe is a half-tube for aerial tricks.",
+   "difficulty": 4
+  },
+  {
+   "id": "h395",
+   "text": "Where is the Holmenkollen ski festival held?",
+   "options": [
+    "Stockholm",
+    "Helsinki",
+    "Oslo",
+    "Copenhagen"
+   ],
+   "correctIndex": 2,
+   "explanation": "Holmenkollen is the famous ski jump of Oslo.",
+   "difficulty": 4
+  },
+  {
+   "id": "h396",
+   "text": "What makes up the Nordic combined event?",
+   "options": [
+    "Skiing and biathlon",
+    "Skating and skiing",
+    "Sledding and skiing",
+    "Ski jumping and a cross-country race"
+   ],
+   "correctIndex": 3,
+   "explanation": "Nordic combined is a jump plus a ski race.",
+   "difficulty": 4
+  },
+  {
+   "id": "h397",
+   "text": "Which cross-country technique arrived in the 1980s?",
+   "options": [
+    "Skate skiing",
+    "Classic style",
+    "Diagonal stride",
+    "Double poling"
+   ],
+   "correctIndex": 0,
+   "explanation": "Skate skiing — the V-push of the 1980s.",
+   "difficulty": 4
+  },
+  {
+   "id": "h398",
+   "text": "What is a quad toe loop?",
+   "options": [
+    "A spin",
+    "A jump with four rotations",
+    "A lift",
+    "A glide"
+   ],
+   "correctIndex": 1,
+   "explanation": "A quad is a jump with four full rotations.",
+   "difficulty": 4
+  },
+  {
+   "id": "h399",
+   "text": "What is the axel in figure skating?",
+   "options": [
+    "A spin",
+    "A lift",
+    "A jump",
+    "A step"
+   ],
+   "correctIndex": 2,
+   "explanation": "The axel is the only jump launched forward.",
+   "difficulty": 4
+  },
+  {
+   "id": "h400",
+   "text": "What does the word biathlon mean?",
+   "options": [
+    "Fast running",
+    "Snow battle",
+    "Accurate shooting",
+    "Two contests"
+   ],
+   "correctIndex": 3,
+   "explanation": "Bi means two, athlon means contest — ski and shoot.",
+   "difficulty": 4
+  },
+  {
+   "id": "h401",
+   "text": "Which tree is the tallest in the world?",
+   "options": [
+    "A sequoia",
+    "A birch",
+    "An oak",
+    "A willow"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Hyperion sequoia stands over 115 meters tall.",
+   "difficulty": 1
+  },
+  {
+   "id": "h402",
+   "text": "Which Russian city is the official home of Ded Moroz?",
+   "options": [
+    "Sochi",
+    "Veliky Ustyug",
+    "Tula",
+    "Suzdal"
+   ],
+   "correctIndex": 1,
+   "explanation": "Veliky Ustyug was declared the home of Ded Moroz.",
+   "difficulty": 1
+  },
+  {
+   "id": "h403",
+   "text": "Which star points to the north?",
+   "options": [
+    "Sirius",
+    "Vega",
+    "Polaris",
+    "The Sun"
+   ],
+   "correctIndex": 2,
+   "explanation": "Polaris sits almost above the North Pole.",
+   "difficulty": 1
+  },
+  {
+   "id": "h404",
+   "text": "How many colors does a rainbow have?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "correctIndex": 3,
+   "explanation": "Seven colors run from red to violet.",
+   "difficulty": 1
+  },
+  {
+   "id": "h405",
+   "text": "What goes on your feet in deep frost?",
+   "options": [
+    "Valenki felt boots",
+    "Flip-flops",
+    "Sneakers",
+    "Sandals"
+   ],
+   "correctIndex": 0,
+   "explanation": "Valenki are felted wool boots for frost.",
+   "difficulty": 1
+  },
+  {
+   "id": "h406",
+   "text": "Which sour berry winters on the bogs?",
+   "options": [
+    "An apricot",
+    "Cranberry",
+    "A banana",
+    "A pineapple"
+   ],
+   "correctIndex": 1,
+   "explanation": "Cranberries winter under the snow on bogs.",
+   "difficulty": 1
+  },
+  {
+   "id": "h407",
+   "text": "What is the snow house of the Inuit called?",
+   "options": [
+    "A hut",
+    "A yurt",
+    "An igloo",
+    "A hut-shack"
+   ],
+   "correctIndex": 2,
+   "explanation": "An igloo is a snow house, warm inside.",
+   "difficulty": 1
+  },
+  {
+   "id": "h408",
+   "text": "Which continent is the hottest?",
+   "options": [
+    "Europe",
+    "Australia",
+    "Antarctica",
+    "Africa"
+   ],
+   "correctIndex": 3,
+   "explanation": "Africa is the hottest continent.",
+   "difficulty": 1
+  },
+  {
+   "id": "h409",
+   "text": "Which city is the capital of Russia?",
+   "options": [
+    "Moscow",
+    "Saint Petersburg",
+    "Kazan",
+    "Sochi"
+   ],
+   "correctIndex": 0,
+   "explanation": "Moscow is the capital of Russia.",
+   "difficulty": 1
+  },
+  {
+   "id": "h410",
+   "text": "What fills an old thermometer?",
+   "options": [
+    "Juice",
+    "Mercury",
+    "Milk",
+    "Oil"
+   ],
+   "correctIndex": 1,
+   "explanation": "Old thermometers hold mercury — broken ones are toxic.",
+   "difficulty": 1
+  },
+  {
+   "id": "h411",
+   "text": "What is a kadomatsu?",
+   "options": [
+    "A Japanese drum",
+    "A tea kind",
+    "A pine-and-bamboo decoration",
+    "A fan dance"
+   ],
+   "correctIndex": 2,
+   "explanation": "Kadomatsu by the door wish long life.",
+   "difficulty": 2
+  },
+  {
+   "id": "h412",
+   "text": "Which carnival is the most famous winter one in Europe?",
+   "options": [
+    "The Riga one",
+    "The Nice carnival",
+    "The Rio carnival",
+    "The Venice Carnival"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Venice Carnival means masks and gondolas in winter.",
+   "difficulty": 2
+  },
+  {
+   "id": "h413",
+   "text": "Which sea is the saltiest?",
+   "options": [
+    "The Dead Sea",
+    "The Red Sea",
+    "The Black Sea",
+    "The Baltic"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Dead Sea is up to 34% salt — you cannot sink.",
+   "difficulty": 2
+  },
+  {
+   "id": "h414",
+   "text": "Which Japanese city hosts a snow festival?",
+   "options": [
+    "Kyoto",
+    "Sapporo",
+    "Tokyo",
+    "Osaka"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sapporo Snow Festival builds giant ice sculptures.",
+   "difficulty": 2
+  },
+  {
+   "id": "h415",
+   "text": "Which star is closest to Earth?",
+   "options": [
+    "Sirius",
+    "Polaris",
+    "The Sun",
+    "Proxima"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Sun is nearest — only 150 million km away.",
+   "difficulty": 2
+  },
+  {
+   "id": "h416",
+   "text": "Which continent is the largest?",
+   "options": [
+    "Africa",
+    "Australia",
+    "Antarctica",
+    "Eurasia"
+   ],
+   "correctIndex": 3,
+   "explanation": "Eurasia is the largest continent on the planet.",
+   "difficulty": 2
+  },
+  {
+   "id": "h417",
+   "text": "Which city floats a giant Christmas tree on a lake?",
+   "options": [
+    "Rio de Janeiro",
+    "Paris",
+    "London",
+    "Berlin"
+   ],
+   "correctIndex": 0,
+   "explanation": "Rio's floating tree is among the world's largest.",
+   "difficulty": 2
+  },
+  {
+   "id": "h418",
+   "text": "Which lake is the largest by area?",
+   "options": [
+    "Baikal",
+    "The Caspian",
+    "Victoria",
+    "Titicaca"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Caspian is the largest lake on Earth by area.",
+   "difficulty": 2
+  },
+  {
+   "id": "h419",
+   "text": "Where is one of the world's largest rinks — on a main square?",
+   "options": [
+    "In Moscow",
+    "In Vienna",
+    "In Mexico City",
+    "In Tokyo"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Zócalo rink in Mexico City is among the largest.",
+   "difficulty": 2
+  },
+  {
+   "id": "h420",
+   "text": "Which ocean is the coldest?",
+   "options": [
+    "The Pacific",
+    "The Atlantic",
+    "The Indian",
+    "The Arctic"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Arctic Ocean is the coldest of all.",
+   "difficulty": 2
+  },
+  {
+   "id": "h421",
+   "text": "Which country gives London its Christmas tree?",
+   "options": [
+    "France",
+    "Norway",
+    "The USA",
+    "Sweden"
+   ],
+   "correctIndex": 1,
+   "explanation": "Norway gifts London a tree in thanks for the war.",
+   "difficulty": 3
+  },
+  {
+   "id": "h422",
+   "text": "Which tree is the oldest on the planet?",
+   "options": [
+    "Old Tjikko the spruce",
+    "The Sherman sequoia",
+    "A baobab",
+    "The Fortingall yew"
+   ],
+   "correctIndex": 0,
+   "explanation": "Old Tjikko in Sweden is about 9,500 years old.",
+   "difficulty": 3
+  },
+  {
+   "id": "h423",
+   "text": "Where is most of the planet's ice concentrated?",
+   "options": [
+    "In Greenland",
+    "In the Alps",
+    "In the Himalayas",
+    "In the Antarctic ice sheet"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Antarctic sheet holds about 90% of world ice.",
+   "difficulty": 3
+  },
+  {
+   "id": "h424",
+   "text": "Which tree stands at Christmas on Saint Peter's Square?",
+   "options": [
+    "A palm",
+    "A bonsai",
+    "A spruce",
+    "A cypress"
+   ],
+   "correctIndex": 2,
+   "explanation": "A Christmas spruce rises on Saint Peter's Square yearly.",
+   "difficulty": 3
+  },
+  {
+   "id": "h425",
+   "text": "Which tree is the most massive in the world?",
+   "options": [
+    "A baobab",
+    "The General Sherman sequoia",
+    "An oak",
+    "A eucalyptus"
+   ],
+   "correctIndex": 1,
+   "explanation": "General Sherman is the most massive tree alive.",
+   "difficulty": 3
+  },
+  {
+   "id": "h426",
+   "text": "Which parade opens the holiday season in New York?",
+   "options": [
+    "The Macy's parade",
+    "The Rose Parade",
+    "A Santa parade",
+    "The St. Patrick parade"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Macy's Thanksgiving parade opens the season.",
+   "difficulty": 3
+  },
+  {
+   "id": "h427",
+   "text": "Where was the record 37-meter snowman built?",
+   "options": [
+    "In Moscow",
+    "In Tokyo",
+    "In Paris",
+    "In Maine, USA"
+   ],
+   "correctIndex": 3,
+   "explanation": "The record snowman Olympia stood 37 meters in Maine.",
+   "difficulty": 3
+  },
+  {
+   "id": "h428",
+   "text": "Which city is famous for its ice-city festival?",
+   "options": [
+    "Moscow",
+    "Sochi",
+    "Harbin",
+    "Dubai"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Harbin ice city builds record ice buildings.",
+   "difficulty": 3
+  },
+  {
+   "id": "h429",
+   "text": "Which Swedish town rebuilds an ice hotel every winter?",
+   "options": [
+    "Stockholm",
+    "Jukkasjärvi",
+    "Gothenburg",
+    "Malmö"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Jukkasjärvi ice hotel is rebuilt every winter.",
+   "difficulty": 3
+  },
+  {
+   "id": "h430",
+   "text": "Which tree is the main Christmas tree of Moscow?",
+   "options": [
+    "The GUM tree on Red Square",
+    "A Zaryadye tree",
+    "The VDNKh tree",
+    "The Gorky Park tree"
+   ],
+   "correctIndex": 0,
+   "explanation": "The main Moscow tree rises by GUM on Red Square.",
+   "difficulty": 3
+  },
+  {
+   "id": "h431",
+   "text": "Which German Christmas market is the most famous?",
+   "options": [
+    "Hamburg",
+    "Berlin",
+    "Nuremberg",
+    "Munich"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Nuremberg Christkindlesmarkt is Germany's most famous.",
+   "difficulty": 4
+  },
+  {
+   "id": "h432",
+   "text": "Which lake is the highest great lake on Earth?",
+   "options": [
+    "Baikal",
+    "The Caspian",
+    "Victoria",
+    "Titicaca"
+   ],
+   "correctIndex": 3,
+   "explanation": "Titicaca lies 3,800 meters up in the Andes.",
+   "difficulty": 4
+  },
+  {
+   "id": "h433",
+   "text": "Which New Year fireworks does the whole world watch?",
+   "options": [
+    "Sydney",
+    "London",
+    "Moscow",
+    "New York"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sydney's harbour fireworks are the most watched.",
+   "difficulty": 4
+  },
+  {
+   "id": "h434",
+   "text": "Which skyscraper hosts a famous New Year show?",
+   "options": [
+    "The Empire State",
+    "The Burj Khalifa",
+    "The Shanghai Tower",
+    "One World Trade"
+   ],
+   "correctIndex": 1,
+   "explanation": "The 828-meter Burj Khalifa fireworks go worldwide.",
+   "difficulty": 4
+  },
+  {
+   "id": "h435",
+   "text": "Where did the record snowball fight take place?",
+   "options": [
+    "In Moscow",
+    "In Tokyo",
+    "In Seattle — 5,834 people",
+    "In Paris"
+   ],
+   "correctIndex": 2,
+   "explanation": "The record snowball fight drew 5,834 in Seattle.",
+   "difficulty": 4
+  },
+  {
+   "id": "h436",
+   "text": "Which waterfall is the tallest in the world?",
+   "options": [
+    "Niagara",
+    "Victoria",
+    "Iguazu",
+    "Angel Falls"
+   ],
+   "correctIndex": 3,
+   "explanation": "Angel Falls drops 979 meters — a world record.",
+   "difficulty": 4
+  },
+  {
+   "id": "h437",
+   "text": "Which carnival is the largest winter one in the world?",
+   "options": [
+    "The Quebec Carnival",
+    "A Miami fest",
+    "A Texas festival",
+    "The Rio carnival"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Quebec Carnival is the world's largest winter carnival.",
+   "difficulty": 4
+  },
+  {
+   "id": "h438",
+   "text": "Which lake is the largest freshwater one by area?",
+   "options": [
+    "The Caspian",
+    "Lake Superior",
+    "Baikal",
+    "Victoria"
+   ],
+   "correctIndex": 1,
+   "explanation": "Lake Superior is the largest freshwater lake.",
+   "difficulty": 4
+  },
+  {
+   "id": "h439",
+   "text": "Which animal is the largest in Earth's history?",
+   "options": [
+    "An elephant",
+    "A giraffe",
+    "The blue whale",
+    "A sperm whale"
+   ],
+   "correctIndex": 2,
+   "explanation": "The blue whale is the largest animal ever.",
+   "difficulty": 4
+  },
+  {
+   "id": "h440",
+   "text": "Whose year will 2026 be in the Chinese zodiac?",
+   "options": [
+    "2025 — Snake",
+    "2027 — Goat",
+    "2028 — Monkey",
+    "2026 — Horse"
+   ],
+   "correctIndex": 3,
+   "explanation": "2026 is the Fire Horse year of the Chinese calendar.",
+   "difficulty": 4
+  }
+ ]
+}

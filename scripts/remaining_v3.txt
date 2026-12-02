@@ -1,0 +1,132 @@
+Distinct Cyrillic option strings: 66
+
+  [  13x] "Джордж «Корпсгриндер»"
+  [   4x] "Jim Morrison найден мёртвым в ванне. Причина"
+  [   4x] "П‑Фанк"
+  [   4x] "Йонне Ярвеля"
+  [   3x] "Идея пришла от сестры Ангуса"
+  [   3x] "Кобейн признался: Nevermind"
+  [   3x] "Выступление Queen в Wembley стало лучшим в истории Live Aid"
+  [   3x] "Клайн разбилась в 1963-м в 30 лет. Crazy"
+  [   3x] "Спрингстин решал все вопросы группы сам"
+  [   3x] "Doherty и Барат"
+  [   3x] "Label Motown did not want to выпускать What's Going On"
+  [   3x] "Pornography записан в депрессии на наркотиках. Обложка"
+  [   3x] "Romy Madley Croft и Oliver Sim. xx (2009)"
+  [   2x] "Песня"
+  [   2x] "Флей вдохновился выступлением группы Fear"
+  [   2x] "Участники закончили Колумбийский университет. Ezra Koenig"
+  [   2x] "Turner сбежала от Ike с долгами. Private Dancer (1984)"
+  [   2x] "Photograph was written с Харрисоном. Ринго"
+  [   2x] "Ковердэйл собрал Whitesnake в 1978-м. Here I Go Again"
+  [   2x] "Dave Davies пrockолол динамик бритвой"
+  [   2x] "O'Riordan использовала Irish йодль в choruses"
+  [   2x] "Debbie Harry читает rap в Rapture (1981). Grandmaster Flash"
+  [   2x] "Ябс присоединился к Scorpions в 1978-м. Его Flying V"
+  [   2x] "Axl Rose wrote песню в 1986-м, выпустили в 1991-м. Клип"
+  [   2x] "Дебют Interpol (2002)"
+  [   2x] "Песня 1976 года"
+  [   2x] "Создана producer Лиамом Хоулеттом. Firestarter (1996)"
+  [   2x] "Albarn создал Gorillaz в 1998-м"
+  [   2x] "Рифф Smoke on the Water (1972)"
+  [   2x] "Песня was written guitaristом Бахманом. Заикание в припеве"
+  [   2x] "Грол записал первый альбом один"
+  [   2x] "Уотерс ненавидит войну. The Wall"
+  [   2x] "Kim Gordon и Thurston Moore. Daydream Nation (1988)"
+  [   2x] "Harvest записан в амбаре с оркестром. Heart of Gold"
+  [   1x] "Авиакатастрофа 3 февраля 1959-го"
+  [   1x] "Группа The Pips"
+  [   1x] "The Beatles перепели Twist and Shout. Shout"
+  [   1x] "Зигги С��ардаст"
+  [   1x] "Звук монет и кассового аппарата"
+  [   1x] "Kate Pierson и Сindie Уилсон"
+  [   1x] "Карин и Улаф Драйер. Deep Cuts (2003)"
+  [   1x] "Dan Auerbach и Patrick Carney. El Camino (2011)"
+  [   1x] "Morrissey founded The Smiths в 1982-м. Его текст��"
+  [   1x] "Running on Empty (1977) записан во время тура"
+  [   1x] "Четвёртый альбом Queen (1975) с Bohemian Rhapsody. Name"
+  [   1x] "Loveless стоил £250 000"
+  [   1x] "Sgt. Pepper обошёлся в £25 000"
+  [   1x] "Stevens принял ислам в 1977-м. Father and Son (70)"
+  [   1x] "Sam Moore и Dave Prater"
+  [   1x] "Пауэр-аккорд"
+  [   1x] "Отель на обложке"
+  [   1x] "Andy Bell (vocals) и Vince Clarke (synthesizer). Clarke"
+  [   1x] "Рифф 1972 года"
+  [   1x] "Грол записал первый альбом Foo Fighters один"
+  [   1x] "Дебют Boston (1976) разошёлся тиражом 17 млн"
+  [   1x] "Песня разделена popолам"
+  [   1x] "Альбом номинировался на 7 Грэмми. 1979"
+  [   1x] "Steven Tyler и Joe Perry"
+  [   1x] "Trio из Бангора. Tourist History (2010)"
+  [   1x] "Тексты Мэтта Бернингера"
+  [   1x] "Группа записала 21 хит в топ-10. Name"
+  [   1x] "Label хотел хит"
+  [   1x] "Stills wrote Judy Blue Eyes о Joni Mitchell. Ohio"
+  [   1x] "Последний concert The Beatles"
+  [   1x] "Леннон-Маккартни"
+  [   1x] "Clapton ушёл из-за коммерции, Beck"
+
+
+=== Questions (118) ===
+  q0518: "Which of these bands recorded the album 'IV'?"
+    OPT: Песня
+  q0521: "Which of these bands recorded the album 'Manipulator'?"
+    OPT: Флей вдохновился выступлением группы Fear
+  q0556: "Which of these bands recorded the album 'Setting Sons'?"
+    OPT: Авиакатастрофа 3 февраля 1959-го
+    OPT: Группа The Pips
+  q0584: "Which of these bands recorded the album 'Setting Sons'?"
+    OPT: The Beatles перепели Twist and Shout. Shout
+  q0617: "Which of these bands recorded the album 'Harvest'?"
+    OPT: Участники закончили Колумбийский университет. Ezra Koenig
+  q0659: "Which of these bands recorded the album 'Boxer'?"
+    OPT: Зигги С��ардаст
+  q0665: "Which of these bands recorded the album 'Parklife'?"
+    OPT: Идея пришла от сестры Ангуса
+  q0676: "Which of these bands recorded the album 'Songs for the Deaf'?"
+    OPT: Turner сбежала от Ike с долгами. Private Dancer (1984)
+  q0678: "Which of these bands recorded the album 'In the Aeroplane Over the Sea'?"
+    OPT: Участники закончили Колумбийский университет. Ezra Koenig
+  q0681: "Which of these bands recorded the album 'Dirt'?"
+    OPT: Звук монет и кассового аппарата
+  q0685: "Which of these bands recorded the album 'Toys in the Attic'?"
+    OPT: Photograph was written с Харрисоном. Ринго
+  q0690: "Which of these bands recorded the album 'Turn On the Bright Lights'?"
+    OPT: Ковердэйл собрал Whitesnake в 1978-м. Here I Go Again
+  q0711: "Which of these bands recorded the album 'Daydream Nation'?"
+    OPT: Jim Morrison найден мёртвым в ванне. Причина
+  q0745: "Which of these bands recorded the album 'Californication'?"
+    OPT: П‑Фанк
+  q0747: "Which of these bands recorded the album 'London Calling'?"
+    OPT: Dave Davies пrockолол динамик бритвой
+  q0748: "Which of these bands recorded the album 'Born in the U.S.A'?"
+    OPT: Кобейн признался: Nevermind
+  q0824: "Which of these bands recorded the album 'Yoshimi Battles the Pink Robots'?"
+    OPT: Выступление Queen в Wembley стало лучшим в истории Live Aid
+  q0831: "Which of these bands recorded the album 'Manipulator'?"
+    OPT: O'Riordan использовала Irish йодль в choruses
+  q0832: "Which of these bands recorded the album 'Weezer (Blue Album)'?"
+    OPT: Kate Pierson и Сindie Уилсон
+  q0873: "Which of these bands recorded the album 'Smash'?"
+    OPT: Карин и Улаф Драйер. Deep Cuts (2003)
+  q0884: "Which of these bands recorded the album 'Who's Next'?"
+    OPT: Debbie Harry читает rap в Rapture (1981). Grandmaster Flash
+  q0887: "Which of these bands recorded the album 'Down in Albion'?"
+    OPT: Dan Auerbach и Patrick Carney. El Camino (2011)
+  q0935: "Which of these bands recorded the album 'The King Is Dead'?"
+    OPT: Morrissey founded The Smiths в 1982-м. Его текст��
+  q1035: "Who played guitar in Godsmack?"
+    OPT: Джордж «Корпсгриндер»
+  q1073: "Who played guitar in Immortal?"
+    OPT: Йонне Ярвеля
+  q1163: "Who played guitar in Emperor?"
+    OPT: Джордж «Корпсгриндер»
+  q1207: "Which musician is known for environmental lyrical themes?"
+    OPT: Йонне Ярвеля
+  q1288: "Which Sodom member is known for their style and sound?"
+    OPT: Джордж «Корпсгриндер»
+  q1394: "Which musician is known for their style and sound?"
+    OPT: Джордж «Корпсгриндер»
+  q1457: "Who played guitar in Alestorm?"
+    OPT: Джордж «Корпсгриндер»

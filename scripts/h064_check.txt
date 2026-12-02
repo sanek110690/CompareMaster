@@ -1,0 +1,26 @@
+EN h064: London IS correct (ci=2)
+  text: Where was the first commercial Christmas card printed?
+
+EN h417: London IS a DISTRACTOR at idx 2 (correct=Rio de Janeiro ci=0)
+  text: Which city floats a giant Christmas tree on a lake?
+  opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+  expl: Rio's floating tree is among the world's largest.
+
+EN h433: London IS a DISTRACTOR at idx 1 (correct=Sydney ci=0)
+  text: Which New Year fireworks does the whole world watch?
+  opts: ['Sydney', 'London', 'Moscow', 'New York']
+  expl: Sydney's harbour fireworks are the most watched.
+
+RU h064: London IS correct (ci=2)
+  text: Где напечатали первую коммерческую рождественскую открытку?
+
+RU h417: London IS a DISTRACTOR at idx 2 (correct=В Рио-де-Жанейро ci=0)
+  text: В каком городе ставят гигантскую плавучую ёлку?
+  opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+  expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+RU h433: London IS a DISTRACTOR at idx 1 (correct=Сиднейский ci=0)
+  text: Какой новогодний салют смотрит весь мир?
+  opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+  expl: Салют у оперного театра Сиднея — самый известный.
+

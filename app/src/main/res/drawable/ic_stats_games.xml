@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Корпус джойстика -->
+    <path
+        android:pathData="M6,7 L18,7 A4,4 0 0,1 22,11 L22,15 A4,4 0 0,1 18,19 L6,19 A4,4 0 0,1 2,15 L2,11 A4,4 0 0,1 6,7 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round" />
+
+    <!-- Крестовина (вертикаль) -->
+    <path
+        android:pathData="M7,11 L7,15"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- Крестовина (горизонталь) -->
+    <path
+        android:pathData="M5,13 L9,13"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- Кнопка 1 -->
+    <path
+        android:pathData="M15.5,11.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Кнопка 2 -->
+    <path
+        android:pathData="M17.5,13.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Антенна -->
+    <path
+        android:pathData="M10,4 L12,2 L14,4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>

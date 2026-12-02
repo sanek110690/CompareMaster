@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Режим «Классический» — академическая шапочка (mortarboard).
+    Символ знаний, классического образования.
+    Нео-брутализм: заливка + жирная обводка, чистая геометрия.
+    Белый арт — цвет приходит через tint.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Верхняя плита (ромб в перспективе) -->
+    <path
+        android:pathData="M4,10 L12,4 L20,10 L12,16 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round" />
+
+    <!-- Кисточка -->
+    <path
+        android:pathData="M12,16 L12,20"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M12,20 L15,22"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+</vector>

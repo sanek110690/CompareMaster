@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Центр акцентной детали логотипа (logo_home_accent) в долях
+         108-сетки: сердцевина точки (56, 81). Compose масштабирует её
+         «на месте» при искре (TransformOrigin в HomeScreen.HomeLogo). -->
+    <item name="logo_accent_origin_x" format="float" type="dimen">0.5185</item>
+    <item name="logo_accent_origin_y" format="float" type="dimen">0.75</item>
+</resources>

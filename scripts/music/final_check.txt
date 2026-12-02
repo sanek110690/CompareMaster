@@ -1,0 +1,128 @@
+=== BARRY MANILOW QUESTIONS ===
+  q2079: ci=2 correct='John Lennon'
+     text: Which band pioneered the pop genre?
+     opts: ['Barry Manilow', 'One Direction', 'John Lennon', 'Lady Gaga']
+     expl: John Lennon is a pop band, which released Imagine in 1971.
+  q2113: ci=3 correct='Barry Manilow'
+     text: Which of these bands recorded the album 'Barry Manilow II'?
+     opts: ['Axl Rose wrote песню в 1986-м, выпустили в 1991-м. Клип', 'Astrud Жилберту', 'Валлиец Кейл', 'Barry Manilow']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2176: ci=3 correct='Barry Manilow'
+     text: Which band pioneered the pop genre?
+     opts: ['Simon & Garfunkel', 'Мэрайя Кэри', 'The Human League', 'Barry Manilow']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2211: ci=2 correct='Don McLean'
+     text: Which of these artists recorded the album 'American Pie'?
+     opts: ['Barry Manilow', 'John Lennon', 'Don McLean', 'Pink Floyd']
+     expl: Don McLean is a pop band, which released American Pie in 1971.
+  q2229: ci=3 correct='Barry Manilow'
+     text: Which of these bands recorded the album 'Barry Manilow II'?
+     opts: ['Wu-Tang Clan', 'Ладжон Уизерспун', 'Штурм', 'Barry Manilow']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2268: ci=3 correct='Barry Manilow'
+     text: Which pop band recorded the album Barry Manilow II?
+     opts: ['Phil Collins', 'Eurythmics', 'Tina Turner', 'Barry Manilow']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2288: ci=3 correct='Ricky Martin'
+     text: Which band pioneered the pop genre?
+     opts: ['Barry Manilow', 'Carole King', 'U2', 'Ricky Martin']
+     expl: Ricky Martin is a pop band, which released Livin' la Vida Loca in 1999.
+  q2302: ci=1 correct='Engelbert Humperdinck'
+     text: Which band pioneered the pop genre?
+     opts: ['Barry Manilow', 'Engelbert Humperdinck', 'The Osmonds', 'David Bowie']
+     expl: Engelbert Humperdinck is a pop band, which released Release Me in 1967.
+  q2317: ci=0 correct='Destiny's Child'
+     text: The album The Writing's on the Wall is by which pop artist?
+     opts: ["Destiny's Child", 'Death Angel', 'ABBA', 'Barry Manilow']
+     expl: Destiny's Child is a pop band, which released The Writing's on the Wall in 1999.
+  q2351: ci=2 correct='Neil Diamond'
+     text: Which pop artist released Hot August Night in 1972?
+     opts: ['Питер Гэбриел', 'Barry Manilow', 'Neil Diamond', 'Бейонсе']
+     expl: Neil Diamond is a pop band, which released Hot August Night in 1972.
+  q2359: ci=2 correct='Barry Manilow'
+     text: The album Barry Manilow II is by which pop artist?
+     opts: ['The Beach Boys', 'Лана Дель Рей', 'Barry Manilow', 'One Direction']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2378: ci=1 correct='Barry Manilow II'
+     text: Which album by Barry Manilow was released in 1974?
+     opts: ['All Things Must Pass', 'Barry Manilow II', 'Pretenders', 'Hotel California']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2389: ci=0 correct='Eurythmics'
+     text: Which of these artists recorded the album 'Sweet Dreams (Are Made of This)'?
+     opts: ['Eurythmics', 'Билли Айлиш', 'Dire Straits', 'Barry Manilow']
+     expl: Eurythmics is a pop band, which released Sweet Dreams (Are Made of This) in 1983
+  q2401: ci=0 correct='Bruce Springsteen'
+     text: Which pop band recorded the album Born in the U.S.A.?
+     opts: ['Bruce Springsteen', 'Barry Manilow', 'Нил Даймонд', 'Сindie Лаупер']
+     expl: Bruce Springsteen is a pop band, which released Born in the U.S.A. in 1984.
+  q2425: ci=0 correct='The Pretenders'
+     text: The album Pretenders is by which pop artist?
+     opts: ['The Pretenders', 'NSYNC', 'James Taylor', 'Barry Manilow']
+     expl: The Pretenders is a pop band, which released Pretenders in 1980.
+  q2532: ci=3 correct='Diamond Life'
+     text: Which album by Sade was released in 1984?
+     opts: ['Barry Manilow II', 'Escapology', 'Hot August Night', 'Diamond Life']
+     expl: Sade is a pop band, which released Diamond Life in 1984.
+  q2615: ci=2 correct='When We All Fall Asleep, Where Do We Go?'
+     text: Which album by Билли Айлиш was released in 2019?
+     opts: ['In the Lonely Hour', 'Songs in the Key of Life', 'When We All Fall Asleep, Where Do We Go?', 'Barry Manilow II']
+     expl: Billie Eilish is a pop band, which released When We All Fall Asleep, Where Do We
+  q2629: ci=0 correct='Dua Lipa'
+     text: Which band pioneered the pop genre?
+     opts: ['Dua Lipa', 'Barry Manilow', 'Backstreet Boys', 'Radiohead']
+     expl: Dua Lipa is a pop band, which released Future Nostalgia in 2020.
+  q2751: ci=2 correct='1974'
+     text: When was Barry Manilow's album Barry Manilow II released?
+     opts: ['1982', '2010', '1974', '1997']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2799: ci=2 correct='Barry Manilow'
+     text: Which pop artist released Barry Manilow II in 1974?
+     opts: ['James Taylor', 'Гарри Стайлз', 'Barry Manilow', 'Нил Даймонд']
+     expl: Barry Manilow is a pop band, which released Barry Manilow II in 1974.
+  q2858: ci=1 correct='52nd Street'
+     text: Which album by Billy Joel was released in 1978?
+     opts: ['If You Can Believe Your Eyes and Ears', '52nd Street', 'Pet Sounds', 'Barry Manilow II']
+     expl: Billy Joel is a pop band, which released 52nd Street in 1978.
+  q2909: ci=0 correct='Bruno Mars'
+     text: Which pop artist released 24K Magic in 2016?
+     opts: ['Bruno Mars', 'Barry Manilow', 'Bolt Thrower', 'Kate Bush']
+     expl: Bruno Mars is a pop band, which released 24K Magic in 2016.
+
+=== Remaining Cyrillic: 3143 questions ===
+Most common Cyrillic chars in options:
+  'и': 2480
+  'а': 2419
+  'р': 2274
+  'е': 2230
+  'н': 2168
+  'о': 1806
+  'л': 1733
+  'с': 1420
+  'т': 1346
+  'д': 1026
+  'к': 876
+  'й': 793
+  'М': 779
+  'К': 714
+  'м': 649
+  'Д': 638
+  'у': 626
+  'Б': 582
+  'ь': 556
+  'С': 516
+
+Sample Cyrillic options:
+  q0518: 'Адам Гонтье'
+  q0521: 'Флей вдохновился выступлением группы Fear'
+  q0522: 'бас'
+  q0530: 'бас'
+  q0535: 'Бенджамин Бернли'
+  q0542: 'Деррик Мэй'
+  q0549: 'бас'
+  q0554: 'Джон Мелленкамп'
+  q0556: 'Авиакатастрофа 3 февраля 1959-го'
+  q0561: 'Фрэнк Оушен'
+
+=== SAMPLE FIXED YEAR QUESTIONS ===
+  q0516: ci=3 correct='2006' text=When was Razorlight's album Razorlight released?
+     opts=['2011', '1983', '1973', '2006']

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Светлая тема (для Android 11 и ниже) -->
+    <style name="Theme.TrueOrFalse" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/splash_background</item>
+        <item name="android:navigationBarColor">@color/splash_background</item>
+    </style>
+
+    <!-- Splash Screen тема (Android 12+) -->
+    <style name="Theme.TrueOrFalse.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.TrueOrFalse</item>
+    </style>
+
+    <!-- ⬇️ ДОБАВЬ ЭТО для старых версий Android -->
+    <style name="Theme.TrueOrFalse.Splash.Old" parent="Theme.TrueOrFalse">
+        <item name="android:windowBackground">@drawable/splash_background_old</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

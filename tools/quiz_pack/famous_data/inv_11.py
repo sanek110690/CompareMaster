@@ -1,0 +1,26 @@
+# -*- coding: utf-8 -*-
+# Изобретатели, файл 11 (финал)
+QUESTIONS = [
+    {'d': 1, 'ru': ("Кто изобрёл ластик?", ["Эдвард Нэрн", "Чарльз Гудиер", "Томас Хэнкок", "Джозеф Пристли"], 0, "Нэрн впервые начал продавать ластики в 1770 году."),
+     'en': ("Who invented the eraser?", ["Edward Naime", "Charles Goodyear", "Thomas Hancock", "Joseph Priestley"], 0, "Naime first sold erasers in 1770.")},
+    {'d': 1, 'ru': ("Кто изобрёл глобус?", ["Мартин Бехайм", "Птолемей", "Кратес Маллосский", "Фернан Магеллан"], 0, "Бехайм создал первый глобус 'Земное яблоко' в 1492 году."),
+     'en': ("Who invented the globe?", ["Martin Behaim", "Ptolemy", "Crates of Mallus", "Ferdinand Magellan"], 0, "Behaim made the first globe 'Earth Apple' in 1492.")},
+    {'d': 2, 'ru': ("Кто изобрёл часослов (наручные часы)?", ["Абрахам-Луи Бреге", "Питер Хенляйн", "Джон Харрисон", "Томас Томпион"], 0, "Бреге создал первые наручные часы для королевы Неаполя в 1810."),
+     'en': ("Who invented the wristwatch?", ["Abraham-Louis Breguet", "Peter Henlein", "John Harrison", "Thomas Tompion"], 0, "Breguet made the first wristwatch for the Queen of Naples in 1810.")},
+    {'d': 3, 'ru': ("Кто изобрёл механический будильник?", ["Леви Хатчинс", "Сет Томас", "Эли Терри", "Ганс Дэвис"], 0, "Хатчинс создал первый механический будильник в 1787 году."),
+     'en': ("Who invented the mechanical alarm clock?", ["Levi Hutchins", "Seth Thomas", "Eli Terry", "Hans Davis"], 0, "Hutchins built the first mechanical alarm clock in 1787.")},
+    {'d': 4, 'ru': ("Кто изобрёл морской хронометр?", ["Джон Харрисон", "Питер Хенляйн", "Абрахам-Луи Бреге", "Джордж Грэм"], 0, "Харрисон создал хронометр H4 в 1761, решив задачу долготы."),
+     'en': ("Who invented the marine chronometer?", ["John Harrison", "Peter Henlein", "Abraham-Louis Breguet", "George Graham"], 0, "Harrison built the H4 chronometer in 1761, solving the longitude problem.")},
+    {'d': 1, 'ru': ("Кто изобрёл зонт?", ["Джонас Хенвей", "Китайцы", "Египтяне", "Греки"], 0, "Хенвей популяризовал зонт в Лондоне в 1750-х годах."),
+     'en': ("Who invented the umbrella?", ["Jonas Hanway", "Chinese", "Egyptians", "Greeks"], 0, "Hanway popularized the umbrella in London in the 1750s.")},
+    {'d': 2, 'ru': ("Кто изобрёл калькулятор?", ["Блез Паскаль", "Готфрид Лейбниц", "Уильям Шикард", "Чарльз Бэббидж"], 0, "Паскаль создал суммирующую машину в 1642 году."),
+     'en': ("Who invented the calculator?", ["Blaise Pascal", "Gottfried Leibniz", "Wilhelm Schickard", "Charles Babbage"], 0, "Pascal built the Pascaline adding machine in 1642.")},
+    {'d': 3, 'ru': ("Кто изобрёл мягкую игрушку?", ["Маргарет Штайфф", "Ричард Стивенс", "Джон Локк", "Вильгельм Штайнер"], 0, "Маргарет Штайфф создала первого плюшевого медведя в 1879."),
+     'en': ("Who invented the stuffed toy?", ["Margarete Steiff", "Richard Stephens", "John Locke", "Wilhelm Steiner"], 0, "Margarete Steiff made the first teddy bear in 1879.")},
+    {'d': 4, 'ru': ("Кто изобрёл моющийся обои?", ["Льюис Кромптон", "Кларенс Шепард", "Гарольд Браун", "Уильям Моррис"], 0, "Кромптон запатентовал моющиеся обои в 1903 году."),
+     'en': ("Who invented washable wallpaper?", ["Lewis Crompton", "Clarence Shepard", "Harold Brown", "William Morris"], 0, "Crompton patented washable wallpaper in 1903.")},
+    {'d': 1, 'ru': ("Кто изобрёл скрепку?", ["Йоханн Ваалер", "Сэмюэл Фэй", "Джон Бейтс", "Томас Гриффитс"], 0, "Ваалер запатентовал скрепку Gem в 1901 году."),
+     'en': ("Who invented the paperclip?", ["Johann Vaaler", "Samuel Fay", "John Bates", "Thomas Griffiths"], 0, "Vaaler patented the Gem paperclip in 1901.")},
+    {'d': 2, 'ru': ("Кто изобрёл вакуумную колбу (термос)?", ["Джеймс Дьюар", "Карл фон Линде", "Рейнгольд Бюргер", "Александр Паркс"], 0, "Дьюар создал вакуумную колбу в 1892 году для жидкого кислорода."),
+     'en': ("Who invented the vacuum flask (thermos)?", ["James Dewar", "Carl von Linde", "Reinhold Burger", "Alexander Parkes"], 0, "Dewar created the vacuum flask in 1892 for liquid oxygen.")},
+]

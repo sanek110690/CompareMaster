@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!--
+        Android 12+ (API 31+).
+        cloud-backup — бэкап в Google Drive. Исключаем прогресс:
+        при удалении и переустановке приложения всё сбрасывается.
+        device-transfer — перенос на новый телефон. Прогресс сохраняется:
+        игрок не теряет данные при смене устройства.
+    -->
+
+    <cloud-backup>
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="file" path="datastore/" />
+    </cloud-backup>
+
+    <device-transfer>
+        <!--
+            Ничего не исключаем — прогресс переносится на новый телефон.
+        -->
+    </device-transfer>
+</data-extraction-rules>

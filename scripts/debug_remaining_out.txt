@@ -1,0 +1,31 @@
+Found 5 copies of:
+  "Какая группа записала альбом «Madvillainy»?"
+  q3029: ci=0 opts=['MF DOOM', '50 Cent', 'Bone Thugs-N-Harmony', 'Джилл Скотт']
+    expl=MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году.
+  q3045: ci=0 opts=['MF DOOM', 'Fat Joe', 'Grandmaster Flash', 'Ja Rule']
+    expl=MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году.
+  q3208: ci=3 opts=['Ludacris', 'Anderson .Paak', "Лил' Ким", 'Madlib']
+    expl=Madlib — хип-хоп-группа, выпустившая Madvillainy в 2004 году.
+  q3321: ci=0 opts=['MF DOOM', 'DMX', 'Gang Starr', 'Карди Би']
+    expl=MF DOOM — хип-хоп-группа, выпустившая Madvillainy в 2004 году.
+  q3598: ci=1 opts=['Beastie Boys', 'Madlib', 'Mike Will Made-It', 'Lupe Fiasco']
+    expl=Madlib — хип-хоп-группа, выпустившая Madvillainy в 2004 году.
+
+Found 3 copies of:
+  "Trivium записали альбом Shogun?"
+  q0511: ci=2 opts=['Do You Realize', 'Losing My Religion', 'Dying in Your Arms', 'Girls & Boys']
+    expl=Trivium — рок-группа, выпустившая Shogun в 2008 году.
+  q1511: ci=2 opts=['Winds of Creation', 'The Poison', 'Shogun', 'At the Heart of Winter']
+    expl=Trivium — металкор-группа, выпустившая Shogun в 2008 году.
+  q1742: ci=1 opts=['Alestorm', 'Trivium', 'Death Angel', 'Converge']
+    expl=Trivium — металкор-группа, выпустившая Shogun в 2008 году.
+
+Found 3 copies of:
+  "Pink Floyd записали альбом The Dark Side of the Moon?"
+  q0572: ci=3 opts=['Fake Empire', 'Time Is Running Out', 'Damaged Goods', 'Comfortably Numb']
+    expl=Pink Floyd — рок-группа, выпустившая The Dark Side of the Moon в 1973 году.
+  q2131: ci=2 opts=['Morbid Saint', 'Гарри Стайлз', 'Pink Floyd', 'Даффи']
+    expl=Pink Floyd — поп-группа, выпустившая The Dark Side of the Moon в 1973 году.
+  q2404: ci=3 opts=['Take That', 'Петруччи', 'System of a Down', 'Pink Floyd']
+    expl=Pink Floyd — поп-группа, выпустившая The Dark Side of the Moon в 1973 году.
+

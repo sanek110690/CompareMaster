@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Video card -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5.5,4h9.5c1.66,0 3,1.34 3,3v7c0,1.66 -1.34,3 -3,3H5.5c-1.66,0 -3,-1.34 -3,-3V7c0,-1.66 1.34,-3 3,-3z" />
+
+    <!-- Play -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.5,8L13,10.5L8.5,13V8Z" />
+
+    <!-- x2 reward circle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M17.5,12.5A5,5 0,1 0,17.5 22.5A5,5 0,1 0,17.5 12.5" />
+
+    <!-- x -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.15"
+        android:strokeLineCap="round"
+        android:pathData="M14.7,15.7L16.9,19.1M16.9,15.7L14.7,19.1" />
+
+    <!-- 2 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.05"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18.2,16.2C18.55,15.75 19.06,15.52 19.58,15.65C20.16,15.79 20.48,16.35 20.36,16.87C20.26,17.32 19.91,17.62 19.49,17.95L18.22,18.97H20.42" />
+
+    <!-- Premium highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M19.5,3L19.5,5M18.5,4L20.5,4" />
+
+</vector>

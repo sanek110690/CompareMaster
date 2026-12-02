@@ -1,0 +1,64 @@
+
+=== ru: 362 duplicate texts ===
+  [443x] Какой музыкант известен своим стилем и звучанием?
+  [85x] Какая группа стала пионером жанра поп?
+  [84x] Какая группа стала пионером жанра хип-хоп?
+  [46x] Какая группа стала пионером жанра рок?
+  [11x] Какая группа стала пионером жанра техно?
+  [11x] Какая группа стала пионером жанра пост-боп?
+  [9x] Какая группа стала пионером жанра металкор?
+  [9x] Какая группа стала пионером жанра трэш-метал?
+  [9x] Какой хип-хоп альбом вышел в 2018 году?
+  [9x] Какая группа стала пионером жанра вокальный джаз?
+  [8x] Какая группа стала пионером жанра блэк-метал?
+  [8x] Какая группа стала пионером жанра дэт-метал?
+  [8x] Какая группа стала пионером жанра электроника?
+  [8x] Какая группа стала пионером жанра джаз?
+  [7x] Какая из этих групп записала альбом «A Night at the Opera»?
+  [7x] Какая группа стала пионером жанра краутрок?
+  [7x] Какая группа стала пионером жанра джаз-фьюжн?
+  [7x] Какая группа стала пионером жанра хард-боп?
+  [6x] Какая группа стала пионером жанра мелодик-дэт-метал?
+  [6x] Какой хип-хоп альбом вышел в 2016 году?
+  [6x] Какая группа стала пионером жанра свинг?
+  [5x] Какая из этих групп записала альбом «Hotel California»?
+  [5x] Какая из этих групп записала альбом «Exile on Main St.»?
+  [5x] Какая группа стала пионером жанра фолк-метал?
+  [5x] Какая группа стала пионером жанра гранж?
+  [5x] Какая группа стала пионером жанра прогрессив-хаус?
+  [5x] Какая группа стала пионером жанра трип-хоп?
+  [5x] Какая группа стала пионером жанра современная классика?
+  [5x] Какая группа стала пионером жанра скандинавский джаз?
+  [4x] Какая из этих групп записала альбом «The Joshua Tree»?
+
+=== en: 366 duplicate texts ===
+  [443x] Which musician is known for their style and sound?
+  [85x] Which band pioneered the pop genre?
+  [84x] Which band pioneered the hip-hop genre?
+  [46x] Which band pioneered the rock genre?
+  [11x] Which band pioneered the techno genre?
+  [11x] Which band pioneered the пост-bop genre?
+  [9x] Which band pioneered the metalкор genre?
+  [9x] Which band pioneered the трэш-metal genre?
+  [9x] Which hip-hop album was released in 2018?
+  [9x] Which band pioneered the vocalsьный jazz genre?
+  [8x] Which band pioneered the блэк-metal genre?
+  [8x] Which band pioneered the дэт-metal genre?
+  [8x] Which band pioneered the electronicника genre?
+  [8x] Which band pioneered the jazz genre?
+  [7x] Which of these bands recorded the album 'A Night at the Opera'?
+  [7x] Which band pioneered the краутrock genre?
+  [7x] Which band pioneered the jazz-фьюжн genre?
+  [7x] Which band pioneered the hard bop genre?
+  [6x] Which band pioneered the мелодик-дэт-metal genre?
+  [6x] Which hip-hop album was released in 2016?
+  [6x] Which band pioneered the swing genre?
+  [5x] Which of these bands recorded the album 'Hotel California'?
+  [5x] Which of these bands recorded the album 'Exile on Main St'?
+  [5x] Which band pioneered the folk-metal genre?
+  [5x] Which band pioneered the grunge genre?
+  [5x] Which band pioneered the прогрессив-house genre?
+  [5x] Which band pioneered the трип-хоп genre?
+  [5x] Which band pioneered the современная classical genre?
+  [5x] Which band pioneered the скандинавский jazz genre?
+  [4x] Which of these bands recorded the album 'The Joshua Tree'?

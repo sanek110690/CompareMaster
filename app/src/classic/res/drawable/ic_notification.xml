@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Иконка пуш-уведомлений classic: белый силуэт «трубчатого» знака вопроса
+    с точкой (как monochrome-слой лаунчера). Геометрия - ic_launcher_foreground_classic.xml
+    (108-сетка), пересчитанная в 72-сетку иконки с полем под safe area
+    (x0.9, центр 54 -> 36). Белый цвет обязателен: система рендерит из
+    small-иконки только альфа-канал - менять синхронно с лаунчером.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <path
+        android:pathData="M20.25,30.6 C20.25,18.9 27,12.6 35.55,12.6 C45,12.6 51.75,18.9 51.75,27.45 C51.75,33.75 47.7,36.45 42.3,40.05 C38.7,42.48 37.8,44.1 37.8,46.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="13.5"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M37.8,60.3 m-5.85,0 a5.85,5.85 0 1,0 11.7,0 a5.85,5.85 0 1,0 -11.7,0"
+        android:fillColor="#FFFFFFFF" />
+
+</vector>

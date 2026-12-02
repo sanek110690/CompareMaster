@@ -1,0 +1,380 @@
+Total rows: 500
+First row columns: 15
+First row: ['501', 'rock', '1', 'Какой альбом группы Dinosaur Jr. вышел в 1987 году?', "You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade', 'Which album by Dinosaur Jr. was released in 1987?', "You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade', "Dinosaur Jr. — рок-группа, выпустившая You're Living All Over Me в 1987 году.", "Dinosaur Jr. is a rock band, which released You're Living All Over Me in 1987."]
+
+ID: 522 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'гитара', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'гитара', 'бас']
+  RU expl: Radiohead — рок-группа, выпустившая OK Computer в 1997 году.
+  EN expl: Radiohead is a rock band, which released OK Computer in 1997.
+
+ID: 530 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'барабаны', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'барабаны', 'вокал']
+  RU expl: The Fratellis — рок-группа, выпустившая Costello Music в 2006 году.
+  EN expl: The Fratellis is a rock band, which released Costello Music in 2006.
+
+ID: 549 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: Foo Fighters — рок-группа, выпустившая The Colour and the Shape в 1997 году.
+  EN expl: Foo Fighters is a rock band, which released The Colour and the Shape in 1997.
+
+ID: 600 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'бас', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'бас', 'гитара']
+  RU expl: NOFX — рок-группа, выпустившая The Decline в 1993 году.
+  EN expl: NOFX is a rock band, which released The Decline in 1993.
+
+ID: 616 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'бас', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'бас', 'барабаны']
+  RU expl: U2 — рок-группа, выпустившая The Joshua Tree в 1987 году.
+  EN expl: U2 is a rock band, which released The Joshua Tree in 1987.
+
+ID: 626 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'барабаны', 'бас']
+  RU expl: The Smiths — рок-группа, выпустившая The Queen Is Dead в 1986 году.
+  EN expl: The Smiths is a rock band, which released The Queen Is Dead in 1986.
+
+ID: 628 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'бас', 'гитара', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'бас', 'гитара', 'барабаны']
+  RU expl: Bad Religion — рок-группа, выпустившая Suffer в 1988 году.
+  EN expl: Bad Relgion is a rock band, which released Suffer in 1988.
+
+ID: 630 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'барабаны', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'барабаны', 'вокал']
+  RU expl: Creedence Clearwater Revival — рок-группа, выпустившая Cosmo's Factory в 1970 го
+  EN expl: Creedence Clearwater Revival is a rock band, which released Cosmo's Factory in 1
+
+ID: 634 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'бас', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'бас', 'гитара']
+  RU expl: Pearl Jam — рок-группа, выпустившая Ten в 1991 году.
+  EN expl: Pearl Jam is a rock band, which released Ten in 1991.
+
+ID: 650 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'барабаны', 'бас']
+  RU expl: The Strokes — рок-группа, выпустившая Is This It в 2001 году.
+  EN expl: The Strokes is a rock band, which released Is This It in 2001.
+
+ID: 652 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'барабаны', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'барабаны', 'вокал']
+  RU expl: Green Day — рок-группа, выпустившая Dookie в 1994 году.
+  EN expl: Green Day is a rock band, which released Dookie in 1994.
+
+ID: 660 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'гитара', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'гитара', 'бас']
+  RU expl: R.E.M. — рок-группа, выпустившая Automatic for the People в 1992 году.
+  EN expl: R.E.M. is a rock band, which released Automatic for the People in 1992.
+
+ID: 672 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'бас', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'бас', 'гитара']
+  RU expl: Kaiser Chiefs — рок-группа, выпустившая Employment в 2005 году.
+  EN expl: Kaiser Chiefs is a rock band, which released Employment in 2005.
+
+ID: 673 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: The White Stripes — рок-группа, выпустившая White Blood Cells в 2001 году.
+  EN expl: The White Stripes is a rock band, which released White Blood Cells in 2001.
+
+ID: 688 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'бас', 'барабаны', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'бас', 'барабаны', 'гитара']
+  RU expl: The Kooks — рок-группа, выпустившая Inside In / Inside Out в 2006 году.
+  EN expl: The Kooks is a rock band, which released Inside In / Inside Out in 2006.
+
+ID: 697 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'барабаны', 'бас']
+  RU expl: Suede — рок-группа, выпустившая Coming Up в 1996 году.
+  EN expl: Suede is a rock band, which released Coming Up in 1996.
+
+ID: 717 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'бас', 'барабаны', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'бас', 'барабаны', 'гитара']
+  RU expl: Fall Out Boy — рок-группа, выпустившая From Under the Cork Tree в 2005 году.
+  EN expl: Fall Out Boy is a rock band, which released From Under the Cork Tree in 2005.
+
+ID: 732 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'бас', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'бас', 'барабаны']
+  RU expl: Foals — рок-группа, выпустившая Total Life Forever в 2010 году.
+  EN expl: Foals is a rock band, which released Total Life Forever in 2010.
+
+ID: 741 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'вокал', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'вокал', 'бас']
+  RU expl: Wilco — рок-группа, выпустившая Yankee Hotel Foxtrot в 2002 году.
+  EN expl: Wilco is a rock band, which released Yankee Hotel Foxtrot in 2002.
+
+ID: 764 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'бас', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'бас', 'гитара']
+  RU expl: Soundgarden — рок-группа, выпустившая Superunknown в 1994 году.
+  EN expl: Soundgarden is a rock band, which released Superunknown in 1994.
+
+ID: 767 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'вокал', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'вокал', 'бас']
+  RU expl: Eagles — рок-группа, выпустившая Hotel California в 1976 году.
+  EN expl: The Eagles is a rock band, which released Hotel California in 1976.
+
+ID: 778 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'вокал', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'вокал', 'бас']
+  RU expl: Aerosmith — рок-группа, выпустившая Toys in the Attic в 1975 году.
+  EN expl: Aerosmith is a rock band, which released Toys in the Attic in 1975.
+
+ID: 782 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'гитара', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'гитара', 'бас']
+  RU expl: The Offspring — рок-группа, выпустившая Smash в 1994 году.
+  EN expl: The Offspring is a rock band, which released Smash in 1994.
+
+ID: 788 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: The Decemberists — рок-группа, выпустившая The King Is Dead в 2011 году.
+  EN expl: The Decemberists is a rock band, which released The King Is Dead in 2011.
+
+ID: 802 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'бас', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'бас', 'барабаны']
+  RU expl: Brand New — рок-группа, выпустившая Deja Entendu в 2003 году.
+  EN expl: Brand New is a rock band, which released Deja Entendu in 2003.
+
+ID: 834 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'бас', 'гитара', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'бас', 'гитара', 'барабаны']
+  RU expl: The Flaming Lips — рок-группа, выпустившая Yoshimi Battles the Pink Robots в 200
+  EN expl: The Flaming Lips is a rock band, which released Yoshimi Battles the Pink Robots 
+
+ID: 845 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'барабаны', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'барабаны', 'вокал']
+  RU expl: King Gizzard & the Lizard Wizard — рок-группа, выпустившая Nonagon Infinity в 20
+  EN expl: King Gizzard is a rock band, which released Nonagon Infinity in 2016.
+
+ID: 846 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'барабаны', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'барабаны', 'вокал']
+  RU expl: Jack White — рок-группа, выпустившая Blunderbuss в 2012 году.
+  EN expl: Jack White is a rock band, which released Blunderbuss in 2012.
+
+ID: 849 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'бас', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'бас', 'гитара']
+  RU expl: The Shins — рок-группа, выпустившая Chutes Too Narrow в 2003 году.
+  EN expl: The Shins is a rock band, which released Chutes Too Narrow in 2003.
+
+ID: 854 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'вокал', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'вокал', 'бас']
+  RU expl: Queens of the Stone Age — рок-группа, выпустившая Songs for the Deaf в 2002 году
+  EN expl: Queens of the Stone Age is a rock band, which released Songs for the Deaf in 200
+
+ID: 866 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'вокал', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'вокал', 'барабаны']
+  RU expl: Ty Segall — рок-группа, выпустившая Manipulator в 2014 году.
+  EN expl: Ty Segall is a rock band, which released Manipulator in 2014.
+
+ID: 870 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: Oasis — рок-группа, выпустившая What's the Story Morning Glory? в 1995 году.
+  EN expl: Oasis is a rock band, which released What's the Story Morning Glory? in 1995.
+
+ID: 871 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'бас', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'бас', 'барабаны']
+  RU expl: The Damned — рок-группа, выпустившая Machine Gun Etiquette в 1979 году.
+  EN expl: The Damned is a rock band, which released Machine Gun Etiquette in 1979.
+
+ID: 872 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: The Rolling Stones — рок-группа, выпустившая Exile on Main St. в 1972 году.
+  EN expl: The Rolling Stones is a rock band, which released Exile on Main St. in 1972.
+
+ID: 895 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'барабаны', 'бас']
+  RU expl: Fleetwood Mac — рок-группа, выпустившая Rumours в 1977 году.
+  EN expl: Fleetwood Mac is a rock band, which released Rumours in 1977.
+
+ID: 903 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: Weezer — рок-группа, выпустившая Weezer (Blue Album) в 1994 году.
+  EN expl: Weezer is a rock band, which released Weezer (Blue Album) in 1994.
+
+ID: 916 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'барабаны', 'бас', 'гитара']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'барабаны', 'бас', 'гитара']
+  RU expl: Rancid — рок-группа, выпустившая ...And Out Come the Wolves в 1995 году.
+  EN expl: Rancid is a rock band, which released ...And Out Come the Wolves in 1995.
+
+ID: 927 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['барабаны', 'бас', 'гитара', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['drums', 'бас', 'гитара', 'вокал']
+  RU expl: The Dead Weather — рок-группа, выпустившая Horehound в 2009 году.
+  EN expl: The Dead Weather is a rock band, which released Horehound in 2009.
+
+ID: 936 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'вокал', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'вокал', 'бас']
+  RU expl: Tame Impala — рок-группа, выпустившая Currents в 2015 году.
+  EN expl: Tame Impala is a rock band, which released Currents in 2015.
+
+ID: 955 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'бас', 'вокал', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'бас', 'вокал', 'барабаны']
+  RU expl: Arctic Monkeys — рок-группа, выпустившая AM в 2013 году.
+  EN expl: Arctic Monkeys is a rock band, which released AM in 2013.
+
+ID: 964 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'бас', 'вокал']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'бас', 'вокал']
+  RU expl: Jimi Hendrix — рок-группа, выпустившая Are You Experienced в 1967 году.
+  EN expl: Jimi Hendrix is a rock band, which released Are You Experienced in 1967.
+
+ID: 975 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'барабаны', 'бас']
+  RU expl: Muse — рок-группа, выпустившая Absolution в 2003 году.
+  EN expl: Muse is a rock band, which released Absolution in 2003.
+
+ID: 980 | Genre: rock | Diff: 4
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: Брюс Спрингстин — рок-группа, выпустившая Born in the U.S.A. в 1984 году.
+  EN expl: Bruce Springsteen is a rock band, which released Born in the U.S.A. in 1984.
+
+ID: 981 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'барабаны', 'бас']
+  RU expl: The Doors — рок-группа, выпустившая The Doors в 1967 году.
+  EN expl: The Doors is a rock band, which released The Doors in 1967.
+
+ID: 985 | Genre: rock | Diff: 1
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'барабаны', 'вокал', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'барабаны', 'вокал', 'бас']
+  RU expl: The Jam — рок-группа, выпустившая Setting Sons в 1979 году.
+  EN expl: The Jam is a rock band, which released Setting Sons in 1979.
+
+ID: 991 | Genre: rock | Diff: 3
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['вокал', 'гитара', 'бас', 'барабаны']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['vocals', 'гитара', 'бас', 'барабаны']
+  RU expl: Alice in Chains — рок-группа, выпустившая Dirt в 1992 году.
+  EN expl: Alice in Chains is a rock band, which released Dirt in 1992.
+
+ID: 994 | Genre: rock | Diff: 2
+  RU: "Какой музыкант известен своим стилем и звучанием?"
+  RU opts: ['гитара', 'вокал', 'барабаны', 'бас']
+  EN: "Which musician is known for their style and sound?"
+  EN opts: ['guitar', 'вокал', 'барабаны', 'бас']
+  RU expl: Tom Petty — рок-группа, выпустившая Full Moon Fever в 1989 году.
+  EN expl: Tom Petty is a rock band, which released Full Moon Fever in 1989.
+

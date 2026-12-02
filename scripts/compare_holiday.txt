@@ -1,0 +1,58 @@
+RU: 440 questions
+EN: 440 questions
+
+=== Questions with different correctIndex (EN vs RU): 4 ===
+
+h063: EN ci=2="Gogol" vs RU ci=0="Диккенс"
+  text: Who wrote the novella 'The Night Before Christmas' about dev
+
+h160: EN ci=3="A hood" vs RU ci=2="Шпиль"
+  text: What is the glass spike on top of the tree called?
+
+h248: EN ci=2="Wednesday" vs RU ci=3="Пятница"
+  text: Which day comes after Tuesday?
+
+h288: EN ci=2="Meteorology" vs RU ci=3="Астрономия"
+  text: What is the science of weather called?
+
+=== ALL LONDON QUESTIONS ===
+  RU h064: ci=2 correct="Лондон" opt_if_london=[2]
+    text: Где напечатали первую коммерческую рождественскую открытку?
+    opts: ['Париж', 'Вена', 'Лондон', 'Бостон']
+    expl: Первую рождественскую открытку напечатали в Лондоне в 1843-м.
+
+  RU h417: ci=0 correct="В Рио-де-Жанейро" opt_if_london=[2]
+    text: В каком городе ставят гигантскую плавучую ёлку?
+    opts: ['В Рио-де-Жанейро', 'В Париже', 'В Лондоне', 'В Берлине']
+    expl: Плавучая ёлка Рио — одна из крупнейших в мире.
+
+  RU h421: ci=1 correct="Норвегия" opt_if_london=[]
+    text: Какая страна дарит Лондону рождественскую ель?
+    opts: ['Франция', 'Норвегия', 'США', 'Швеция']
+    expl: Норвегия дарит Лондону ель в благодарность за войну.
+
+  RU h433: ci=0 correct="Сиднейский" opt_if_london=[1]
+    text: Какой новогодний салют смотрит весь мир?
+    opts: ['Сиднейский', 'Лондонский', 'Московский', 'Нью-Йоркский']
+    expl: Салют у оперного театра Сиднея — самый известный.
+
+  EN h064: ci=2 correct="London" opt_if_london=[2]
+    text: Where was the first commercial Christmas card printed?
+    opts: ['Paris', 'Vienna', 'London', 'Boston']
+    expl: The first Christmas card was printed in London in 1843.
+
+  EN h417: ci=0 correct="Rio de Janeiro" opt_if_london=[2]
+    text: Which city floats a giant Christmas tree on a lake?
+    opts: ['Rio de Janeiro', 'Paris', 'London', 'Berlin']
+    expl: Rio's floating tree is among the world's largest.
+
+  EN h421: ci=1 correct="Norway" opt_if_london=[]
+    text: Which country gives London its Christmas tree?
+    opts: ['France', 'Norway', 'The USA', 'Sweden']
+    expl: Norway gifts London a tree in thanks for the war.
+
+  EN h433: ci=0 correct="Sydney" opt_if_london=[1]
+    text: Which New Year fireworks does the whole world watch?
+    opts: ['Sydney', 'London', 'Moscow', 'New York']
+    expl: Sydney's harbour fireworks are the most watched.
+

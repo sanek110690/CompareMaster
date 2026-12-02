@@ -1,0 +1,621 @@
+<resources>
+    <string name="app_name">Квиз Мастер</string>
+    <string name="main_title">Квиз Мастер</string>
+    <string name="edition_badge">Классика</string>
+    <!-- Режимы игры -->
+    <string name="mode_classic">Классический</string>
+    <string name="mode_classic_desc">Размеренная игра на 15 вопросов</string>
+
+    <string name="mode_time_attack">На время</string>
+    <string name="mode_time_attack_desc">Проверь свою скорость реакции! 15 секунд на вопрос</string>
+
+
+    <string name="mode_all_in">Ва-банк</string>
+    <string name="mode_all_in_desc">Старт с нуля: первый верный +%1$d, дальше банк удваивается. Ошибка сжигает всё!</string>
+
+    <string name="all_in_bank">Банк: %1$d</string>
+    <string name="all_in_cash_out">Забрать %1$d</string>
+    <string name="all_in_second_chance_title">Второй шанс</string>
+    <string name="all_in_second_chance_detail">продолжить с %1$d</string>
+
+    <string name="mode_journey">Путешествие</string>
+    <string name="mode_journey_desc">Проходи уровни и собирай звезды</string>
+    <string name="mode_perfect">Без ошибок</string>
+    <string name="mode_perfect_desc">Сможешь пройти идеально? 1 ошибка = конец</string>
+
+    <string name="mode_survival">Выживание</string>
+    <string name="mode_survival_desc">У тебя 3 жизни, береги их!</string>
+    <string name="mode_daily">Испытание дня</string>
+    <string name="mode_daily_desc">10 вопросов в день — у всех одинаковые. Держи серию!</string>
+
+    <string name="mode_holiday">Новогодний ивент</string>
+    <string name="mode_holiday_desc">10 праздничных вопросов в день. Сезон 1 декабря — 13 января!</string>
+    <string name="holiday_card_title">Новый год</string>
+    <string name="holiday_card_subtitle">10 вопросов на каждый день сезона</string>
+    <string name="holiday_card_completed">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="holiday_card_streak">Серия: %1$d</string>
+    <string name="holiday_card_day">День %1$d из 44</string>
+    <string name="event_card_days_left">Осталось %d дн.</string>
+
+    <string name="mode_halloween">Хэллоуин</string>
+    <string name="mode_halloween_desc">10 вопросов каждый день. 25–31 окт!</string>
+    <string name="halloween_card_title">Хэллоуин</string>
+    <string name="halloween_card_subtitle">10 вопросов ежедневно</string>
+    <string name="halloween_card_completed">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="halloween_card_streak">Серия: %1$d</string>
+    <string name="halloween_card_day">День %1$d из 7</string>
+
+    <string name="mode_space_week">Космическая неделя</string>
+    <string name="mode_space_week_desc">10 космических вопросов в день. 1–12 апр!</string>
+    <string name="space_week_card_title">Космическая неделя</string>
+    <string name="space_week_card_subtitle">10 вопросов ежедневно</string>
+    <string name="space_week_card_completed">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="space_week_card_streak">Серия: %1$d</string>
+    <string name="space_week_card_day">День %1$d из 12</string>
+
+    <string name="mode_valentines">День влюблённых</string>
+    <string name="mode_valentines_desc">10 романтичных вопросов в день. 1–14 фев!</string>
+    <string name="valentines_card_title">День влюблённых</string>
+    <string name="valentines_card_subtitle">10 вопросов ежедневно</string>
+    <string name="valentines_card_completed">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="valentines_card_streak">Серия: %1$d</string>
+    <string name="valentines_card_day">День %1$d из 14</string>
+
+    <string name="mode_womens_day">8 Марта</string>
+    <string name="mode_womens_day_desc">10 вопросов о женщинах и весне. 1–8 марта!</string>
+    <string name="womens_day_card_title">8 Марта</string>
+    <string name="womens_day_card_subtitle">10 вопросов ежедневно</string>
+    <string name="womens_day_card_completed">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="womens_day_card_streak">Серия: %1$d</string>
+    <string name="womens_day_card_day">День %1$d из 8</string>
+
+    <string name="mode_victory_day">День Победы</string>
+    <string name="mode_victory_day_desc">10 вопросов об истории и героях. 1–9 мая!</string>
+    <string name="victory_day_card_title">День Победы</string>
+    <string name="victory_day_card_subtitle">10 вопросов ежедневно</string>
+    <string name="victory_day_card_completed">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="victory_day_card_streak">Серия: %1$d</string>
+    <string name="victory_day_card_day">День %1$d из 9</string>
+
+    <string name="mode_duel">Дуэль</string>
+    <string name="mode_duel_desc">Двое за одним телефоном или против бота — первый до %1$d очков</string>
+
+    <string name="duel_variant_hotseat">Вдвоём</string>
+    <string name="duel_variant_hotseat_desc">Две половины одного экрана</string>
+    <string name="duel_variant_bot">Против бота</string>
+    <string name="duel_variant_bot_desc">Сыграй один на один с приложением</string>
+    <string name="duel_player_default_1">Игрок 1</string>
+    <string name="duel_player_default_2">Игрок 2</string>
+    <string name="duel_your_name">Твоё имя</string>
+    <string name="duel_bot_title">Выбери соперника</string>
+    <string name="duel_bot_name_turtle">Черепаха</string>
+    <string name="duel_bot_name_owl">Сова</string>
+    <string name="duel_bot_name_falcon">Сокол</string>
+    <string name="duel_bot_easy_desc">Медленно и мирно</string>
+    <string name="duel_bot_medium_desc">Не думает долго</string>
+    <string name="duel_bot_hard_desc">Молниеносный и редко промахивается</string>
+    <string name="duel_rules_title">Правила</string>
+    <string name="duel_rule_first">Первый верный ответ приносит очко</string>
+    <string name="duel_rule_wrong">Неверный ответ выбивает до конца раунда</string>
+    <string name="duel_rule_time">20 секунд на вопрос — по тайм-ауту очко никому</string>
+    <string name="duel_rule_target">Первый до %1$d очков выигрывает матч</string>
+    <string name="duel_start">Начать дуэль</string>
+    <string name="duel_round">Раунд %1$d</string>
+    <string name="duel_vs">VS</string>
+    <string name="duel_bot_thinking">думает…</string>
+    <string name="duel_bot_wrong">промахнулся</string>
+    <string name="duel_wins">Победил %1$s!</string>
+    <string name="duel_rematch">Реванш</string>
+    <string name="duel_menu">В меню</string>
+    <string name="duel_match_score">%1$d : %2$d</string>
+
+    <string name="daily_result_short">Пройдено сегодня · %1$d из %2$d</string>
+    <string name="daily_sheet_title">Итог дня</string>
+    <string name="second_attempt_hint">Ещё попытка за рекламу</string>
+    <string name="second_attempt_button">Вторая попытка</string>
+    <string name="second_attempt_dialog_title">Попытка дня исчерпана</string>
+    <string name="second_attempt_dialog_message">Вы уже играли сегодня. Посмотрите короткую рекламу и попробуйте ещё раз — побейте свой рекорд!</string>
+    <string name="second_attempt_dialog_watch">Смотреть рекламу</string>
+    <string name="daily_sheet_streak">Серия</string>
+    <string name="daily_sheet_score">Очки</string>
+    <string name="daily_sheet_correct_value">%1$d из %2$d</string>
+    <string name="daily_sheet_correct">Верных</string>
+    <string name="daily_sheet_tomorrow">Новые вопросы — завтра!</string>
+
+    <!-- Колесо фортуны -->
+    <string name="wheel_available_in_hours">Через %1$d ч %2$d мин</string>
+    <string name="wheel_available_in_minutes">Через %1$d мин</string>
+    <string name="wheel_title">Колесо Фортуны</string>
+    <string name="wheel_subtitle">Одна прокрутка в день — приз выбирает удача</string>
+    <string name="wheel_available">Приз дня готов!</string>
+    <string name="wheel_spin_button">Крутить!</string>
+    <string name="wheel_come_back_tomorrow">Возвращайтесь завтра</string>
+    <string name="quest_daily_title">Ежедневный квест</string>
+    <string name="quest_play_games">Сыграй %1$d партии сегодня</string>
+    <string name="quest_claim_reward">Забрать доп. вращение</string>
+    <string name="quest_reward_claimed">Награда получена</string>
+    <string name="quest_extra_spins">Доп. вращений: %1$d</string>
+    <string name="wheel_active_double">×2 очки ещё %1$d мин</string>
+    <string name="wheel_active_fifty">50/50</string>
+    <string name="wheel_active_freeze">Заморозка</string>
+    <string name="wheel_active_friend">Друг</string>
+    <string name="wheel_active_skip">Скип</string>
+    <string name="wheel_active_hint_count">%1$s: %2$d</string>
+    <string name="wheel_prize_fifty">50/50</string>
+    <string name="wheel_prize_freeze">Заморозка</string>
+    <string name="wheel_prize_friend">Друг</string>
+    <string name="wheel_prize_skip">Скип</string>
+    <string name="wheel_won_title">Ваш приз!</string>
+    <string name="wheel_won_points">+%1$d очков в общий счёт</string>
+    <string name="wheel_won_double">30 минут очки удваиваются во всех режимах, кроме «Ва-банка»</string>
+    <string name="wheel_won_fifty">Бесплатная подсказка 50/50 — в следующей партии сработает без рекламы</string>
+    <string name="wheel_won_freeze">Бесплатная заморозка таймера — в партии с таймером сработает без рекламы</string>
+    <string name="wheel_won_friend">Бесплатный звонок другу — в Классике и «Ва-банке» сработает без рекламы</string>
+    <string name="wheel_won_skip">Бесплатный скип вопроса — в «Без ошибок» сработает без рекламы</string>
+    <string name="wheel_claim">Забрать</string>
+
+    <!-- Game Screen -->
+    <string name="exit_game_title">Выйти из игры?</string>
+    <string name="exit_game_message">Текущий прогресс не сохранится. Вы уверены?</string>
+    <string name="exit">Выйти</string>
+    <string name="continue_game">Продолжить игру</string>
+    <string name="question_counter">Вопрос %d/%d</string>
+    <string name="skip_button">Пропустить (осталось: %d)</string>
+    <string name="hint_fifty_button">50/50</string>
+    <string name="hint_fifty_desc">убрать два неверных</string>
+    <string name="hint_freeze_button">Заморозка</string>
+    <string name="hint_freeze_desc">без таймера</string>
+    <string name="hint_freeze_active">Таймер заморожен на этом вопросе!</string>
+    <string name="correct_answer">ПРАВИЛЬНО!</string>
+    <string name="wrong_answer">НЕПРАВИЛЬНО</string>
+    <string name="continue_button">Продолжить</string>
+    <string name="lives_remaining">Осталось жизней: %d</string>
+    <string name="new_achievements_title">НОВЫЕ ДОСТИЖЕНИЯ!</string>
+    <string name="perfect_title">Идеально!</string>
+    <string name="great_title">Отлично!</string>
+    <string name="game_over_title">Игра окончена</string>
+    <!-- Онбординг -->
+    <string name="onboarding_title_1">Квиз Мастер</string>
+    <string name="onboarding_text_1">Тренажёр ума на каждый день: четыре варианта ответа, короткие объяснения и восемь режимов игры.</string>
+    <string name="onboarding_title_2">Один из четырёх</string>
+    <string name="onboarding_text_2">Читай вопрос и выбирай один из четырёх вариантов. После ответа — короткое объяснение: так факты запоминаются сами.</string>
+    <string name="onboarding_title_3">8 режимов игры</string>
+    <string name="onboarding_text_3">Классический, На время, Ва-банк, Путешествие, Без ошибок, Выживание, Испытание дня и Дуэль. Начни с классики — дальше станет интереснее.</string>
+    <string name="onboarding_title_4">Колесо и подсказки</string>
+    <string name="onboarding_text_4">Раз в день крути колесо: очки, ×2 на полчаса и заряды подсказок. 50/50, заморозка таймера, звонок другу и скип выручат в партии.</string>
+    <string name="onboarding_title_5">Расти и коллекционируй</string>
+    <string name="onboarding_text_5">56 достижений, 7 рангов, статистика и звёзды Путешествия. Играй каждый день — серия испытаний не прервётся.</string>
+    <string name="onboarding_next">Дальше</string>
+    <string name="onboarding_start">Начать играть</string>
+    <string name="onboarding_close">Закрыть</string>
+    <string name="correct_out_of">Правильно: %d из %d</string>
+    <string name="play_again">Играть снова</string>
+    <string name="back_to_menu">В меню</string>
+    <string name="share_result_button">Поделиться результатом</string>
+    <string name="share_result_chooser">Поделиться результатом</string>
+    <string name="share_result_text">Я набрал %2$d очков в %1$s — %3$d из %4$d верно (%5$d%%) в режиме «%6$s»! Сможешь лучше?</string>
+
+    <!-- Сложность -->
+    <string name="difficulty_mix">Микс</string>
+    <string name="difficulty_label">Сложность</string>
+    <string name="difficulty_choose">Выбрать</string>
+
+    <!-- Селектор жанров (издание «Музыка») -->
+    <string name="genres_label">Стили</string>
+    <string name="genres_apply">Применить</string>
+    <string name="genres_all">Все стили</string>
+    <string name="genres_hint">Выберите музыкальные стили</string>
+    <string name="genre_rock">Рок</string>
+    <string name="genre_metal">Метал</string>
+    <string name="genre_pop">Поп</string>
+    <string name="genre_hiphop">Хип-хоп</string>
+    <string name="genre_electronic">Электроника</string>
+    <string name="genre_jazz">Джаз</string>
+    <string name="mode_difficulty_hint">Изменить — в настройках</string>
+    <string name="difficulty_easy">Лёгкий</string>
+    <string name="difficulty_medium">Средний</string>
+    <string name="difficulty_hard">Сложный</string>
+    <string name="difficulty_expert">Эксперт</string>
+
+    <string name="statistics_title">Статистика</string>
+    <string name="statistics_by_mode">По режимам</string>
+    <string name="recent_games">Последние игры</string>
+    <string name="statistics_error">Ошибка загрузки статистики</string>
+    <string name="games_played">Игр сыграно</string>
+    <string name="correct_answers">Правильных ответов</string>
+    <string name="accuracy">Точность</string>
+    <string name="best_score">Лучший счет</string>
+    <string name="best_mode">Лучший режим</string>
+    <!-- Achievements -->
+    <string name="achievements_title">Достижения</string>
+    <string name="close">Закрыть</string>
+    <string name="action_back">Назад</string>
+    <string name="achievements_unlocked">Получено</string>
+    <string name="achievements_unlocked_count">достижений получено</string>
+
+    <!-- Коллекция карточек (витрина ивентов) -->
+    <string name="collection_title">Коллекция</string>
+    <string name="collection_subtitle">Собрано карточек: %1$d из 6</string>
+    <string name="collection_button_desc">Открыть коллекцию карточек</string>
+    <string name="collection_locked_title">\?\?\?</string>
+    <string name="collection_locked_hint">Пройдите ивент полностью, чтобы открыть карточку</string>
+    <string name="collection_collected">Собрано</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_sound">Звук</string>
+    <string name="settings_vibration">Вибрация</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_system">Авто</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_reset_stats">Сбросить статистику</string>
+    <string name="settings_personalized_ads">Персонализация рекламы</string>
+    <string name="settings_reset">Сбросить</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_more_games">Больше игр</string>
+    <string name="settings_cancel">Отмена</string>
+    <string name="settings_close">Закрыть</string>
+    <string name="settings_section_sound">ЗВУК</string>
+    <string name="settings_section_appearance">ВНЕШНИЙ ВИД</string>
+    <string name="settings_section_difficulty">СЛОЖНОСТЬ</string>
+    <string name="settings_section_data">ДАННЫЕ</string>
+
+    <!-- Reset dialog -->
+    <string name="reset_stats_title">Сбросить статистику?</string>
+    <string name="reset_stats_message">Результаты игр, достижения и прогресс «Путешествия» будут удалены без возможности восстановления. Вы уверены?</string>
+
+    <!-- About dialog -->
+    <string name="about_title">О приложении</string>
+    <string name="about_app_name">Квиз Мастер</string>
+    <string name="about_version">Версия</string>
+    <string name="about_modes">Игра с 7 режимами:</string>
+    <string name="about_mode_classic">• Классический</string>
+    <string name="about_mode_time">• На время</string>
+    <string name="about_mode_survival">• Выживание</string>
+    <string name="about_mode_perfect">• Без ошибок</string>
+    <string name="about_mode_all_in">• Ва-банк</string>
+    <string name="about_mode_duel">• Дуэль</string>
+    <string name="about_mode_journey">• Путешествие</string>
+    <string name="about_copyright">© 2026 ABVSoft</string>
+    <string name="settings_music">Музыка</string>
+
+    <!-- Theme change dialog -->
+<!-- Language change dialog -->
+    <string name="change_language_title">Сменить язык?</string>
+    <string name="change_language_message">Приложение будет перезапущено для применения нового языка.</string>
+
+    <string name="apply">Применить</string>
+    <string name="select_mode_title">Выберите режим</string>
+    <string name="mode_carousel_hint">Листайте, чтобы выбрать режим</string>
+    <string name="mode_card_open">Открыть</string>
+    <string name="mode_card_setup">Настроить</string>
+    <string name="home_tab_wheel">Колесо</string>
+    <string name="home_tab_daily">Испытание</string>
+    <string name="home_tab_events">События</string>
+
+    <string name="journey_stars_collected">Звезд собрано: %d</string>
+    <string name="journey_level">Уровень %d</string>
+    <string name="journey_level_info">%d вопросов, нужно %d правильных</string>
+
+    <!-- Rating dialog -->
+    <string name="rating_dialog_title">Оцените приложение</string>
+    <string name="rating_dialog_message">Вам нравится игра? Пожалуйста, оцените нас в Google Play!</string>
+    <string name="rating_dialog_rate">Оценить</string>
+    <string name="rating_dialog_remind">Напомнить позже</string>
+    <string name="rating_dialog_never">Не показывать</string>
+
+    <!-- Main Menu Buttons -->
+    <string name="play_button">ИГРАТЬ</string>
+    <string name="statistics_button">СТАТИСТИКА</string>
+    <string name="achievements_button">ДОСТИЖЕНИЯ</string>
+    <string name="settings_button">НАСТРОЙКИ</string>
+    <string name="tab_home">ГЛАВНАЯ</string>
+    <string name="menu_subtitle">Тренажёр ума на каждый день</string>
+
+    <!-- Languages -->
+<string name="achievement_received">Достижение получено!</string>
+
+    <!-- Journey: заблокированный уровень -->
+    <string name="level_info_play">Играть</string>
+    <string name="level_replay_title">Уровень пройден</string>
+    <string name="level_replay_button">Пройти заново</string>
+    <string name="level_locked_title">Уровень заблокирован</string>
+    <string name="level_locked_message">Чтобы открыть этот уровень, сначала пройди уровень %d</string>
+
+    <!-- ResultsScreen -->
+    <string name="score_label">ОЧКИ</string>
+    <string name="correct_label">Верно</string>
+    <string name="wrong_label">Неверно</string>
+    <string name="accuracy_label">Точность</string>
+
+    <!-- ============ ДОСТИЖЕНИЯ ============ -->
+
+    <!-- Игры -->
+    <string name="achievement_first_game_title">Первая игра</string>
+    <string name="achievement_first_game_desc">Сыграй свою первую игру</string>
+    <string name="achievement_games_10_title">10 игр</string>
+    <string name="achievement_games_10_desc">Сыграй 10 игр</string>
+    <string name="achievement_games_50_title">50 игр</string>
+    <string name="achievement_games_50_desc">Сыграй 50 игр</string>
+    <string name="achievement_games_100_title">100 игр</string>
+    <string name="achievement_games_100_desc">Сыграй 100 игр</string>
+    <string name="achievement_games_500_title">500 игр</string>
+    <string name="achievement_games_500_desc">Сыграй 500 игр</string>
+
+    <!-- Идеальные игры -->
+    <string name="achievement_perfect_score_title">Идеально!</string>
+    <string name="achievement_perfect_score_desc">Ответь правильно на все вопросы в одной игре</string>
+    <string name="achievement_perfect_5_title">5 идеальных игр</string>
+    <string name="achievement_perfect_5_desc">Сыграй 5 игр без ошибок</string>
+    <string name="achievement_perfect_10_title">10 идеальных игр</string>
+    <string name="achievement_perfect_10_desc">Сыграй 10 игр без ошибок</string>
+    <string name="achievement_perfect_25_title">25 идеальных игр</string>
+    <string name="achievement_perfect_25_desc">Сыграй 25 игр без ошибок</string>
+    <string name="achievement_perfect_50_title">50 идеальных игр</string>
+    <string name="achievement_perfect_50_desc">Сыграй 50 игр без ошибок</string>
+
+    <!-- Серии -->
+    <string name="achievement_streak_3_title">3 подряд</string>
+    <string name="achievement_streak_3_desc">Дай 3 правильных ответа подряд</string>
+    <string name="achievement_streak_5_title">5 подряд</string>
+    <string name="achievement_streak_5_desc">Дай 5 правильных ответов подряд</string>
+    <string name="achievement_streak_10_title">10 подряд</string>
+    <string name="achievement_streak_10_desc">Дай 10 правильных ответов подряд</string>
+    <string name="achievement_streak_15_title">15 подряд</string>
+    <string name="achievement_streak_15_desc">Дай 15 правильных ответов подряд</string>
+    <string name="achievement_streak_20_title">20 подряд</string>
+    <string name="achievement_streak_20_desc">Дай 20 правильных ответов подряд</string>
+    <string name="achievement_streak_30_title">30 подряд</string>
+    <string name="achievement_streak_30_desc">Дай 30 правильных ответов подряд</string>
+    <string name="achievement_streak_50_title">50 подряд</string>
+    <string name="achievement_streak_50_desc">Дай 50 правильных ответов подряд</string>
+
+    <!-- Очки в одной игре -->
+    <string name="achievement_score_100_title">100 очков</string>
+    <string name="achievement_score_100_desc">Набери 100 очков в одной игре</string>
+    <string name="achievement_score_200_title">200 очков</string>
+    <string name="achievement_score_200_desc">Набери 200 очков в одной игре</string>
+    <string name="achievement_score_300_title">300 очков</string>
+    <string name="achievement_score_300_desc">Набери 300 очков в одной игре</string>
+    <string name="achievement_score_400_title">400 очков</string>
+    <string name="achievement_score_400_desc">Набери 400 очков в одной игре</string>
+
+    <!-- Очки суммарно -->
+    <string name="achievement_score_overall_500_title">500 очков всего</string>
+    <string name="achievement_score_overall_500_desc">Набери 500 очков за всё время</string>
+    <string name="achievement_score_overall_1000_title">1000 очков всего</string>
+    <string name="achievement_score_overall_1000_desc">Набери 1000 очков за всё время</string>
+    <string name="achievement_score_overall_5000_title">5000 очков всего</string>
+    <string name="achievement_score_overall_5000_desc">Набери 5000 очков за всё время</string>
+    <string name="achievement_score_overall_10000_title">10000 очков всего</string>
+    <string name="achievement_score_overall_10000_desc">Набери 10000 очков за всё время</string>
+    <string name="achievement_score_overall_25000_title">25000 очков всего</string>
+    <string name="achievement_score_overall_25000_desc">Набери 25000 очков за всё время</string>
+    <string name="achievement_score_overall_50000_title">50000 очков всего</string>
+    <string name="achievement_score_overall_50000_desc">Набери 50000 очков за всё время</string>
+    <string name="achievement_score_overall_100000_title">100000 очков всего</string>
+    <string name="achievement_score_overall_100000_desc">Набери 100000 очков за всё время</string>
+
+    <!-- Правильные суммарно -->
+    <string name="achievement_correct_50_title">50 правильных</string>
+    <string name="achievement_correct_50_desc">Дай 50 правильных ответов</string>
+    <string name="achievement_correct_100_title">100 правильных</string>
+    <string name="achievement_correct_100_desc">Дай 100 правильных ответов</string>
+    <string name="achievement_correct_500_title">500 правильных</string>
+    <string name="achievement_correct_500_desc">Дай 500 правильных ответов</string>
+    <string name="achievement_correct_1000_title">1000 правильных</string>
+    <string name="achievement_correct_1000_desc">Дай 1000 правильных ответов</string>
+    <string name="achievement_correct_5000_title">5000 правильных</string>
+    <string name="achievement_correct_5000_desc">Дай 5000 правильных ответов</string>
+    <string name="achievement_correct_10000_title">10000 правильных</string>
+    <string name="achievement_correct_10000_desc">Дай 10000 правильных ответов</string>
+
+    <!-- Мастера режимов -->
+    <string name="achievement_classic_master_title">Мастер классики</string>
+    <string name="achievement_classic_master_desc">Сыграй 10 игр в классическом режиме</string>
+    <string name="achievement_time_master_title">Мастер времени</string>
+    <string name="achievement_time_master_desc">Сыграй 10 игр в режиме «На время»</string>
+    <string name="achievement_survival_master_title">Мастер выживания</string>
+    <string name="achievement_survival_master_desc">Сыграй 10 игр в режиме «Выживание»</string>
+    <string name="achievement_perfect_master_title">Мастер перфекта</string>
+    <string name="achievement_perfect_master_desc">Сыграй 10 игр в режиме «Без ошибок»</string>
+    <string name="achievement_journey_master_title">Мастер путешествия</string>
+    <string name="achievement_journey_master_desc">Сыграй 5 игр в режиме «Путешествие»</string>
+
+    <!-- Ультра-мастера -->
+    <string name="achievement_classic_legend_title">Легенда классики</string>
+    <string name="achievement_classic_legend_desc">Сыграй 50 игр в классическом режиме</string>
+    <string name="achievement_time_legend_title">Легенда времени</string>
+    <string name="achievement_time_legend_desc">Сыграй 50 игр в режиме «На время»</string>
+    <string name="achievement_survival_legend_title">Легенда выживания</string>
+    <string name="achievement_survival_legend_desc">Сыграй 50 игр в режиме «Выживание»</string>
+
+    <!-- Все режимы / все мастера -->
+    <string name="achievement_all_modes_played_title">Все режимы</string>
+    <string name="achievement_all_modes_played_desc">Сыграй по 5 игр в каждом режиме</string>
+    <string name="achievement_all_masters_title">Все мастера</string>
+    <string name="achievement_all_masters_desc">Получи все достижения «Мастер»</string>
+
+    <string name="journey_level_passed">Уровень пройден!</string>
+    <string name="journey_level_failed">Уровень не пройден</string>
+    <string name="journey_result_stats">Правильных: %1$d из %2$d (нужно %3$d)</string>
+
+    <string name="journey_back_to_map">К карте</string>
+
+    <!-- Ranks -->
+    <string name="rank_player">Игрок</string>
+    <string name="rank_beginner">Новичок</string>
+    <string name="rank_amateur">Любитель</string>
+    <string name="rank_experienced">Опытный</string>
+    <string name="rank_expert">Знаток</string>
+    <string name="rank_master">Мастер</string>
+    <string name="rank_legend">Легенда</string>
+
+    <!-- Rank progress -->
+    <string name="rank_progress_to_next">До ранга «%1$s» — %2$s</string>
+    <string name="rank_max_reached">Максимальный ранг достигнут</string>
+
+    <string name="rank_up_title">Новый ранг!</string>
+    <string name="rank_up_description">Отличная работа! Твой новый ранг — %1$s</string>
+
+    <string name="journey_levels_completed">Уровней пройдено</string>
+    <string name="journey_stars">Звёзд</string>
+    <string name="journey_best_result">Лучший результат</string>
+
+    <!-- Ads consent -->
+    <string name="ads_consent_title">Конфиденциальность и реклама</string>
+
+    <string name="ads_consent_message">
+        Мы используем рекламу для поддержки разработки игры. Вы можете разрешить обработку персональных данных
+        для персонализированной рекламы или запретить. Если вы запретите, реклама останется, но перестанет
+        подбираться под ваши интересы. Изменить выбор можно в любой момент в настройках приложения.
+    </string>
+
+    <string name="ads_consent_allow">Разрешить</string>
+
+    <string name="ads_consent_decline">Запретить</string>
+
+    <string name="ads_consent_privacy_policy">Политика конфиденциальности</string>
+
+    <string name="about_app">О проекте</string>
+    <string name="watch_ad_for_life">Реклама и +1 жизнь</string>
+    <string name="double_score_with_ad">Реклама и ×2 очков</string>
+    <string name="ad_not_ready">Реклама ещё загружается, попробуйте позже</string>
+    <string name="ad_not_completed">Реклама не досмотрена — награда не получена</string>
+
+    <string name="skips_finished_title">Скипы закончились</string>
+    <string name="skips_finished_description">Посмотрите рекламу, чтобы получить ещё один пропуск</string>
+    <string name="watch_ad_for_skip">Реклама → +1 пропуск</string>
+    <string name="skip_with_ad_button">Пропустить за рекламу</string>
+    <string name="cancel_button">Отмена</string>
+
+    <string name="hint_ad_title">Подсказка 50/50</string>
+    <string name="hint_ad_description">Посмотрите рекламу, и мы уберём два неверных варианта</string>
+    <string name="watch_ad_for_hint">Реклама → 50/50</string>
+    <string name="freeze_ad_title">Заморозка времени</string>
+    <string name="freeze_ad_description">Посмотрите рекламу, и таймер остановится на этом вопросе</string>
+    <string name="watch_ad_for_freeze">Реклама → Заморозка</string>
+    <string name="phone_friend_button">Друг</string>
+    <string name="phone_friend_desc">подскажет ответ</string>
+    <string name="phone_friend_ad_title">Звонок другу</string>
+    <string name="phone_friend_ad_description">Посмотрите рекламу и позвоните другу за советом</string>
+    <string name="watch_ad_for_phone_friend">Реклама → Звонок</string>
+    <string name="phone_friend_calling_title">Звоним другу…</string>
+    <string name="phone_friend_advice_text">Думаю, это %s. %s</string>
+    <string name="phone_friend_dismiss">Спасибо, друг!</string>
+
+    <!-- Звонок другу: имена друзей и самооценка совета (PhoneFriendResultSheet).
+         Синхронно с values/strings.xml. -->
+    <string-array name="friend_names">
+        <item>Алексей</item>
+        <item>Мария</item>
+        <item>Дмитрий</item>
+        <item>Елена</item>
+        <item>Сергей</item>
+        <item>Анна</item>
+        <item>Иван</item>
+        <item>Ольга</item>
+        <item>Павел</item>
+        <item>Наталья</item>
+    </string-array>
+    <string name="friend_confidence_sure">я почти уверен!</string>
+    <string name="friend_confidence_likely">скорее всего</string>
+    <string name="friend_confidence_maybe">возможно</string>
+    <string name="friend_confidence_unsure">не уверен, но…</string>
+
+    <!-- Journey: первый уровень -->
+    <string name="achievement_journey_first_level_title">Первый шаг</string>
+    <string name="achievement_journey_first_level_desc">Пройди первый уровень Journey</string>
+
+    <!-- Journey: миры -->
+    <string name="achievement_journey_world_1_title">Новичок</string>
+    <string name="achievement_journey_world_1_desc">Пройди мир «Новичок»</string>
+
+    <string name="achievement_journey_world_2_title">Любитель</string>
+    <string name="achievement_journey_world_2_desc">Пройди мир «Любитель»</string>
+
+    <string name="achievement_journey_world_3_title">Знаток</string>
+    <string name="achievement_journey_world_3_desc">Пройди мир «Знаток»</string>
+
+    <string name="achievement_journey_world_4_title">Эксперт</string>
+    <string name="achievement_journey_world_4_desc">Пройди мир «Эксперт»</string>
+
+    <string name="achievement_journey_world_5_title">Легенда</string>
+    <string name="achievement_journey_world_5_desc">Пройди мир «Легенда»</string>
+
+    <!-- Journey: звёзды -->
+    <string name="achievement_journey_stars_30_title">Собиратель звёзд</string>
+    <string name="achievement_journey_stars_30_desc">Собери 30 звёзд в Journey</string>
+
+    <string name="achievement_journey_stars_60_title">Охотник за звёздами</string>
+    <string name="achievement_journey_stars_60_desc">Собери 60 звёзд в Journey</string>
+
+    <string name="achievement_journey_stars_90_title">Повелитель звёзд</string>
+    <string name="achievement_journey_stars_90_desc">Собери все 90 звёзд в Journey</string>
+
+    <!-- Journey: идеальные уровни -->
+    <string name="achievement_journey_perfect_10_title">Безупречно</string>
+    <string name="achievement_journey_perfect_10_desc">Пройди 10 уровней на 3 звезды</string>
+
+    <!-- Journey: полное прохождение -->
+    <string name="achievement_journey_completed_title">Путешественник</string>
+    <string name="achievement_journey_completed_desc">Пройди все 30 уровней Journey</string>
+
+    <!-- Сезонные ивенты -->
+    <string name="achievement_event_holiday_title">Морозный мастер</string>
+    <string name="achievement_event_holiday_desc">Пройди все 44 дня Новогоднего ивента</string>
+    <string name="achievement_event_halloween_title">Жуткий ветеран</string>
+    <string name="achievement_event_halloween_desc">Пройди все 7 дней Хэллоуина</string>
+    <string name="achievement_event_space_week_title">Космический исследователь</string>
+    <string name="achievement_event_space_week_desc">Пройди все 12 дней Космической недели</string>
+    <string name="achievement_event_valentines_title">Безнадёжный романтик</string>
+    <string name="achievement_event_valentines_desc">Пройди все 14 дней Дня влюблённых</string>
+    <string name="achievement_event_womens_day_title">Весенний чемпион</string>
+    <string name="achievement_event_womens_day_desc">Пройди все 8 дней 8 Марта</string>
+    <string name="achievement_event_victory_day_title">Герой Победы</string>
+    <string name="achievement_event_victory_day_desc">Пройди все 9 дней Дня Победы</string>
+
+    <!-- Уведомления -->
+    <string name="settings_section_notifications">УВЕДОМЛЕНИЯ</string>
+    <string name="settings_reminders">Напоминания</string>
+    <string name="notification_journey_title">Продолжи путешествие!</string>
+    <string name="notification_journey_text">Ты остановился на уровне %1$d. Сможешь пройти дальше?</string>
+
+    <string name="notification_streak_title">Продолжи серию!</string>
+    <string name="notification_streak_text">У тебя уже %1$d правильных ответов подряд. Сможешь увеличить серию?</string>
+
+    <string name="notification_achievement_title">Ещё чуть-чуть!</string>
+    <string name="notification_achievement_text">Осталось %1$d до достижения «%2$s».</string>
+
+    <string name="notification_rank_title">Новый ранг близко!</string>
+    <string name="notification_rank_text">До ранга «%1$s» осталось %2$d очков.</string>
+    <string name="notification_general_title">Давно не играли!</string>
+    <string name="notification_general_text">Проверьте свою эрудицию — несколько вопросов уже ждут вас!</string>
+    <string name="notification_fact_title">А ты знаешь?</string>
+    <string name="notification_fact_cta">Заходи в игру — там ещё много интересных фактов!</string>
+
+    <string name="notification_event_tomorrow_title">Завтра начинается ивент!</string>
+    <string name="notification_event_tomorrow_text">%1$s начинается завтра. Готовься к ежедневным вопросам!</string>
+
+    <string name="notification_channel_reminders">Напоминания</string>
+    <string name="notification_channel_reminders_desc">Напоминания о прогрессе и поводы вернуться в игру</string>
+    <string name="notification_channel_achievements">Достижения</string>
+    <string name="notification_channel_achievements_desc">Почти открытые достижения и ранги</string>
+    <string name="settings_test_notification">Тестовое уведомление</string>
+    <string name="settings_test_fact">Тестовый факт</string>
+    <string name="combo_streak">%d подряд</string>
+
+    <string name="statistics_events">Сезонные ивенты</string>
+    <string name="event_stat_progress">%1$d / %2$d дн.</string>
+
+    <string name="settings_debug_event_override">Переопределение ивента</string>
+    <string name="settings_debug_override_none">Нет — события показываются только в сезон</string>
+    <string name="settings_debug_clear">Сбросить переопределение</string>
+
+    <!-- Работа над ошибками -->
+    <string name="review_mistakes_title">Работа над ошибками</string>
+    <string name="review_mistakes_button">Работа над ошибками (%1$d)</string>
+    <string name="review_mistake_detail">Вы выбрали: %1$s · Верно: %2$s</string>
+
+</resources>

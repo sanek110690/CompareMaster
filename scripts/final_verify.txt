@@ -1,0 +1,35 @@
+holiday-ru: 440 qs, 2 mismatches, 0 year broken, ci={0: 115, 1: 110, 2: 112, 3: 103}
+  h040: ci=0 correct="Сириус" but expl mentions "Полярная"
+  h247: ci=2 correct="1 января" but expl mentions "31 декабря"
+holiday-en: 440 qs, 4 mismatches, 0 year broken, ci={0: 113, 1: 110, 2: 115, 3: 102}
+  h040: ci=0 correct="Sirius" but expl mentions "Polaris"
+  h174: ci=1 correct="Thanksgiving" but expl mentions "Christmas"
+  h247: ci=2 correct="January 1" but expl mentions "December 31"
+  h251: ci=2 correct="The night of January 13–14" but expl mentions "January 1"
+halloween-ru: 80 qs, 1 mismatches, 0 year broken, ci={0: 21, 1: 20, 2: 21, 3: 18}
+  hw015: ci=2 correct="Григорий IV" but expl mentions "Григорий I"
+halloween-en: 80 qs, 2 mismatches, 2 year broken, ci={0: 18, 1: 22, 2: 23, 3: 17}
+  hw008: ci=2 correct="1900s" but expl mentions "1800s"
+  hw015: ci=2 correct="Gregory IV" but expl mentions "Gregory I"
+space_week-ru: 120 qs, 2 mismatches, 0 year broken, ci={0: 37, 1: 33, 2: 29, 3: 21}
+  sp039: ci=2 correct="150 млн км" but expl mentions "50 млн км"
+  sp100: ci=2 correct="Плутон" but expl mentions "Нептун"
+space_week-en: 120 qs, 2 mismatches, 0 year broken, ci={0: 38, 1: 33, 2: 32, 3: 17}
+  sp039: ci=2 correct="150 million km" but expl mentions "50 million km"
+  sp100: ci=2 correct="Pluto" but expl mentions "Neptune"
+valentines-ru: 160 qs, 0 mismatches, 0 year broken, ci={0: 38, 1: 61, 2: 37, 3: 24}
+valentines-en: 160 qs, 2 mismatches, 3 year broken, ci={0: 49, 1: 59, 2: 32, 3: 20}
+  vl005: ci=3 correct="150 million" but expl mentions "50 million"
+  vl018: ci=3 correct="250 million" but expl mentions "50 million"
+womens_day-ru: 80 qs, 3 mismatches, 0 year broken, ci={0: 34, 1: 25, 2: 12, 3: 9}
+  wd013: ci=0 correct="Екатерина II" but expl mentions "Екатерина I"
+  wd054: ci=3 correct="Александра" but expl mentions "Олимпиада"
+  wd064: ci=3 correct="25 марта" but expl mentions "1 марта"
+womens_day-en: 80 qs, 0 mismatches, 0 year broken, ci={0: 32, 1: 27, 2: 11, 3: 10}
+victory_day-ru: 120 qs, 1 mismatches, 0 year broken, ci={0: 37, 1: 44, 2: 21, 3: 18}
+  vd082: ci=1 correct="Иосиф Сталин" but expl mentions "Георгий Жуков"
+victory_day-en: 120 qs, 4 mismatches, 7 year broken, ci={0: 38, 1: 43, 2: 24, 3: 15}
+  vd036: ci=0 correct="Bagration" but expl mentions "Vistula-Oder"
+  vd056: ci=0 correct="Generalissimus" but expl mentions "General"
+  vd084: ci=2 correct="8.7 million" but expl mentions "7 million"
+  vd115: ci=3 correct="Battle for Moscow" but expl mentions "Destiny of a Man"

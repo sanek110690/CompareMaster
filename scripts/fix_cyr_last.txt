@@ -1,0 +1,38 @@
+q0659: opt[3] = 'Зигги С��ардаст'
+  char: 'З' = U+0417
+  char: 'и' = U+0438
+  char: 'г' = U+0433
+  char: 'г' = U+0433
+  char: 'и' = U+0438
+  char: ' ' = U+0020
+  char: 'С' = U+0421
+  char: '�' = U+FFFD
+  char: '�' = U+FFFD
+  char: 'а' = U+0430
+  char: 'р' = U+0440
+  char: 'д' = U+0434
+  char: 'а' = U+0430
+  char: 'с' = U+0441
+  char: 'т' = U+0442
+q2668: opt[1] = 'Doherty и Barat'
+  char: ' ' = U+0020
+  char: 'и' = U+0438
+  char: ' ' = U+0020
+q2785: opt[0] = 'Doherty и Barat'
+  char: ' ' = U+0020
+  char: 'и' = U+0438
+  char: ' ' = U+0020
+q3477: opt[3] = 'Doherty и Barat'
+  char: ' ' = U+0020
+  char: 'и' = U+0438
+  char: ' ' = U+0020
+
+--- Fixing ---
+Fixed q0659: old='Зигги С��ардаст' -> new='Ziggy Stardust'
+Fixed q2668: old='Doherty и Barat' -> new='Doherty and Barat'
+Fixed q2785: old='Doherty и Barat' -> new='Doherty and Barat'
+Fixed q3477: old='Doherty и Barat' -> new='Doherty and Barat'
+Saved with 4 fixes
+
+Remaining questions: 0
+Remaining distinct options: 0

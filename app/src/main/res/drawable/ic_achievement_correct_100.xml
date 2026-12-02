@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- ===== Цифра "1" (сверху) ===== -->
+    <path
+        android:pathData="M4.5,2 L5.5,1 L5.5,7"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M3.5,7 L7.5,7"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- ===== Цифра "0" (первый) ===== -->
+    <path
+        android:pathData="M10,1 L11.5,1 A1,1 0 0,1 12.5,2 L12.5,6 A1,1 0 0,1 11.5,7 L10,7 A1,1 0 0,1 9,6 L9,2 A1,1 0 0,1 10,1 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- ===== Цифра "0" (второй) ===== -->
+    <path
+        android:pathData="M15,1 L16.5,1 A1,1 0 0,1 17.5,2 L17.5,6 A1,1 0 0,1 16.5,7 L15,7 A1,1 0 0,1 14,6 L14,2 A1,1 0 0,1 15,1 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- ===== Две галочки (уменьшены и сдвинуты вниз) ===== -->
+    <!-- Первая галочка (меньше, выше) -->
+    <path
+        android:pathData="M5,13 L8,16 L13,10"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Вторая галочка (больше, ниже) -->
+    <path
+        android:pathData="M7,18 L11,22 L19,13"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_small">16dp</dimen>
+    <dimen name="padding_medium">32dp</dimen>
+    <dimen name="padding_large">48dp</dimen>
+    <dimen name="padding_xlarge">64dp</dimen>
+
+    <dimen name="button_height">88dp</dimen>
+    <dimen name="button_height_large">96dp</dimen>
+
+    <dimen name="text_small">16sp</dimen>
+    <dimen name="text_medium">18sp</dimen>
+    <dimen name="text_large">20sp</dimen>
+    <dimen name="text_xlarge">28sp</dimen>
+    <dimen name="text_xxlarge">32sp</dimen>
+    <dimen name="text_xxxlarge">40sp</dimen>
+
+    <dimen name="icon_large">64dp</dimen>
+
+</resources>

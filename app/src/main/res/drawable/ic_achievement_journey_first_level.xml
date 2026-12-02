@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Флаг (треугольник) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,3 L8,13 L17,8 Z" />
+
+    <!-- Древко флага -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,3 L9,3 L9,18 L7,18 Z" />
+
+    <!-- Холм -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M2,20 Q12,12 22,20 L22,22 L2,22 Z" />
+
+    <!-- Флажок на холме (маленькая точка — «начало») -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19.5,15.5 m-1,0 a1,1 0 1,1 2,0 a1,1 0 1,1 -2,0" />
+
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Логотип на главном экране classic, акцентный слой: сердцевина точки.
+    Координаты = сердцевина из ic_launcher_foreground_classic.xml (родная
+    позиция в общей 108-сетке); точка масштабирования при анимации задаётся
+    float-ресурсами logo_accent_origin_* в flavor'е - менять синхронно.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M56,81 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#FF6B9D" />
+
+</vector>

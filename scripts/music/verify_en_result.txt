@@ -1,0 +1,78 @@
+Total questions: 6000
+Questions with Cyrillic: 0
+
+Q1: q0001
+  Text: Which Beatles album cost a record £25,000 in 1967?
+  Options: ["Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)']
+  Expl: First album with full lyrics on cover, first to win Album of the Year 
+  Difficulty: 2, correct: 0
+
+Q2: q0002
+  Text: Which Beatles album was recorded in 1969 on the roof of Apple Studios?
+  Options: ['Abbey Road', 'Let It Be', 'Help!', "A Hard Day's Night"]
+  Expl: The Beatles' final concert was a rooftop impromptu show. Police shut i
+  Difficulty: 1, correct: 1
+
+Q3: q0003
+  Text: Which Beatles members wrote most of the songs?
+  Options: ['John Lennon', 'Paul McCartney', 'John Lennon and Paul McCartney', 'George Harrison']
+  Expl: Lennon-McCartney is the most successful songwriting duo: 26 No. 1 US s
+  Difficulty: 1, correct: 2
+
+Q4: q0004
+  Text: Which 1968 Beatles album carries a unique serial number on each copy?
+  Options: ["Sgt. Pepper's", 'Abbey Road', 'Revolver', 'The Beatles (White Album)']
+  Expl: Copy No. 0000001 went to Paul McCartney.
+  Difficulty: 2, correct: 3
+
+Q5: q0005
+  Text: Which Queen song with an operatic section did Mercury record in one take?
+  Options: ['Bohemian Rhapsody', 'We Will Rock You', 'Somebody to Love', 'The Show Must Go On']
+  Expl: Six-minute rock opera: a cappella, ballad, opera, hard rock and coda. 
+  Difficulty: 1, correct: 0
+
+--- Middle samples ---
+
+Q501: q0501
+  Text: Which album by Dinosaur Jr. was released in 1987?
+  Options: ["You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade']
+  Correct: 0
+
+Q1001: q1001
+  Text: Which folk metal artist released Tervaskanto in 2007?
+  Options: ['Korpiklaani', 'Soilwork', 'Children of Bodom', 'Morbid Angel']
+  Correct: 0
+
+Q2001: q2001
+  Text: Which album by The Beatles was released in 1967?
+  Options: ["Sgt. Pepper's Lonely Hearts Club Band", 'Close to You', 'Good Girl Gone Bad', 'A Rush of Blood to the Head']
+  Correct: 0
+
+Q3001: q3001
+  Text: Which hip-hop album was released in 2017?
+  Options: ['17', 'Blank Face LP', 'Invasion of Privacy', 'blkswn']
+  Correct: 0
+
+Q4001: q4001
+  Text: Which Daft Punk member is known for their style and sound?
+  Options: ['Thomas Bangalter', 'Bernard Sumner', 'Simon Green', 'Robert Smith']
+  Correct: 0
+
+Q5001: q5001
+  Text: Which swing artist released The President Plays in 1946?
+  Options: ['Lester Young', 'Bill Evans', 'Chick Corea', 'Morbid Saint']
+  Correct: 0
+
+--- Checking for bad transliterations ---
+  'Dzhon' - clean
+  'Dzh' - clean
+  'Khzh' - clean
+  'Yeya' - clean
+  'Shch' - clean
+  'tsa' - clean
+  'tsya' - clean
+
+PackId: quiz-music-en-v1
+Name: Quiz Master: Music
+Language: en
+Version: 1

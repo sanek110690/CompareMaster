@@ -1,0 +1,1568 @@
+{
+ "packId": "quiz-victory_day-en-v1",
+ "name": "Victory Day Quiz",
+ "version": 1,
+ "language": "en",
+ "questions": [
+  {
+   "id": "vd001",
+   "text": "What year did WWII begin?",
+   "options": [
+    "1937",
+    "1938",
+    "1939",
+    "1940"
+   ],
+   "correctIndex": 2,
+   "explanation": "WWII began on September 1, 1939 with Germany's invasion of Poland.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd002",
+   "text": "When did Germany invade the Soviet Union?",
+   "options": [
+    "June 22, 1941",
+    "September 1, 1939",
+    "December 5, 1941",
+    "May 9, 1945"
+   ],
+   "correctIndex": 0,
+   "explanation": "Operation Barbarossa began on June 22, 1941 — the German invasion of the USSR.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd003",
+   "text": "How many days did the Siege of Leningrad last?",
+   "options": [
+    "600",
+    "872",
+    "1,000",
+    "1,200"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Siege of Leningrad lasted 872 days — from September 8, 1941 to January 27, 1944.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd004",
+   "text": "Which battle was the turning point on the Eastern Front?",
+   "options": [
+    "Battle of Moscow",
+    "Battle of Kursk",
+    "Battle of Stalingrad",
+    "Battle of Dnipro"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Battle of Stalingrad (1942–43) ended with the encirclement of Paulus's 6th Army.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd005",
+   "text": "When did Germany surrender?",
+   "options": [
+    "April 30, 1945",
+    "May 8, 1945",
+    "May 9, 1945",
+    "September 2, 1945"
+   ],
+   "correctIndex": 1,
+   "explanation": "Germany signed the act of surrender on May 8, 1945 (May 9 Moscow time).",
+   "difficulty": 3
+  },
+  {
+   "id": "vd006",
+   "text": "What was Germany's invasion plan for the USSR called?",
+   "options": [
+    "Barbarossa",
+    "Typhoon",
+    "Citadel",
+    "Sea Lion"
+   ],
+   "correctIndex": 0,
+   "explanation": "Operation Barbarossa was the code name for the German invasion of the USSR.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd007",
+   "text": "Which battle was the largest tank engagement?",
+   "options": [
+    "Stalingrad",
+    "Kursk",
+    "Prokhorovka",
+    "Berlin"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Battle of Prokhorovka (July 12, 1943) was history's largest tank battle.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd008",
+   "text": "How many countries fought in WWII?",
+   "options": [
+    "30",
+    "45",
+    "61",
+    "80"
+   ],
+   "correctIndex": 1,
+   "explanation": "61 countries participated in World War II.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd009",
+   "text": "Which city endured the longest siege?",
+   "options": [
+    "Moscow",
+    "Stalingrad",
+    "Leningrad",
+    "Sevastopol"
+   ],
+   "correctIndex": 2,
+   "explanation": "Leningrad endured an 872-day siege — the longest in modern history.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd010",
+   "text": "Which river was Moscow's defense line in 1941?",
+   "options": [
+    "Volga",
+    "Dnieper",
+    "Neva",
+    "Moscow River"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Nara River and the Moscow-Volga Canal were key defense lines.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd011",
+   "text": "Which operation encircled the German 6th Army?",
+   "options": [
+    "Bagration",
+    "Uranus",
+    "Ring",
+    "Saturn"
+   ],
+   "correctIndex": 1,
+   "explanation": "Operation Uranus was the Soviet counteroffensive at Stalingrad in November 1942.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd012",
+   "text": "When was the first Victory salute in Moscow?",
+   "options": [
+    "Feb 23, 1943",
+    "August 5, 1943",
+    "May 9, 1945",
+    "Nov 7, 1941"
+   ],
+   "correctIndex": 1,
+   "explanation": "The first Victory salute was in Moscow on August 5, 1943 for liberating Orel and Belgorod.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd013",
+   "text": "Which countries were in the Allied coalition?",
+   "options": [
+    "USA, UK, USSR",
+    "Germany",
+    "Japan",
+    "Finland"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Big Three — the US, UK, and USSR — led the Allied coalition.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd014",
+   "text": "How many people died in WWII?",
+   "options": [
+    "20 million",
+    "40 million",
+    "55 million",
+    "70 million"
+   ],
+   "correctIndex": 3,
+   "explanation": "Around 55–60 million people died in World War II.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd015",
+   "text": "Which battle marked the turning point of the war?",
+   "options": [
+    "Caucasus",
+    "Stalingrad",
+    "Rzhev",
+    "Vistula-Oder"
+   ],
+   "correctIndex": 1,
+   "explanation": "Stalingrad (Nov 1942–Feb 1943) is considered the turning point of WWII in Europe.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd016",
+   "text": "Which operation liberated Belarus?",
+   "options": [
+    "Uranus",
+    "Bagration",
+    "Kutuzov",
+    "Rumyantsev"
+   ],
+   "correctIndex": 1,
+   "explanation": "Operation Bagration (June–August 1944) liberated Belarus from German forces.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd017",
+   "text": "What was the 1945 Crimea conference called?",
+   "options": [
+    "Yalta",
+    "Potsdam",
+    "Tehran",
+    "Cairo"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Yalta Conference (February 1945) shaped the post-war world order.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd018",
+   "text": "Who commanded Soviet forces in the Berlin operation?",
+   "options": [
+    "Rokossovsky",
+    "Zhukov",
+    "Konev",
+    "Vatutin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Marshal Georgy Zhukov commanded the 1st Belorussian Front in the assault on Berlin.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd019",
+   "text": "When was the Victory Banner raised over the Reichstag?",
+   "options": [
+    "April 30",
+    "May 1",
+    "May 2",
+    "May 9"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Victory Banner was raised over the Reichstag on May 1, 1945.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd020",
+   "text": "Which operation liberated Crimea?",
+   "options": [
+    "Kutuzov",
+    "Rumyantsev",
+    "Barbarossa",
+    "Crimean Offensive"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Crimean Offensive (April–May 1944) liberated the Crimean Peninsula.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd021",
+   "text": "What was the highest Soviet military order?",
+   "options": [
+    "Order of Victory",
+    "Order of Red Banner",
+    "Order of Lenin",
+    "Order of Suvorov"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Order of Victory was the highest Soviet military decoration, awarded 20 times.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd022",
+   "text": "Which battle foiled Operation Typhoon?",
+   "options": [
+    "Kursk",
+    "Moscow",
+    "Stalingrad",
+    "Dnieper"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Battle of Moscow (1941–42) foiled the German Operation Typhoon.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd023",
+   "text": "Who made the first aerial night ramming attack?",
+   "options": [
+    "Victor Talalikhin",
+    "Alexander Pokryshkin",
+    "Ivan Kozhedub",
+    "Nikolai Gastello"
+   ],
+   "correctIndex": 0,
+   "explanation": "Victor Talalikhin performed a night ramming attack over Moscow in August 1941.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd024",
+   "text": "What was the Road of Life in Leningrad?",
+   "options": [
+    "Ice road across Lake Ladoga",
+    "Supply train",
+    "Boat route",
+    "Evacuation highway"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Road of Life was an ice road across Lake Ladoga supplying besieged Leningrad.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd025",
+   "text": "Who signed the surrender on behalf of the USSR?",
+   "options": [
+    "Georgy Zhukov",
+    "Ivan Konev",
+    "Konstantin Rokossovsky",
+    "Alexei Antonov"
+   ],
+   "correctIndex": 2,
+   "explanation": "Marshal Zhukov signed the German surrender document on May 8, 1945.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd026",
+   "text": "How many days did the Battle of Berlin last?",
+   "options": [
+    "10",
+    "16",
+    "30",
+    "45"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Battle of Berlin lasted 16 days — from April 16 to May 2, 1945.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd027",
+   "text": "Which city was liberated first in the USSR?",
+   "options": [
+    "Kyiv",
+    "Yelnya",
+    "Smolensk",
+    "Rostov"
+   ],
+   "correctIndex": 1,
+   "explanation": "Yelnya was liberated in September 1941 during the first Soviet counteroffensive.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd028",
+   "text": "Which Soviet city was occupied the longest?",
+   "options": [
+    "Kyiv",
+    "Minsk",
+    "Pskov",
+    "Smolensk"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pskov was occupied from July 9, 1941 to July 23, 1944 — over 3 years.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd029",
+   "text": "What was the 'Stalingrad Cauldron'?",
+   "options": [
+    "Encircled German 6th Army",
+    "Defense of Mamayev Kurgan",
+    "Siege",
+    "Liberation"
+   ],
+   "correctIndex": 1,
+   "explanation": "In November 1942, Soviet forces encircled the German 6th Army at Stalingrad.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd030",
+   "text": "When was the D-Day invasion?",
+   "options": [
+    "June 6, 1943",
+    "June 6, 1944",
+    "May 8, 1945",
+    "May 9, 1945"
+   ],
+   "correctIndex": 1,
+   "explanation": "D-Day — the Allied invasion of Normandy — was June 6, 1944.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd031",
+   "text": "Who was the Soviet Supreme Commander?",
+   "options": [
+    "Stalin",
+    "Zhukov",
+    "Molotov",
+    "Timoshenko"
+   ],
+   "correctIndex": 0,
+   "explanation": "Joseph Stalin was the Supreme Commander of the Soviet Armed Forces.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd032",
+   "text": "Which country suffered the heaviest losses?",
+   "options": [
+    "Germany",
+    "USA",
+    "USSR",
+    "China"
+   ],
+   "correctIndex": 2,
+   "explanation": "The USSR lost about 27 million people — the highest casualties of any nation.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd033",
+   "text": "What was Lend-Lease?",
+   "options": [
+    "US aid program for allies",
+    "Military loan",
+    "Diplomatic alliance",
+    "Peace treaty"
+   ],
+   "correctIndex": 0,
+   "explanation": "Lend-Lease was the US program for supplying allies with war materials.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd034",
+   "text": "Who was the US Army commander in Europe?",
+   "options": [
+    "MacArthur",
+    "Eisenhower",
+    "Patton",
+    "Bradley"
+   ],
+   "correctIndex": 1,
+   "explanation": "Dwight Eisenhower served as Supreme Allied Commander in Europe.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd035",
+   "text": "How many days did the Battle of Kursk last?",
+   "options": [
+    "30",
+    "50",
+    "70",
+    "100"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Battle of Kursk lasted 50 days — from July 5 to August 23, 1943.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd036",
+   "text": "Which operation liberated Poland?",
+   "options": [
+    "Bagration",
+    "Vistula-Oder",
+    "Berlin",
+    "Liberation of Europe"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Vistula-Oder Offensive (Jan–Feb 1945) liberated Poland and opened the road to Berlin.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd037",
+   "text": "Which submarine sank the most ships?",
+   "options": [
+    "U-48",
+    "U-96",
+    "U-47",
+    "U-107"
+   ],
+   "correctIndex": 0,
+   "explanation": "German U-48 sank 52 ships — the most successful submarine in history.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd038",
+   "text": "What was a 'corridor of death'?",
+   "options": [
+    "Street in Stalingrad",
+    "Narrow passage under fire",
+    "Tunnel",
+    "Road to Berlin"
+   ],
+   "correctIndex": 0,
+   "explanation": "The corridor of death was the exposed ice road across Lake Ladoga.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd039",
+   "text": "What banner was raised over the Reichstag?",
+   "options": [
+    "USSR flag",
+    "Red Banner",
+    "State flag",
+    "Victory Banner"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Victory Banner was the assault flag of the 150th Rifle Division raised over the Reichstag.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd040",
+   "text": "When did WWII end?",
+   "options": [
+    "May 8, 1945",
+    "May 9, 1945",
+    "September 2, 1945",
+    "September 1, 1945"
+   ],
+   "correctIndex": 2,
+   "explanation": "WWII ended on September 2, 1945 with Japan's surrender.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd041",
+   "text": "How many times was Alexander Pokryshkin Hero of the USSR?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Alexander Pokryshkin was a three-time Hero of the Soviet Union.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd042",
+   "text": "Which tank became the symbol of victory?",
+   "options": [
+    "T-34",
+    "KV-1",
+    "IS-2",
+    "T-60"
+   ],
+   "correctIndex": 0,
+   "explanation": "The T-34 is widely regarded as the best tank of WWII.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd043",
+   "text": "Which was the most produced Soviet aircraft?",
+   "options": [
+    "La-5",
+    "Yak-9",
+    "Il-2",
+    "MiG-3"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Il-2 was history's most produced combat aircraft — over 36,000 built.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd044",
+   "text": "What was the Katyusha?",
+   "options": [
+    "Tank",
+    "Aircraft",
+    "Rocket launcher",
+    "Machine gun"
+   ],
+   "correctIndex": 2,
+   "explanation": "Katyusha was a Soviet BM-13 multiple rocket launcher.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd045",
+   "text": "How many rockets did a Katyusha fire per salvo?",
+   "options": [
+    "8",
+    "12",
+    "16",
+    "24"
+   ],
+   "correctIndex": 2,
+   "explanation": "The BM-13 Katyusha fired 16 rockets in one salvo.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd046",
+   "text": "Who was the most successful sniper in history?",
+   "options": [
+    "Vasily Zaitsev",
+    "Mikhail Surkov",
+    "Ivan Sidorenko",
+    "Semyon Nomokonov"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mikhail Surkov was the most successful Soviet sniper with over 700 kills.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd047",
+   "text": "Who was the chief designer of the T-34 tank?",
+   "options": [
+    "Vasily Grabin",
+    "Mikhail Koshkin",
+    "Josef Kotin",
+    "Nikolai Astrov"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mikhail Koshkin designed the legendary T-34 tank.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd048",
+   "text": "What medal was established for the victory over Germany?",
+   "options": [
+    "For Courage",
+    "For Victory over Germany",
+    "For Defense of Moscow",
+    "Victory Medal"
+   ],
+   "correctIndex": 1,
+   "explanation": "The medal 'For Victory over Germany in the Great Patriotic War 1941–1945'.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd049",
+   "text": "Who commanded the Normandie-Niemen squadron?",
+   "options": [
+    "Pierre Pouyade",
+    "Jean-Louis Tulane",
+    "Marcel Albert",
+    "Jacques Andre"
+   ],
+   "correctIndex": 1,
+   "explanation": "The French Normandie-Niemen squadron fought on the Eastern Front.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd050",
+   "text": "What was the popular name for the BM-13?",
+   "options": [
+    "Katyusha",
+    "Swallow",
+    "Dawn",
+    "Victory"
+   ],
+   "correctIndex": 0,
+   "explanation": "The BM-13 launcher was affectionately called 'Katyusha' by Soviet soldiers.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd051",
+   "text": "How many people became Heroes of the Soviet Union in WWII?",
+   "options": [
+    "About 5,000",
+    "About 11,600",
+    "About 20,000",
+    "About 30,000"
+   ],
+   "correctIndex": 2,
+   "explanation": "Over 11,600 were awarded the title Hero of the Soviet Union during WWII.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd052",
+   "text": "Who was Ivan Kozhedub?",
+   "options": [
+    "Tank operator",
+    "Artilleryman",
+    "Flying ace",
+    "Scout"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ivan Kozhedub was the top Allied ace with 64 aerial victories.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd053",
+   "text": "What was Nikolai Gastello's famous feat?",
+   "options": [
+    "Directing his burning plane at an enemy column",
+    "Bombing a bridge",
+    "Charging with a bayonet",
+    "Night patrol"
+   ],
+   "correctIndex": 2,
+   "explanation": "Gastello flew his damaged plane into a German fuel convoy.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd054",
+   "text": "What was the most awarded Soviet medal?",
+   "options": [
+    "Red Star",
+    "For Courage",
+    "For Combat Merit",
+    "Order of Glory"
+   ],
+   "correctIndex": 1,
+   "explanation": "The 'For Courage' medal was one of the most commonly awarded.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd055",
+   "text": "Who designed the Soviet aircraft rocket launcher?",
+   "options": [
+    "Zhukov",
+    "Isayev",
+    "Chernov",
+    "Vannikov"
+   ],
+   "correctIndex": 1,
+   "explanation": "The aircraft rocket system was developed at TsAGI under Isayev's leadership.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd056",
+   "text": "What was the highest Soviet military rank?",
+   "options": [
+    "Generalissimus",
+    "Marshal",
+    "Commander-in-Chief",
+    "General"
+   ],
+   "correctIndex": 0,
+   "explanation": "Generalissimus of the Soviet Union — awarded only to Stalin.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd057",
+   "text": "Who led the Manhattan Project?",
+   "options": [
+    "Robert Oppenheimer",
+    "Leo Szilard",
+    "Enrico Fermi",
+    "Niels Bohr"
+   ],
+   "correctIndex": 0,
+   "explanation": "Robert Oppenheimer was the scientific director of the Manhattan Project.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd058",
+   "text": "Which country built the first atomic bomb?",
+   "options": [
+    "Germany",
+    "USA",
+    "USSR",
+    "UK"
+   ],
+   "correctIndex": 1,
+   "explanation": "The USA built and tested the first atomic bomb on July 16, 1945.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd059",
+   "text": "What was Operation Sea Lion?",
+   "options": [
+    "Invasion of USSR",
+    "Invasion of Britain",
+    "Defense of Berlin",
+    "Naval blockade"
+   ],
+   "correctIndex": 3,
+   "explanation": "Operation Sea Lion was Germany's planned invasion of Britain, cancelled in 1940.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd060",
+   "text": "Who designed the PPSh submachine gun?",
+   "options": [
+    "Sudayev",
+    "Degtyarev",
+    "Shpagin",
+    "Tokarev"
+   ],
+   "correctIndex": 2,
+   "explanation": "Georgy Shpagin designed the legendary PPSh-41 submachine gun.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd061",
+   "text": "What were Germany's army groups invading the USSR?",
+   "options": [
+    "North, Center, South",
+    "West, East",
+    "A, B, C",
+    "1st, 2nd, 3rd"
+   ],
+   "correctIndex": 3,
+   "explanation": "Three army groups — North, Center, and South — invaded the USSR in 1941.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd062",
+   "text": "Which Soviet marshal never lost a battle?",
+   "options": [
+    "Zhukov",
+    "Rokossovsky",
+    "Konev",
+    "Timoshenko"
+   ],
+   "correctIndex": 0,
+   "explanation": "Georgy Zhukov never lost a single major battle throughout the war.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd063",
+   "text": "Which city endured the terrible winter of 1941–42?",
+   "options": [
+    "Moscow",
+    "Leningrad",
+    "Kyiv",
+    "Minsk"
+   ],
+   "correctIndex": 1,
+   "explanation": "Leningrad suffered its worst winter during the siege of 1941–1942.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd064",
+   "text": "How many divisions did the USSR lose in the first days?",
+   "options": [
+    "28",
+    "42",
+    "30",
+    "50"
+   ],
+   "correctIndex": 0,
+   "explanation": "The USSR lost 28 full divisions in the first days of the German invasion.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd065",
+   "text": "Who was the Soviet foreign minister during WWII?",
+   "options": [
+    "Vyacheslav Molotov",
+    "Andrei Gromyko",
+    "Lavrentiy Beria",
+    "Anastas Mikoyan"
+   ],
+   "correctIndex": 1,
+   "explanation": "Molotov served as People's Commissar for Foreign Affairs 1939–1949.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd066",
+   "text": "Which cipher was broken at Bletchley Park?",
+   "options": [
+    "Lorenz",
+    "Enigma",
+    "Purple",
+    "Abwehr"
+   ],
+   "correctIndex": 1,
+   "explanation": "Alan Turing and the team at Bletchley Park cracked the German Enigma cipher.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd067",
+   "text": "Who commanded the 'Winners' partisan unit?",
+   "options": [
+    "Sidor Kovpak",
+    "Dmitry Medvedev",
+    "Aleksei Fedorov",
+    "Pyotr Vershigora"
+   ],
+   "correctIndex": 1,
+   "explanation": "Dmitry Medvedev commanded the 'Winners' partisan unit.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd068",
+   "text": "What did German soldiers fear most?",
+   "options": [
+    "Tanks",
+    "Katyusha",
+    "Snipers",
+    "Bayonet charges"
+   ],
+   "correctIndex": 1,
+   "explanation": "German soldiers particularly feared Katyusha rockets and Soviet snipers.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd069",
+   "text": "Who was the most famous Soviet female sniper?",
+   "options": [
+    "Lyudmila Pavlichenko",
+    "Maria Polivanova",
+    "Natalya Kovshova",
+    "Aliya Moldagulova"
+   ],
+   "correctIndex": 0,
+   "explanation": "Lyudmila Pavlichenko had 309 confirmed kills — the most famous female sniper.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd070",
+   "text": "What was the Luftwaffe's main fighter?",
+   "options": [
+    "Focke-Wulf",
+    "Messerschmitt Bf.109",
+    "Junkers",
+    "Henschel"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Bf.109 was the Luftwaffe's primary fighter throughout the war.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd071",
+   "text": "How many Hero Cities were there in the USSR?",
+   "options": [
+    "7",
+    "12",
+    "13",
+    "15"
+   ],
+   "correctIndex": 3,
+   "explanation": "There are 13 Hero Cities and one Hero-Fortress (Brest Fortress).",
+   "difficulty": 4
+  },
+  {
+   "id": "vd072",
+   "text": "Which city was first named Hero City?",
+   "options": [
+    "Moscow",
+    "Leningrad",
+    "Stalingrad",
+    "Kyiv"
+   ],
+   "correctIndex": 1,
+   "explanation": "Leningrad was among the first cities awarded Hero City status in 1945.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd073",
+   "text": "Who saved the Hermitage artworks during the siege?",
+   "options": [
+    "Museum staff",
+    "Soldiers",
+    "Citizens",
+    "Children"
+   ],
+   "correctIndex": 3,
+   "explanation": "Hermitage staff evacuated over a million artworks to safety during the siege.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd074",
+   "text": "What opera was performed in besieged Leningrad?",
+   "options": [
+    "Aida",
+    "Queen of Spades",
+    "Swan Lake",
+    "Eugene Onegin"
+   ],
+   "correctIndex": 1,
+   "explanation": "Shostakovich's symphony and classic operas were performed in besieged Leningrad.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd075",
+   "text": "Who composed the Leningrad Symphony?",
+   "options": [
+    "Tchaikovsky",
+    "Shostakovich",
+    "Prokofiev",
+    "Rachmaninoff"
+   ],
+   "correctIndex": 1,
+   "explanation": "Shostakovich composed his 7th Symphony during the Siege of Leningrad.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd076",
+   "text": "Which Soviet spy operated in Japan?",
+   "options": [
+    "Richard Sorge",
+    "Kim Philby",
+    "Rudolf Abel",
+    "Pavel Sudoplatov"
+   ],
+   "correctIndex": 0,
+   "explanation": "Richard Sorge was a Soviet spy who operated in Japan.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd077",
+   "text": "What aircraft was called the 'flying tank'?",
+   "options": [
+    "Il-2",
+    "Yak-9",
+    "La-5",
+    "Pe-2"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Il-2 was called a 'flying tank' due to its heavy armor.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd078",
+   "text": "Who created the KV-1 heavy tank?",
+   "options": [
+    "Mikhail Koshkin",
+    "Josef Kotin",
+    "Nikolai Astrov",
+    "Alexander Morozov"
+   ],
+   "correctIndex": 1,
+   "explanation": "Josef Kotin led the design team for the KV-1 heavy tank.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd079",
+   "text": "Which cat survived the Siege of Leningrad in a museum?",
+   "options": [
+    "Muska",
+    "Fluffy",
+    "Vaska",
+    "Murka"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Hermitage cat Vaska survived the entire Siege of Leningrad.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd080",
+   "text": "How many classes of the Order of Glory existed?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Order of Glory had three classes; holders of all three equaled Hero of the USSR.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd081",
+   "text": "What parade was held on June 24, 1945?",
+   "options": [
+    "Victory Parade",
+    "Red Square Parade",
+    "March of Victory",
+    "Berlin Parade"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Victory Parade on Red Square was held on June 24, 1945.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd082",
+   "text": "Who hosted the 1945 Victory Parade?",
+   "options": [
+    "Georgy Zhukov",
+    "Joseph Stalin",
+    "Konstantin Rokossovsky",
+    "Ivan Konev"
+   ],
+   "correctIndex": 1,
+   "explanation": "Marshal Zhukov hosted the parade; Rokossovsky commanded it.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd083",
+   "text": "Where was Japan's surrender signed?",
+   "options": [
+    "In Tokyo",
+    "Aboard USS Missouri",
+    "In the Philippines",
+    "In Beijing"
+   ],
+   "correctIndex": 3,
+   "explanation": "Japan surrendered aboard the USS Missouri on September 2, 1945.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd084",
+   "text": "How many Soviet soldiers were killed?",
+   "options": [
+    "7 million",
+    "11 million",
+    "8.7 million",
+    "14 million"
+   ],
+   "correctIndex": 2,
+   "explanation": "About 8.7 million Soviet military personnel died in WWII.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd085",
+   "text": "What is Russia's main victory symbol?",
+   "options": [
+    "The Motherland Calls",
+    "Tomb of the Unknown Soldier",
+    "Alyosha",
+    "Victory Monument"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Tomb of the Unknown Soldier by the Kremlin wall is the main memorial.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd086",
+   "text": "When was the Eternal Flame lit at the Tomb of the Unknown Soldier?",
+   "options": [
+    "May 8, 1967",
+    "May 9, 1965",
+    "June 22, 1965",
+    "May 9, 1975"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Eternal Flame was lit on May 8, 1967.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd087",
+   "text": "Who raised the Victory Banner over the Reichstag?",
+   "options": [
+    "Yegorov and Kantaria",
+    "Berest",
+    "Samsonov",
+    "Davydov"
+   ],
+   "correctIndex": 0,
+   "explanation": "Scouts Mikhail Yegorov and Meliton Kantaria raised the Victory Banner.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd088",
+   "text": "What are the colors of the St. George Ribbon?",
+   "options": [
+    "Red and green",
+    "Black and orange",
+    "Blue and white",
+    "Yellow and white"
+   ],
+   "correctIndex": 1,
+   "explanation": "The St. George Ribbon is black and orange — colors of smoke and flame.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd089",
+   "text": "What is the most famous Soviet war monument abroad?",
+   "options": [
+    "The Liberator Warrior",
+    "Alyosha",
+    "Treptower Park monument",
+    "Bronze Soldier"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Liberator Warrior monument in Berlin's Treptower Park is iconic.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd090",
+   "text": "What does the 'Motherland Calls' statue hold?",
+   "options": [
+    "A sword and shield",
+    "A banner",
+    "A wreath",
+    "A rifle"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Motherland Calls statue in Volgograd holds a 33-meter sword.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd091",
+   "text": "How many countries did the Soviet Army liberate?",
+   "options": [
+    "5",
+    "11",
+    "16",
+    "20"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Soviet Army liberated 11 European countries from fascism.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd092",
+   "text": "What were the Nuremberg Trials?",
+   "options": [
+    "Trial of Nazi leaders",
+    "Peace conference",
+    "Treaty signing",
+    "Party congress"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Nuremberg Trials (1945–46) prosecuted Nazi war criminals.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd093",
+   "text": "How many defendants were at the Nuremberg Trials?",
+   "options": [
+    "24",
+    "12",
+    "18",
+    "30"
+   ],
+   "correctIndex": 3,
+   "explanation": "21 Nazi leaders stood trial at the Nuremberg Trials.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd094",
+   "text": "When is Victory Day celebrated in Russia?",
+   "options": [
+    "May 8",
+    "May 9",
+    "September 2",
+    "September 3"
+   ],
+   "correctIndex": 1,
+   "explanation": "Victory Day is celebrated on May 9 in Russia.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd095",
+   "text": "Since when is May 9 a day off in Russia?",
+   "options": [
+    "1945",
+    "1965",
+    "1975",
+    "1995"
+   ],
+   "correctIndex": 1,
+   "explanation": "May 9 became a non-working holiday in 1965.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd096",
+   "text": "Which order symbolizes the Great Victory?",
+   "options": [
+    "Order of the Patriotic War",
+    "Order of Victory",
+    "Order of Glory",
+    "Order of Red Banner"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Order of the Patriotic War was the first Soviet order established during war.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd097",
+   "text": "Who was the only female partisan unit commander?",
+   "options": [
+    "Vera Voloshina",
+    "Zoya Kosmodemyanskaya",
+    "Ulyana Gromova",
+    "Lyubov Shevtsova"
+   ],
+   "correctIndex": 0,
+   "explanation": "Vera Voloshina was among the first female partisan unit commanders.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd098",
+   "text": "Which Soviet war film won an Oscar?",
+   "options": [
+    "The Cranes Are Flying",
+    "Destiny of a Man",
+    "They Fought for Their Country",
+    "War and Peace"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Cranes Are Flying won the Palme d'Or in 1958.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd099",
+   "text": "What is Russia's highest-grossing war film?",
+   "options": [
+    "Brest Fortress",
+    "Stalingrad",
+    "9th Company",
+    "Liberation"
+   ],
+   "correctIndex": 1,
+   "explanation": "Stalingrad (2013) is the highest-grossing Russian war film.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd100",
+   "text": "Who wrote the poem Vasily Terkin?",
+   "options": [
+    "Simonov",
+    "Tvardovsky",
+    "Surkov",
+    "Isakovsky"
+   ],
+   "correctIndex": 1,
+   "explanation": "Alexander Tvardovsky wrote Vasily Terkin during the war.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd101",
+   "text": "What were Stalin's schools for war orphans called?",
+   "options": [
+    "Orphanages",
+    "Suvorov Schools",
+    "Boarding schools",
+    "Shelters"
+   ],
+   "correctIndex": 0,
+   "explanation": "Suvorov Military Schools were established in 1943 for war orphans.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd102",
+   "text": "How many tons of supplies went via the Road of Life?",
+   "options": [
+    "500,000",
+    "1 million",
+    "1.5 million",
+    "2 million"
+   ],
+   "correctIndex": 1,
+   "explanation": "Over 1 million tons of supplies reached Leningrad via the Road of Life.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd103",
+   "text": "What was an evacuation hospital?",
+   "options": [
+    "Field kitchen",
+    "Hospital for wounded in the rear",
+    "Evacuation point",
+    "Headquarters"
+   ],
+   "correctIndex": 2,
+   "explanation": "Evacuation hospitals treated wounded soldiers in rear cities.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd104",
+   "text": "Who was Zoya Kosmodemyanskaya?",
+   "options": [
+    "Pilot",
+    "Sniper",
+    "Partisan scout",
+    "Nurse"
+   ],
+   "correctIndex": 1,
+   "explanation": "Zoya was a partisan scout executed by Germans in 1941.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd105",
+   "text": "When was the first Eternal Flame lit in the USSR?",
+   "options": [
+    "1957",
+    "1965",
+    "1967",
+    "1975"
+   ],
+   "correctIndex": 0,
+   "explanation": "The first Eternal Flame in the USSR was lit in Leningrad in 1957.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd106",
+   "text": "Which country first recognized the USSR?",
+   "options": [
+    "USA",
+    "UK",
+    "France",
+    "Germany"
+   ],
+   "correctIndex": 0,
+   "explanation": "The USA only recognized the USSR in 1933.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd107",
+   "text": "Who was the youngest female participant of the war?",
+   "options": [
+    "Zina Portnova",
+    "Valya Kotik",
+    "Lyonka Golikov",
+    "Marat Kazei"
+   ],
+   "correctIndex": 0,
+   "explanation": "Zina Portnova was one of the youngest partisan heroines.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd108",
+   "text": "What does the red carnation symbolize on Victory Day?",
+   "options": [
+    "Blood of heroes",
+    "Peace",
+    "Memory",
+    "Freedom"
+   ],
+   "correctIndex": 3,
+   "explanation": "Red carnations symbolize the blood shed for the Motherland.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd109",
+   "text": "Which European capital was liberated first by Soviet forces?",
+   "options": [
+    "Warsaw",
+    "Prague",
+    "Budapest",
+    "Vienna"
+   ],
+   "correctIndex": 0,
+   "explanation": "Warsaw was liberated on January 17, 1945.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd110",
+   "text": "How many salutes were fired in Moscow during the war?",
+   "options": [
+    "100",
+    "200",
+    "354",
+    "500"
+   ],
+   "correctIndex": 2,
+   "explanation": "354 artillery salutes were fired in Moscow during the war years.",
+   "difficulty": 2
+  },
+  {
+   "id": "vd111",
+   "text": "What bread was baked in besieged Leningrad?",
+   "options": [
+    "Black bread",
+    "Blockade bread",
+    "Leningrad bread",
+    "Rye bread"
+   ],
+   "correctIndex": 1,
+   "explanation": "Blockade bread was made with rye flour, cellulose and oilcake.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd112",
+   "text": "How many grams of bread did children get in the siege?",
+   "options": [
+    "125",
+    "250",
+    "350",
+    "500"
+   ],
+   "correctIndex": 0,
+   "explanation": "Children in besieged Leningrad received 125 grams of bread per day.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd113",
+   "text": "Which football team played in besieged Leningrad?",
+   "options": [
+    "Dynamo",
+    "Zenit",
+    "Spartak",
+    "CSKA"
+   ],
+   "correctIndex": 0,
+   "explanation": "Dynamo played a match in besieged Leningrad on May 31, 1943.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd114",
+   "text": "Which woman became Full Cavalier of the Order of Glory?",
+   "options": [
+    "Maria Oktyabrskaya",
+    "Roza Shanina",
+    "Nadezhda Durova",
+    "Maria Dolina"
+   ],
+   "correctIndex": 3,
+   "explanation": "Maria Dolina was one of the women who became Full Cavaliers of the Order of Glory.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd115",
+   "text": "Which war film did Bondarchuk direct?",
+   "options": [
+    "War and Peace",
+    "Destiny of a Man",
+    "They Fought for Their Country",
+    "Battle for Moscow"
+   ],
+   "correctIndex": 3,
+   "explanation": "Sergei Bondarchuk directed Destiny of a Man and They Fought for Their Country.",
+   "difficulty": 4
+  },
+  {
+   "id": "vd116",
+   "text": "Who wrote 'In the Trenches of Stalingrad'?",
+   "options": [
+    "Simonov",
+    "Nekrasov",
+    "Grossman",
+    "Vasiliev"
+   ],
+   "correctIndex": 1,
+   "explanation": "Viktor Nekrasov wrote In the Trenches of Stalingrad in 1946.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd117",
+   "text": "What was a 'funeral notice'?",
+   "options": [
+    "Notification of a soldier's death",
+    "Soldier's letter",
+    "War report",
+    "Farewell letter"
+   ],
+   "correctIndex": 2,
+   "explanation": "A funeral notice informed families of their soldier's death.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd118",
+   "text": "Which operation secured the rear for the Battle of Moscow?",
+   "options": [
+    "Kalinin",
+    "Sinyavino",
+    "Toropets–Kholm",
+    "Lyuban"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Toropets–Kholm operation in January 1942 relieved pressure on Moscow.",
+   "difficulty": 1
+  },
+  {
+   "id": "vd119",
+   "text": "Which Soviet writer died at the front?",
+   "options": [
+    "Gaidar",
+    "Katayev",
+    "Tvardovsky",
+    "Fadeyev"
+   ],
+   "correctIndex": 0,
+   "explanation": "Arkady Gaidar died fighting at the front in 1941.",
+   "difficulty": 3
+  },
+  {
+   "id": "vd120",
+   "text": "What does 'No one is forgotten, nothing is forgotten' mean?",
+   "options": [
+    "A slogan",
+    "Victory Day motto",
+    "Memory motto",
+    "Poem line"
+   ],
+   "correctIndex": 3,
+   "explanation": "This line by Olga Berggolts became a symbol of war memory.",
+   "difficulty": 4
+  }
+ ]
+}

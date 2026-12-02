@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Круг циферблата -->
+    <path
+        android:pathData="M12,4 A9,9 0 1,1 12,22 A9,9 0 1,1 12,4 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round" />
+
+    <!-- Стрелка часов (вверх) -->
+    <path
+        android:pathData="M12,8 L12,12 L15,14"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Кнопка сверху (шестиугольник) -->
+    <path
+        android:pathData="M9.5,2.5 L14.5,2.5 L14.5,4 L9.5,4 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

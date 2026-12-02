@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Верхний трек (40% = 66) -->
+    <path
+        android:pathData="M3,6 L21,6"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round" />
+
+    <!-- Верхний ползунок -->
+    <path
+        android:pathData="M8,6 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 z"
+        android:fillColor="#33FFFFFF" />
+    <path
+        android:pathData="M8,6 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8" />
+
+    <!-- Средний трек -->
+    <path
+        android:pathData="M3,12 L21,12"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round" />
+
+    <!-- Средний ползунок -->
+    <path
+        android:pathData="M15,12 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 z"
+        android:fillColor="#33FFFFFF" />
+    <path
+        android:pathData="M15,12 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8" />
+
+    <!-- Нижний трек -->
+    <path
+        android:pathData="M3,18 L21,18"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round" />
+
+    <!-- Нижний ползунок -->
+    <path
+        android:pathData="M10,18 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 z"
+        android:fillColor="#33FFFFFF" />
+    <path
+        android:pathData="M10,18 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8" />
+
+</vector>

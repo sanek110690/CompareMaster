@@ -1,0 +1,286 @@
+=== EN spotcheck ===
+
+--- electronic (1000 questions) ---
+  q4001 (qnum from genre sort): ci=0 correct='Thomas Bangalter'
+    text: Which Daft Punk member is known for their style and sound?
+    opts: ['Thomas Bangalter', 'Bernard Sumner', 'Simon Green', 'Robert Smith']
+  q4002 (qnum from genre sort): ci=1 correct='Kevin Saunderson'
+    text: Which techno artist released Techno City in 1998?
+    opts: ['Tycho', 'Kevin Saunderson', 'Everything But The Girl', 'New Order']
+  q4251 (qnum from genre sort): ci=2 correct='Unknown Pleasures'
+    text: Which post-punk album was released in 1979?
+    opts: ['Techno City', 'Adventures Beyond the Ultraworld', 'Unknown Pleasures', 'Cluster II']
+  q4501 (qnum from genre sort): ci=0 correct='Elizabeth Fraser'
+    text: Which Cocteau Twins member is known for their style and sound?
+    opts: ['Elizabeth Fraser', 'Nicolas Godin', 'Neil Barnes', 'Richard D. James']
+  q4751 (qnum from genre sort): ci=2 correct='Air'
+    text: The album Moon Safari is by which French house artist?
+    opts: ['Kavinsky', 'Sonic Youth', 'Air', 'Harmonia']
+  q4999 (qnum from genre sort): ci=2 correct='Tricky'
+    text: The album Maxinquaye is by which trip-hop artist?
+    opts: ['Marduk', 'Flume', 'Tricky', 'Juan Atkins']
+  q5000 (qnum from genre sort): ci=3 correct='Burial'
+    text: Which of these artists recorded the album 'Untrue'?
+    opts: ['Joy Division', 'Marduk', 'Kavinsky', 'Burial']
+
+--- hiphop (1000 questions) ---
+  q3001 (qnum from genre sort): ci=0 correct='17'
+    text: Which hip-hop album was released in 2017?
+    opts: ['17', 'Blank Face LP', 'Invasion of Privacy', 'blkswn']
+  q3002 (qnum from genre sort): ci=1 correct='Jay-Z'
+    text: Which hip-hop band recorded the album The Blueprint?
+    opts: ['Rhapsody of Fire', 'Jay-Z', 'Foxy Brown', 'The Roots']
+  q3251 (qnum from genre sort): ci=2 correct='Old Town Road'
+    text: Which song does Lil Nas X most often perform live?
+    opts: ['Ill Na Na', 'Dreams and Nightmares', 'Old Town Road', 'Soul Survivor']
+  q3501 (qnum from genre sort): ci=0 correct='De La Soul'
+    text: Which of these artists recorded the album '3 Feet High and Rising'?
+    opts: ['De La Soul', 'The Notorious B.I.G.', 'Earl Sweatshirt', 'Migos']
+  q3751 (qnum from genre sort): ci=2 correct='Noname'
+    text: Which of these bands recorded the album 'Room 25'?
+    opts: ['Kid Cudi', 'Travis Scott', 'Noname', 'Bone Thugs-N-Harmony']
+  q3999 (qnum from genre sort): ci=2 correct='MC'
+    text: Which musician is known for their style and sound?
+    opts: ['guitar', 'vocals', 'MC', 'turntables']
+  q4000 (qnum from genre sort): ci=3 correct='DMX'
+    text: Which of these artists recorded the album 'It's Dark and Hell Is Hot'?
+    opts: ['Wiz Khalifa', 'Megan Thee Stallion', 'Pusha T', 'DMX']
+
+--- jazz (1000 questions) ---
+  q5001 (qnum from genre sort): ci=0 correct='Lester Young'
+    text: Which swing artist released The President Plays in 1946?
+    opts: ['Lester Young', 'Bill Evans', 'Chick Corea', 'Morbid Saint']
+  q5002 (qnum from genre sort): ci=1 correct='Sunday at the Village Vanguard'
+    text: When was Bill Evans's album Sunday at the Village Vanguard released?
+    opts: ['1989', 'Sunday at the Village Vanguard', '2015', '1969']
+  q5251 (qnum from genre sort): ci=2 correct='Sun Ra'
+    text: Which avant-garde jazz band recorded the album Space Is the Place?
+    opts: ['Therion', 'Morbid Saint', 'Sun Ra', 'Coleman Hawkins']
+  q5501 (qnum from genre sort): ci=0 correct='Wynton Kelly'
+    text: Which band pioneered the hard bop genre?
+    opts: ['Wynton Kelly', 'Diana Krall', 'GoGo Penguin', 'Freddie Hubbard']
+  q5751 (qnum from genre sort): ci=2 correct='Esperanza Spalding'
+    text: Which of these artists recorded the album '12 Little Spells'?
+    opts: ['Wynton Kelly', 'Anouar Brahem', 'Esperanza Spalding', 'Melody Gardot']
+  q5999 (qnum from genre sort): ci=2 correct='Brad Mehldau'
+    text: Which of these bands recorded the album 'The Art of the Trio Vol. 1'?
+    opts: ['Branford Marsalis', 'Ketil Bjørnstad', 'Brad Mehldau', 'Sonny Rollins']
+  q6000 (qnum from genre sort): ci=3 correct='Madeleine Peyroux'
+    text: Which vocal jazz artist released Dreamland in 1996?
+    opts: ['Weather Report', 'Stacey Kent', 'McCoy Tyner', 'Madeleine Peyroux']
+
+--- metal (1000 questions) ---
+  q1001 (qnum from genre sort): ci=0 correct='Korpiklaani'
+    text: Which folk metal artist released Tervaskanto in 2007?
+    opts: ['Korpiklaani', 'Soilwork', 'Children of Bodom', 'Morbid Angel']
+  q1002 (qnum from genre sort): ci=1 correct='Visions'
+    text: When was Stratovarius's album Visions released?
+    opts: ['1973', 'Visions', '2014', '1983']
+  q1251 (qnum from genre sort): ci=2 correct='Amon Amarth'
+    text: Which folk metal artist released Deceiver of the Gods in 2013?
+    opts: ['Ensiferum', 'Dio', 'Amon Amarth', 'Immolation']
+  q1501 (qnum from genre sort): ci=0 correct='Stranded'
+    text: Which song does Gojira most often perform live?
+    opts: ['Stranded', 'Dying in Your Arms', 'Duality', 'Ov Fire and the Void']
+  q1751 (qnum from genre sort): ci=2 correct='Metallica'
+    text: Which thrash metal artist released Master of Puppets in 1986?
+    opts: ['Dimmu Borgir', 'Korpiklaani', 'Metallica', 'Pantera']
+  q1999 (qnum from genre sort): ci=2 correct='Miss Machine'
+    text: When was The Dillinger Escape Plan's album Miss Machine released?
+    opts: ['2005', '2006', 'Miss Machine', '1989']
+  q2000 (qnum from genre sort): ci=3 correct='Rob Zombie'
+    text: Which musician is known for their style and sound?
+    opts: ['Mikael Åkerfeldt', 'Alexi Laiho', 'Dimebag Darrell', 'Rob Zombie']
+
+--- pop (1000 questions) ---
+  q2001 (qnum from genre sort): ci=0 correct='Sgt. Pepper's Lonely Hearts Club Band'
+    text: Which album by The Beatles was released in 1967?
+    opts: ["Sgt. Pepper's Lonely Hearts Club Band", 'Close to You', 'Good Girl Gone Bad', 'A Rush of Blood to the Head']
+  q2002 (qnum from genre sort): ci=1 correct='Adele'
+    text: Which pop band recorded the album 21?
+    opts: ['The Corrs', 'Adele', 'The Rolling Stones', 'Take That']
+  q2251 (qnum from genre sort): ci=2 correct='Sac Morey'
+    text: Which of these bands recorded the album 'A Night at the Opera'?
+    opts: ['Freddie Mercury', 'Eluveitie', 'Sac Morey', 'Jamie xx']
+  q2501 (qnum from genre sort): ci=0 correct='The Beach Boys'
+    text: Which pop band recorded the album Pet Sounds?
+    opts: ['The Beach Boys', 'Justin Timberlake', 'Stevie Wonder', 'Bob Dylan']
+  q2751 (qnum from genre sort): ci=2 correct='Barry Manilow II'
+    text: When was Barry Manilow's album Barry Manilow II released?
+    opts: ['1982', '2010', 'Barry Manilow II', '1997']
+  q2999 (qnum from genre sort): ci=2 correct='Gang Starr'
+    text: Which of these bands recorded the album 'No Strings Attached'?
+    opts: ['NSYNC', 'Herbie Hancock', 'Gang Starr', 'The Crystal Method']
+  q3000 (qnum from genre sort): ci=3 correct='Songs in the Key of Life'
+    text: When was Stevie Wonder's album Songs in the Key of Life released?
+    opts: ['1981', '1973', '1978', 'Songs in the Key of Life']
+
+--- rock (1000 questions) ---
+  q0001 (qnum from genre sort): ci=0 correct='Sgt. Pepper's Lonely Hearts Club Band'
+    text: Which Beatles album cost a record £25,000 in 1967?
+    opts: ["Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)']
+  q0002 (qnum from genre sort): ci=1 correct='Let It Be'
+    text: Which Beatles album was recorded in 1969 on the roof of Apple Studios?
+    opts: ['Abbey Road', 'Let It Be', 'Help!', "A Hard Day's Night"]
+  q0251 (qnum from genre sort): ci=2 correct='Lou Reed'
+    text: Which Velvet Underground frontman recorded 'Transformer' with producer Bowie?
+    opts: ['John Cale', 'Iggy Pop', 'Lou Reed', 'David Bowie']
+  q0501 (qnum from genre sort): ci=0 correct='You're Living All Over Me'
+    text: Which album by Dinosaur Jr. was released in 1987?
+    opts: ["You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade']
+  q0751 (qnum from genre sort): ci=2 correct='Jack White'
+    text: Which rock artist released Blunderbuss in 2012?
+    opts: ['The National', 'The Dead Weather', 'Jack White', 'The Decemberists']
+  q0999 (qnum from genre sort): ci=2 correct='Razorlight'
+    text: Which of these bands recorded the album 'Razorlight'?
+    opts: ['NOFX', 'Built to Spill', 'Razorlight', 'Beck']
+  q1000 (qnum from genre sort): ci=3 correct='Smino'
+    text: Which of these bands recorded the album 'Doolittle'?
+    opts: ['The Smashing Pumpkins', 'Gucci Mane', 'Pixies', 'Smino']
+
+--- Checking explanation vs correct answer ---
+
+Explanation mismatches in first 200: 0
+=== RU spotcheck ===
+
+--- electronic (1000 questions) ---
+  q4001 (qnum from genre sort): ci=0 correct='Тома Бангальтер'
+    text: Какой участник Daft Punk известен своим стилем и звучанием?
+    opts: ['Тома Бангальтер', 'Бернард Самнер', 'Саймон Грин', 'Роберт Смит']
+  q4002 (qnum from genre sort): ci=1 correct='Кевин Сандерсон'
+    text: Какой техно артист выпустил альбом Techno City в 1998 году?
+    opts: ['Tycho', 'Кевин Сандерсон', 'Everything But The Girl', 'New Order']
+  q4251 (qnum from genre sort): ci=2 correct='Unknown Pleasures'
+    text: Какой пост-панк альбом вышел в 1979 году?
+    opts: ['Techno City', 'Adventures Beyond the Ultraworld', 'Unknown Pleasures', 'Cluster II']
+  q4501 (qnum from genre sort): ci=0 correct='Элизабет Фрейзер'
+    text: Какой участник Cocteau Twins известен своим стилем и звучанием?
+    opts: ['Элизабет Фрейзер', 'Николя Годен', 'Нил Барнс', 'Ричард Д. Джеймс']
+  q4751 (qnum from genre sort): ci=2 correct='Air'
+    text: Альбом какого французский хаус исполнителя называется Moon Safari?
+    opts: ['Kavinsky', 'Sonic Youth', 'Air', 'Harmonia']
+  q4999 (qnum from genre sort): ci=2 correct='Tricky'
+    text: Альбом какого трип-хоп исполнителя называется Maxinquaye?
+    opts: ['Marduk', 'Flume', 'Tricky', 'Хуан Аткинс']
+  q5000 (qnum from genre sort): ci=3 correct='Burial'
+    text: Кто из этих исполнителей записал альбом «Untrue»?
+    opts: ['Joy Division', 'Marduk', 'Kavinsky', 'Burial']
+
+--- hiphop (1000 questions) ---
+  q3001 (qnum from genre sort): ci=0 correct='17'
+    text: Какой хип-хоп альбом вышел в 2017 году?
+    opts: ['17', 'Blank Face LP', 'Invasion of Privacy', 'blkswn']
+  q3002 (qnum from genre sort): ci=1 correct='Jay-Z'
+    text: Какая хип-хоп группа записала альбом The Blueprint?
+    opts: ['Rhapsody of Fire', 'Jay-Z', 'Фокси Браун', 'The Roots']
+  q3251 (qnum from genre sort): ci=2 correct='Old Town Road'
+    text: Какую песню Лил Нас Икс чаще всего исполняют на концертах?
+    opts: ['Ill Na Na', 'Dreams and Nightmares', 'Old Town Road', 'Soul Survivor']
+  q3501 (qnum from genre sort): ci=0 correct='De La Soul'
+    text: Кто из этих исполнителей записал альбом «3 Feet High and Rising»?
+    opts: ['De La Soul', 'The Notorious B.I.G.', 'Earl Sweatshirt', 'Migos']
+  q3751 (qnum from genre sort): ci=2 correct='Noname'
+    text: Какая из этих групп записала альбом «Room 25»?
+    opts: ['Кид Кади', 'Трэвис Скотт', 'Noname', 'Bone Thugs-N-Harmony']
+  q3999 (qnum from genre sort): ci=2 correct='MC'
+    text: Какой музыкант известен своим стилем и звучанием?
+    opts: ['гитара', 'вокал', 'MC', 'вертушки']
+  q4000 (qnum from genre sort): ci=3 correct='DMX'
+    text: Кто из этих исполнителей записал альбом «It's Dark and Hell Is Hot»?
+    opts: ['Виз Халифа', 'Меган Ти Сталлион', 'Pusha T', 'DMX']
+
+--- jazz (1000 questions) ---
+  q5001 (qnum from genre sort): ci=0 correct='Лестер Янг'
+    text: Какой свинг артист выпустил альбом The President Plays в 1946 году?
+    opts: ['Лестер Янг', 'Билл Эванс', 'Чик Кориа', 'Morbid Saint']
+  q5002 (qnum from genre sort): ci=1 correct='1961'
+    text: В каком году вышел альбом Sunday at the Village Vanguard артиста Билл Эванс?
+    opts: ['1989', '1961', '2015', '1969']
+  q5251 (qnum from genre sort): ci=2 correct='Сан Ра'
+    text: Какая авангардный джаз группа записала альбом Space Is the Place?
+    opts: ['Therion', 'Morbid Saint', 'Сан Ра', 'Коулмен Хокинс']
+  q5501 (qnum from genre sort): ci=0 correct='Уинтон Келли'
+    text: Какая группа стала пионером жанра хард-боп?
+    opts: ['Уинтон Келли', 'Дайана Кролл', 'GoGo Penguin', 'Фредди Хаббард']
+  q5751 (qnum from genre sort): ci=2 correct='Эсперанса Сполдинг'
+    text: Кто из этих исполнителей записал альбом «12 Little Spells»?
+    opts: ['Уинтон Келли', 'Ануар Брахем', 'Эсперанса Сполдинг', 'Мелоди Гардо']
+  q5999 (qnum from genre sort): ci=2 correct='Брэд Мелдау'
+    text: Какая из этих групп записала альбом «The Art of the Trio Vol. 1»?
+    opts: ['Брэнфорд Марсалис', 'Кетиль Бьёрнстад', 'Брэд Мелдау', 'Сонни Роллинз']
+  q6000 (qnum from genre sort): ci=3 correct='Мадлен Пейру'
+    text: Какой вокальный джаз артист выпустил альбом Dreamland в 1996 году?
+    opts: ['Weather Report', 'Стейси Кент', 'Маккой Тайнер', 'Мадлен Пейру']
+
+--- metal (1000 questions) ---
+  q1001 (qnum from genre sort): ci=0 correct='Korpiklaani'
+    text: Какой фолк-метал артист выпустил альбом Tervaskanto в 2007 году?
+    opts: ['Korpiklaani', 'Soilwork', 'Children of Bodom', 'Morbid Angel']
+  q1002 (qnum from genre sort): ci=1 correct='1997'
+    text: В каком году вышел альбом Visions артиста Stratovarius?
+    opts: ['1973', '1997', '2014', '1983']
+  q1251 (qnum from genre sort): ci=2 correct='Amon Amarth'
+    text: Какой фолк-метал артист выпустил альбом Deceiver of the Gods в 2013 году?
+    opts: ['Ensiferum', 'Dio', 'Amon Amarth', 'Immolation']
+  q1501 (qnum from genre sort): ci=0 correct='Stranded'
+    text: Какую песню Gojira чаще всего исполняют на концертах?
+    opts: ['Stranded', 'Dying in Your Arms', 'Duality', 'Ov Fire and the Void']
+  q1751 (qnum from genre sort): ci=2 correct='Metallica'
+    text: Какой трэш-метал артист выпустил альбом Master of Puppets в 1986 году?
+    opts: ['Dimmu Borgir', 'Korpiklaani', 'Metallica', 'Pantera']
+  q1999 (qnum from genre sort): ci=2 correct='2004'
+    text: В каком году вышел альбом Miss Machine артиста The Dillinger Escape Plan?
+    opts: ['2005', '2006', '2004', '1989']
+  q2000 (qnum from genre sort): ci=3 correct='Роб Зомби'
+    text: Какой музыкант известен своим стилем и звучанием?
+    opts: ['Микаэль Окерфельдт', 'Алекси Лайхо', 'Даймбэг Даррелл', 'Роб Зомби']
+
+--- pop (1000 questions) ---
+  q2001 (qnum from genre sort): ci=0 correct='Sgt. Pepper's'
+    text: Какой альбом группы The Beatles вышел в 1967 году?
+    opts: ["Sgt. Pepper's", 'Close to You', 'Good Girl Gone Bad', 'A Rush of Blood to the Head']
+  q2002 (qnum from genre sort): ci=1 correct='Адель'
+    text: Какая поп группа записала альбом 21?
+    opts: ['The Corrs', 'Адель', 'The Rolling Stones', 'Take That']
+  q2251 (qnum from genre sort): ci=2 correct='Сэк Морей'
+    text: Какая из этих групп записала альбом «A Night at the Opera»?
+    opts: ['Фредди Меркьюри', 'Eluveitie', 'Сэк Морей', 'Jamie xx']
+  q2501 (qnum from genre sort): ci=0 correct='The Beach Boys'
+    text: Какая поп группа записала альбом Pet Sounds?
+    opts: ['The Beach Boys', 'Джастин Тимберлейк', 'Стиви Уандер', 'Боб Дилан']
+  q2751 (qnum from genre sort): ci=2 correct='1974'
+    text: В каком году вышел альбом Barry Manilow II артиста Барри Манилоу?
+    opts: ['1982', '2010', '1974', '1997']
+  q2999 (qnum from genre sort): ci=2 correct='Gang Starr'
+    text: Какая из этих групп записала альбом «No Strings Attached»?
+    opts: ['NSYNC', 'Херби Хэнкок', 'Gang Starr', 'The Crystal Method']
+  q3000 (qnum from genre sort): ci=3 correct='1976'
+    text: В каком году вышел альбом Songs in the Key of Life артиста Стиви Уандер?
+    opts: ['1981', '1973', '1978', '1976']
+
+--- rock (1000 questions) ---
+  q0001 (qnum from genre sort): ci=0 correct='Sgt. Pepper's Lonely Hearts Club Band'
+    text: Какой альбом The Beatles стоил рекордные £25 000 для 1967 года?
+    opts: ["Sgt. Pepper's Lonely Hearts Club Band", 'Abbey Road', 'Revolver', 'The Beatles (White Album)']
+  q0002 (qnum from genre sort): ci=1 correct='Let It Be'
+    text: Какой альбом The Beatles был записан в 1969 году на крыше студии Apple?
+    opts: ['Abbey Road', 'Let It Be', 'Help!', "A Hard Day's Night"]
+  q0251 (qnum from genre sort): ci=2 correct='Лу Рид'
+    text: Какой фронтмен Velvet Underground записал альбом «Transformer» с продюсером Боуи
+    opts: ['Джон Кейл', 'Игги Поп', 'Лу Рид', 'Дэвид Боуи']
+  q0501 (qnum from genre sort): ci=0 correct='You're Living All Over Me'
+    text: Какой альбом группы Dinosaur Jr. вышел в 1987 году?
+    opts: ["You're Living All Over Me", 'Harvest', 'Are You Experienced', 'The Black Parade']
+  q0751 (qnum from genre sort): ci=2 correct='Jack White'
+    text: Какой рок артист выпустил альбом Blunderbuss в 2012 году?
+    opts: ['The National', 'The Dead Weather', 'Jack White', 'The Decemberists']
+  q0999 (qnum from genre sort): ci=2 correct='Razorlight'
+    text: Какая из этих групп записала альбом «Razorlight»?
+    opts: ['NOFX', 'Built to Spill', 'Razorlight', 'Beck']
+  q1000 (qnum from genre sort): ci=3 correct='Smino'
+    text: Какая из этих групп записала альбом «Doolittle»?
+    opts: ['The Smashing Pumpkins', 'Gucci Mane', 'Pixies', 'Smino']
+
+--- Checking explanation vs correct answer ---
+
+Explanation mismatches in first 200: 0

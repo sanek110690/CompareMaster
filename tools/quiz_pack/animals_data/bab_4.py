@@ -1,0 +1,35 @@
+# -*- coding: utf-8 -*-
+# Детёныши, файл 4 из 4 (10 вопросов).
+
+QUESTIONS = [
+    {"d": 1,
+     "ru": ("Какой цыплёнок считается самым маленьким?", ["Перепелёнок", "Цыплёнок колибри", "Утёнок", "Страусёнок"], 0, "Перепелята весят несколько граммов — одни из самых маленьких птенцов."),
+     "en": ("Which is the smallest baby bird?", ["Quail chick", "Hummingbird chick", "Duckling", "Ostrich chick"], 0, "Quail chicks weigh a few grams — among the smallest.")},
+    {"d": 2,
+     "ru": ("Как вылупляются ящерята?", ["Разрывают скорлупу яйцевым зубом", "Мать разбивает яйцо", "Выходят через прокол", "Впитывают скорлупу"], 0, "У ящериц есть яйцевой зуб для вскрытия скорлупы."),
+     "en": ("How do baby lizards hatch?", ["Break the shell with an egg tooth", "Mother breaks the egg", "Exit through a hole", "Absorb the shell"], 0, "Baby lizards have an egg tooth to break the shell.")},
+    {"d": 3,
+     "ru": ("Сколько глаз у паучка при рождении?", ["8", "2", "4", "6"], 0, "Паучата рождаются с 8 глазами, как взрослые пауки."),
+     "en": ("How many eyes does a spiderling have?", ["8", "2", "4", "6"], 0, "Spiderlings are born with 8 eyes.")},
+    {"d": 4,
+     "ru": ("Почему детёныш питона вылупляется с зубами?", ["Яйцевой зуб исчезает после вылупления", "Они нужны для охоты", "Для жевания", "Для защиты"], 0, "Яйцевой зуб помогает пробить скорлупу и потом отпадает."),
+     "en": ("Why is a baby python born with teeth?", ["Egg tooth disappears after hatching", "For hunting", "For chewing", "For defense"], 0, "The egg tooth helps break the shell and falls off later.")},
+    {"d": 1,
+     "ru": ("Чем детёныш крокодила отличается от взрослого?", ["Более светлой окраской и яркими полосами", "Зубами", "Размером клюва", "Цветом глаз"], 0, "Крокодильчики имеют яркие жёлтые полосы для маскировки."),
+     "en": ("How is a baby croc different from adult?", ["Lighter color and bright stripes", "Teeth", "Beak size", "Eye color"], 0, "Baby crocs have bright yellow stripes for camouflage.")},
+    {"d": 2,
+     "ru": ("Как называют детёныша павлина?", ["Павлинёнок", "Павлёнок", "Цыплёнок", "Птенец"], 0, "Детёныш павлина — павлинёнок без яркого хвоста."),
+     "en": ("What is a baby peacock called?", ["Peachick", "Peaflet", "Chick", "Fledgling"], 0, "A peachick is dull-colored, lacking the adult train.")},
+    {"d": 3,
+     "ru": ("Сколько времени яйцеклетка оленя развивается после оплодотворения?", ["С задержкой до 5 месяцев (латентная стадия)", "9 месяцев", "3 месяца", "1 месяц"], 0, "У оленей бывает латентная стадия беременности."),
+     "en": ("How long does a deer's fertilized egg develop?", ["Up to 5 months delayed (dormant stage)", "9 months", "3 months", "1 month"], 0, "Deer have a delayed implantation stage.")},
+    {"d": 4,
+     "ru": ("Какая рыба вынашивает икру во рту?", ["Цихлида (тиляпия)", "Акула", "Сом", "Лосось"], 0, "Многие цихлиды инкубируют икру и мальков во рту."),
+     "en": ("Which fish carries eggs in its mouth?", ["Cichlid (tilapia)", "Shark", "Catfish", "Salmon"], 0, "Many cichlids incubate eggs and fry in their mouth.")},
+    {"d": 4,
+     "ru": ("Почему детёныша фламинго не сразу видно в стае?", ["Он серый, роди��ели кормят его молоком", "Он яркий", "Он летает", "Он живёт отдельно"], 0, "Птенцы фламинго серые и становятся розовыми через 2–3 года."),
+     "en": ("Why is a flamingo chick hard to spot?", ["Gray, parents feed it crop milk", "It is bright", "It flies", "It lives separately"], 0, "Flamingo chicks are gray and turn pink over 2–3 years.")},
+    {"d": 4,
+     "ru": ("Как детёныш ехидны называется?", ["Паггл (puggle)", "Ежонок", "Кротёнок", "Котёнок"], 0, "Детёныш ехидны — паггл."),
+     "en": ("What is a baby echidna called?", ["Puggle", "Hoglett", "Mole pup", "Kitten"], 0, "A baby echidna is called a puggle.")}
+]

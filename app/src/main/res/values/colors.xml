@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Surfaces -->
+    <color name="paper">#FAF6EC</color>
+    <color name="paper_dark">#F0E9D8</color>
+    <color name="card">#FFFFFF</color>
+    <color name="splash_background">#FAF6EC</color>
+    <color name="splash_logo_background">#FFFFFF</color>
+
+    <!-- Ink -->
+    <color name="ink">#23324A</color>
+    <color name="ink_soft">#7A8699</color>
+    <color name="ink_faint">#A8B0BF</color>
+
+    <!-- Accents (book of records) -->
+    <color name="accent_yellow">#D4A017</color>
+    <color name="accent_pink">#C0563E</color>
+    <color name="accent_cyan">#3E8E9E</color>
+    <color name="accent_purple">#5B5FA8</color>
+    <color name="accent_orange">#C9803A</color>
+
+    <!-- Game semantics -->
+    <color name="correct">#4C9A5C</color>
+    <color name="wrong">#C0392B</color>
+    <color name="gold">#D4A017</color>
+
+    <!-- Difficulty -->
+    <color name="difficulty_easy">#4C9A5C</color>
+    <color name="difficulty_medium">#3E8E9E</color>
+    <color name="difficulty_hard">#C9803A</color>
+    <color name="difficulty_expert">#C0392B</color>
+
+    <!-- Modes -->
+    <color name="mode_classic">#D4A017</color>
+    <color name="mode_time">#3E8E9E</color>
+    <color name="mode_survival">#C0392B</color>
+    <color name="mode_perfect">#4C9A5C</color>
+    <color name="mode_journey">#5B5FA8</color>
+    <color name="mode_all_in">#C0563E</color>
+    <color name="mode_duel">#C9803A</color>
+
+</resources>

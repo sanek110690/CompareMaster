@@ -1,0 +1,20 @@
+Total "plays" questions: 481
+Distinct texts: 87
+
+  [ 85x] "Which band plays pop?"
+  [ 84x] "Which band plays hip-hop?"
+  [ 46x] "Which band plays rock?"
+  [ 11x] "Which band plays techno?"
+  [ 11x] "Which band plays post-bop?"
+  [  9x] "Which band plays metalcore?"
+  [  9x] "Which band plays thrash metal?"
+  [  9x] "Which band plays vocal jazz?"
+  [  8x] "Which band plays black metal?"
+  [  8x] "Which band plays death metal?"
+  [  8x] "Which band plays electronic?"
+  [  8x] "Which band plays jazz?"
+  [  7x] "Which band plays krautrock?"
+  [  7x] "Which band plays jazz fusion?"
+  [  7x] "Which band plays hard bop?"
+
+Remaining "pioneered" texts: 0

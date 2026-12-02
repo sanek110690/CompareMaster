@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- ЛЕВАЯ ПОЛОВИНА — зелёная (Правда) -->
+    <path
+        android:pathData="M36,3 A33,33 0 0,0 36,69 L36,3 Z"
+        android:fillColor="#16A34A"
+        android:fillAlpha="0.18" />
+
+    <path
+        android:pathData="M36,3 A33,33 0 0,0 36,69"
+        android:strokeColor="#22C55E"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Галочка -->
+    <path
+        android:pathData="M17,36 L27,47 L36,36"
+        android:strokeColor="#22C55E"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- ПРАВАЯ ПОЛОВИНА — красная (Ложь) -->
+    <path
+        android:pathData="M36,3 A33,33 0 0,1 36,69 L36,3 Z"
+        android:fillColor="#DC2626"
+        android:fillAlpha="0.18" />
+
+    <path
+        android:pathData="M36,3 A33,33 0 0,1 36,69"
+        android:strokeColor="#EF4444"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Крестик -->
+    <path
+        android:pathData="M46,26 L36,36 M36,36 L46,46"
+        android:strokeColor="#EF4444"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+    <!-- Разделительная линия -->
+    <path
+        android:pathData="M36,3 L36,69"
+        android:strokeColor="#0D0D1A"
+        android:strokeWidth="3.5" />
+
+    <!-- Центральная точка -->
+    <path
+        android:pathData="M36,36 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 z"
+        android:fillColor="#0D0D1A" />
+
+    <path
+        android:pathData="M36,36 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 z"
+        android:fillColor="#E9D5FF" />
+
+</vector>

@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Snowflake / star -->
+    <path
+        android:fillColor="#FF171512"
+        android:pathData="M12,2l1.5,4.5l3,-3l1,1l-3,3L19,9v2l-4.5,-0.5l3,3l-1,1l-3,-3L14,17h-2l-0.5,-4.5l-3,3l-1,-1l3,-3L5,11V9l4.5,0.5l-3,-3l1,-1l3,3L12,2z" />
+</vector>

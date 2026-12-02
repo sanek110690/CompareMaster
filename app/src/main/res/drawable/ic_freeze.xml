@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Вертикальная ось -->
+    <path
+        android:pathData="M12,3 L12,21"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- Горизонтальная ось -->
+    <path
+        android:pathData="M3,12 L21,12"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- Диагональ / -->
+    <path
+        android:pathData="M5.8,5.8 L18.2,18.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- Диагональ \ -->
+    <path
+        android:pathData="M18.2,5.8 L5.8,18.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- Ветки на вертикальной оси (верх) -->
+    <path
+        android:pathData="M9,5.5 L12,8 L15,5.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Ветки на вертикальной оси (низ) -->
+    <path
+        android:pathData="M9,18.5 L12,16 L15,18.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Ветки на горизонтальной оси (лево) -->
+    <path
+        android:pathData="M5.5,9 L8,12 L5.5,15"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Ветки на горизонтальной оси (право) -->
+    <path
+        android:pathData="M18.5,9 L16,12 L18.5,15"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>
